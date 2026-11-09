@@ -2,7 +2,7 @@
 
 ## Post 1: native text
 
-The prototype's "submitted by" field was a dropdown of six hard-coded names. Nobody signed in, and every facility could see every other facility's records.
+The prototype's "submitted by" field was a dropdown of names typed straight into the app. Nobody signed in, and every facility could see every other facility's records.
 
 A multi-facility senior-care operator ran its concierge team on that low-code prototype, and the workflow was right. So we kept it. The rebuild reproduced the screens faithfully, then added what the demo had skipped. Staff who knew the prototype needed no retraining.
 

@@ -3,13 +3,13 @@ title: "Taking a health data prototype into production"
 image: ../../assets/blog/prototype-to-production-health-data-image.jpg
 imageAlt: "A paper model house next to the same house cast in concrete"
 cover: ../../assets/blog/prototype-to-production-health-data.png
-description: "A senior-care prototype had the right workflow and six hard-coded names. What we kept, and what changed before it held resident records."
+description: "A senior-care prototype had the right workflow and names typed into the app. What we kept, and what changed before it held resident records."
 pubDate: 2026-08-19
 relatedPages: ["/case-studies/senior-care-concierge", "/prototype-to-production"]
 category: case-stories
 ---
 
-The prototype's "submitted by" field was a dropdown of six hard-coded names. There were no user accounts, so nobody signed in, and every facility could see every other facility's records.
+The prototype's "submitted by" field was a dropdown of names typed straight into the app. There were no user accounts, so nobody signed in, and every facility could see every other facility's records.
 
 It belonged to a multi-facility senior-care operator that ran its concierge team on a low-code prototype: resident and family concerns, admissions, discharges, daily tasks. The workflow suited the team. It just couldn't hold a real resident's record, and with health data a mistake is a disclosure.
 
@@ -19,7 +19,7 @@ A prototype your staff already use has answered the hardest product questions: w
 
 ## Each facility's records are walled off in one place
 
-The obvious way to restrict records is page by page, with each screen filtering to the user's facility. That works until someone adds a page on a deadline and forgets the filter. In the rebuild, the rule sits underneath every request for data. Internal staff see across all facilities, a facility user sees only their own, and an account linked to no facility sees nothing at all. A setup mistake shows an empty screen, never another facility's residents.
+The obvious way to restrict records is page by page, with each screen filtering to the user's facility. That works until someone adds a page on a deadline and forgets the filter. In the rebuild, the rule sits in the layer every request for data passes through, below the pages themselves, so a new page gets it without anyone remembering to add it. Internal staff see across all facilities, a facility user sees only their own, and an account linked to no facility sees nothing at all. A setup mistake shows an empty screen, never another facility's residents.
 
 Some screens shouldn't carry resident information in the first place. The lobby wallboards show totals only, never a resident's name, so they can run on a simple read-only link.
 
@@ -35,7 +35,7 @@ The app runs in the operator's own cloud account, under its own compliance agree
 
 ## We audited it as if someone else had built it
 
-Two reviews ran against a working dataset of 33 facilities and several thousand tickets and turned up 48 findings. The one that mattered most was external facility accounts appearing in lists meant for internal staff. Left alone, that could eventually have sent a resident's name outside the organization.
+Before launch, we ran two reviews against realistic data, looking for the mistakes we'd look for in a stranger's code. The finding that mattered most was external facility accounts appearing in lists meant for internal staff. Left alone, that could eventually have sent a resident's name outside the organization.
 
 ## What we'd tell another team with a prototype like this
 

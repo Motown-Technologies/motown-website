@@ -23,7 +23,7 @@
         },
         {
             "title": "Has matching been tested on real names?",
-            "body": "A naive check flagged six of twenty ordinary donor names. One extra word of slack brought it to three. Write down the gaps."
+            "body": "A naive check kept flagging ordinary donor names. One extra word of slack cut the false alarms by half. Write down the gaps."
         }
     ]
 }

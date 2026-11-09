@@ -9,7 +9,7 @@ relatedPages: ["/case-studies/nonprofit-community"]
 category: case-stories
 ---
 
-A small nonprofit supports women through the loss of a parent, with community events, support groups and subsidized therapy. When we started working with them, none of it ran on software. Four staff with no engineers held the whole community together through conversations and memory.
+A small nonprofit supports women through the loss of a parent, with community events, support groups and subsidized therapy. When we started working with them, none of it ran on software. A small staff with no engineers held the whole community together through conversations and memory.
 
 That only stretches so far as a community grows. Between events, members had no way to find each other, and staff couldn't easily see who nobody had checked in on lately.
 
@@ -21,7 +21,7 @@ We built the public site and the members' app at the same time. A site that brin
 
 Members can see what's coming up, register and pay for events, and join a waitlist that moves them up on its own. There's also a memorial wall where each member remembers her parent. The anniversary is kept on the Hebrew calendar and worked out fresh each year, and before the day, other members can leave her a wish.
 
-## Four people looking after everyone
+## A small team looking after everyone
 
 Staff can assign reach-out tasks that show who hasn't heard from anyone in a while, and see how much each person already has on their plate. Donations and receipts live in the same system. Members share a lot here, so each member's record is treated as hers: closing an account is her call, and staff preview the app with a test account that can't reach anyone real.
 

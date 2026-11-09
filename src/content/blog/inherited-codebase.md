@@ -3,40 +3,44 @@ title: "Taking over someone else's codebase without breaking it"
 image: ../../assets/blog/inherited-codebase-image.jpg
 imageAlt: "A ring of old mismatched keys on a blue surface, one of them new and blue"
 cover: ../../assets/blog/inherited-codebase.png
-description: "A healthcare practice handed us a website someone else built. Why our first month shipped nothing new, and how every step after kept a way back."
+description: "A healthcare practice handed us a website someone else built. What we fixed first, and how every step after kept a way back."
 pubDate: 2026-09-24
 relatedPages: ["/case-studies/healthcare-practice"]
 category: case-stories
 ---
 
-When a multi-site healthcare practice came to us in August 2023, publishing a change to its website meant asking a developer to run a script. There were no drafts, no preview and no way to schedule anything. The site worked, and every change to it was risky.
+When a multi-site healthcare practice came to us in 2023, its website was a React app that someone else had built. Publishing a change meant asking a developer to run a deploy script. There were no drafts, no preview and no way to schedule anything.
 
-Someone else had built it, and nothing was obviously broken. That's what makes an inherited system tricky. There's no failure to point at, so the first job is finding out what can be changed safely while the site stays up.
+Nothing was obviously broken, and that's what makes an inherited system tricky. With no failure to point at, the first job is finding out what can be changed safely while the site stays up.
 
-## Our first month shipped nothing new
+## The first month went into the foundations
 
-A key to the live system sat in the code, and the site couldn't be rebuilt the same way twice. We spent the first month making it run, publish and rebuild reliably, so any later change could be made and undone on purpose. The practice saw almost none of that work, and everything after depended on it.
+The site couldn't be rebuilt the same way twice, and a key to the live system sat in the code. In the first month we took the key out, locked down the build and made deploys repeatable, so any later change could be made and undone on purpose. Patients wouldn't have noticed any of it, and everything after depended on it.
 
-## Each rebuild had a reason
+## Why search engines saw a blank page
 
-Over the next three years the site was rebuilt three times, and something forced each one.
+A typical React app builds each page in the visitor's browser. The server sends an empty shell, and JavaScript then fetches the content and draws it in. People see a finished page a moment later. Search engines often read the shell, which has no content and no proper title or description.
 
-Search engines came first. Every page arrived empty until the visitor's browser filled it in, so search engines saw very little. In October 2023 we rebuilt it so pages arrived finished. It went live, was backed out five days later, and went back in at the end of the month.
+The fix is to build the pages ahead of time. We first moved the site to Gatsby, which turns each page into finished HTML when the site is built. Search engines could read it after that, but the browser still fetched everything a second time on every visit, so the site still depended on the back end being up.
 
-Then the editors. The practice kept adding kinds of content, and we kept hand-building drafts, a preview mode and other editing features into an admin screen that was never meant to have them. By mid-2026 that pile of workarounds was the clearest sign the practice needed a real content management system.
+In 2026 we rebuilt it on Astro, with one rule the practice cared about most: nothing gets fetched while a patient is browsing. Content is pulled in once, at build time, and the site is plain HTML served from a CDN. The few interactive pieces load on their own, and the rest of the page carries no JavaScript. If the back end goes down, patients don't notice. The practice never asked for a redesign, so every rebuild had to match the live site pixel for pixel.
 
-In March 2026 we rebuilt the site so it looks pixel for pixel like the live one but no longer loads anything while a patient is browsing. The practice never asked for a redesign, so we ruled one out from the start. In June the editors moved to Wagtail, which has drafts, revisions, preview, scheduled publishing and editor roles. The framework underneath had lost support that April, so an upgrade was coming anyway. We bundled the two so the practice paid for one migration instead of two, and shipped the upgrade alone first so any fallout stayed separate.
+## Why the editors needed a real CMS
+
+Content lived in the Django admin, a screen built for developers to look at database rows. It had no drafts, preview, scheduling or media library, and in places editors typed raw HTML. We kept hand-building editing features into it until the workarounds were the clearest sign it needed replacing.
+
+In June 2026 the editors moved to Wagtail, a content management system built on Django, with drafts, revisions, preview, scheduled publishing and editor roles. Django's own version had just lost support, so an upgrade was coming anyway. We bundled the two so the practice paid for one migration instead of two, and shipped the upgrade on its own first so any fallout stayed separate.
 
 ## Every step kept a way back
 
-The old system stayed running, frozen. Switching the site back to it meant changing one setting. The content move copied records and never deleted any, and it could be re-run to pick up later edits. The old data stayed in place for a month after the switch, along with a database snapshot.
+The old back end stayed running, frozen, and switching the site back to it meant changing one setting. The content move copied records and never deleted any. The old data stayed in place for a month after the switch, along with a database snapshot.
 
 ## Where the practice is now
 
-The site is 352 pages built ahead of time, and it stays up even when the back end doesn't. When an editor hits publish, the site rebuilds on its own, and a change that would break it fails before it reaches patients. Patients see the same site. Editors no longer wait on a developer.
+When an editor hits publish, the site rebuilds itself. Every build is checked first, so a change that would break the site stops there instead of reaching patients. Patients see the same site. Editors no longer wait on a developer.
 
 ## What we'd tell anyone taking over a working system
 
-Make it reproducible first, change one thing at a time for a reason you can name, and keep a way back from every step. Before agreeing on new features with an incoming team, ask them to publish a change and roll it back in front of you.
+Make it reproducible first and keep a way back from every step. Before agreeing on new features with an incoming team, ask them to publish a change and roll it back in front of you.
 
 A buyer runs a similar review before a deal, which we cover in [what technical due diligence checks](/blog/technical-due-diligence-explained). The [healthcare practice case study](/case-studies/healthcare-practice) has the full timeline. If you've inherited a system like this, [tell us about it](/contact).

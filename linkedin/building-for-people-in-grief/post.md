@@ -4,7 +4,7 @@
 
 When we met them, a nonprofit supporting women through the loss of a parent ran almost entirely on conversations.
 
-Events, support groups, subsidized therapy, applications to join: four staff with no engineers kept track of all of it by memory. Between events, members had no way to find each other, and nobody could easily see who hadn't been checked in on lately.
+Events, support groups, subsidized therapy, applications to join: a small staff with no engineers kept track of all of it by memory. Between events, members had no way to find each other, and nobody could easily see who hadn't been checked in on lately.
 
 We built the public site and the members' app at the same time. A site that brings in applications isn't worth much if there's nowhere good to review them.
 

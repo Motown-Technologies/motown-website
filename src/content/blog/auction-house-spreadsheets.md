@@ -19,7 +19,7 @@ Tidier tabs, color coding and stricter naming help for a while. The same fact is
 
 ## We gave every item one record
 
-We replaced the three with one record per item that follows it from intake through photography, cataloging and sale. The status is worked out from what has actually happened to the item, so every screen and report gives the same answer.
+We replaced the three with one record per item that follows it from intake through photography, cataloging and sale. Developers call this a single source of truth: each fact is stored once, and every screen reads from that one place. The status isn't typed in by anyone. It's worked out from what has actually happened to the item, such as whether photos are attached, so it can't fall out of step, and every screen and report gives the same answer.
 
 The new system also records who changed an item, and deleted records come back from a recently-deleted screen. With the spreadsheet, getting a row back meant restoring an older file and losing everyone's later edits.
 

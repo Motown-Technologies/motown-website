@@ -37,9 +37,19 @@ Every post:
 
 - Grounded and human, with substance: the problem the client had, how we
   approached it, and what changed for the people using it.
-- Never write about copy or wording changes, or about code we wrote or
-  changed (tests, coverage, libraries, implementation). Describe what the
-  software does and why, in terms an owner would use.
+- Never write about copy or wording changes, or about code-level work (tests,
+  coverage, refactors). Describe what the software does and why, in terms an
+  owner would use.
+- Case stories may name the technology and explain the technical idea, as
+  long as each one is explained in plain words the way an explainer would
+  ("A React app builds each page in the browser, so search engines often see
+  an empty shell."). Explain the concept; don't list the stack.
+- No counts or stat-style numbers (pages, fields, findings, test results,
+  milliseconds). They read like a pitch. Keep a number only when it explains
+  how something works, like a wait time.
+- Read like an explainer, not a sales pitch.
+- Never frame our work as doing nothing ("shipped nothing new", "nothing
+  changed"). Say what the work was, even when the client couldn't see it.
 - Keep it short: about 350 to 600 words for a blog post. Shorter beats
   complete.
 - One idea. Cut any section that doesn't serve it; the case study page holds

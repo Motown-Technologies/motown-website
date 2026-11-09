@@ -25,7 +25,7 @@ A slow database or an expiring certificate on the editing side is now an inconve
 
 ## Publishing had to stay one button
 
-If every edit needed a developer to run a deploy, we'd have swapped a slow site for slow publishing. So nothing changed for editors. When someone presses publish, the site waits ninety seconds, so ten quick saves turn into one rebuild, and then rebuilds itself. The new pages replace the old ones only once the whole set is ready. The tradeoff is that an edit takes a minute or two to show up.
+If every edit needed a developer to run a deploy, we'd have swapped a slow site for slow publishing. Editors still publish with one button. Pressing it tells the build server to start, but the server waits ninety seconds first, so a burst of quick saves turns into one rebuild instead of several. The new pages replace the old ones only once the whole set is ready. The tradeoff is that an edit takes a minute or two to show up.
 
 ## The risk moved into the build
 

@@ -3,13 +3,13 @@ title: "Sanctions screening on a donation platform: what we decided"
 image: ../../assets/blog/donation-platform-screening-image.jpg
 imageAlt: "A mesh sieve on a blue surface letting small white pebbles through and holding back larger stones"
 cover: ../../assets/blog/donation-platform-screening.png
-description: "A simple name check flagged six of twenty ordinary donors. What we decided about false matches, outages and the records that explain a decline."
+description: "A simple name check kept flagging ordinary donors. What we decided about false matches, outages and the records that explain a decline."
 pubDate: 2026-09-09
 relatedPages: ["/case-studies/donation-platform"]
 category: case-stories
 ---
 
-In our testing, a simple name check flagged six of twenty ordinary donor names. "Maria Garcia" sits inside a longer name on a sanctions list, so a check that asks "does this name appear inside a listed one?" would have declined an ordinary gift.
+In our testing, a simple name check flagged ordinary donor names again and again. "Maria Garcia" sits inside a longer name on a sanctions list, so a check that asks "does this name appear inside a listed one?" would have declined an ordinary gift.
 
 That was one of several surprises on a donation platform we're building for nonprofits. Every donor is screened against the sanctions lists, and most of the work was deciding what happens around a possible match.
 
@@ -17,11 +17,11 @@ That was one of several surprises on a donation platform we're building for nonp
 
 Lists and donors write names differently. A list might say "SMITH, John" while a donor types "John Smith," so both sides get cleaned up first, with accents, punctuation, titles and company suffixes stripped, until those two compare as equal.
 
-Allowing exactly one extra word brought the false alarms down from six of twenty to three, and those three were genuine possible matches for a person to review. The platform has no fuzzy matching yet, so a name transliterated differently can slip past. That gap is written down where the next person will find it.
+Matching then allows exactly one extra word, so a middle name doesn't break a match but a short name can't hide inside a long one. That cut the false alarms by half, and the names still flagged were genuine possible matches for a person to review. The platform has no fuzzy matching yet, so a name transliterated differently can slip past. That gap is written down where the next person will find it.
 
 ## The check sits where every gift has to pass
 
-A screening check that sits off to the side gets routed around eventually, usually when someone adds a new way to pay. Here it runs at the one step every donation goes through to identify the donor, for card gifts and donor-advised fund grants alike, before any record or payment exists. The watchlists are stored on the platform and checked in about half a millisecond, so no outside vendor sits between a donor and their gift.
+A screening check that sits off to the side gets routed around eventually, usually when someone adds a new way to pay. Here it runs at the one step every donation goes through to identify the donor, for card gifts and donor-advised fund grants alike, before any record or payment exists. The watchlists are stored on the platform itself, so the check is close to instant and no outside vendor sits between a donor and their gift.
 
 If the lists can't be checked, the gift is declined. That can feel harsh. A check that switches itself off during an outage stops protecting anyone at exactly the moment it matters.
 
