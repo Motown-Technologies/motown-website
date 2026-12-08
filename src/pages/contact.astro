@@ -135,6 +135,11 @@ const faqs = [
                                 type="tel"
                                 id="phone"
                                 name="phone"
+                                inputmode="tel"
+                                autocomplete="tel-national"
+                                maxlength="14"
+                                pattern="\(\d{3}\) \d{3}-\d{4}"
+                                title="10-digit US phone number"
                                 class="w-full bg-transparent border-0 border-b border-ink/30 py-3 text-ink placeholder:text-ink-muted/50 focus:outline-hidden focus:border-ink focus:shadow-[0_1px_0_0_var(--color-ink)] transition-colors"
                                 placeholder="(555) 123-4567"
                             />
@@ -373,6 +378,28 @@ const faqs = [
             successMessage?.classList.add("hidden");
         }
     };
+
+    // US format as you type: digits only, (555) 123-4567. Keeps the caret
+    // after the same digit so edits mid-number don't jump to the end.
+    const formatPhone = (digits) => {
+        if (digits.length < 4) return digits.length ? `(${digits}` : "";
+        if (digits.length < 7) return `(${digits.slice(0, 3)}) ${digits.slice(3)}`;
+        return `(${digits.slice(0, 3)}) ${digits.slice(3, 6)}-${digits.slice(6)}`;
+    };
+    const phone = form?.querySelector("#phone");
+    phone?.addEventListener("input", () => {
+        const caretDigits = phone.value.slice(0, phone.selectionStart ?? 0).replace(/\D/g, "").length;
+        let digits = phone.value.replace(/\D/g, "");
+        // Pasted "+1 555..." or "1-555...": drop the country code.
+        if (digits.length > 10 && digits[0] === "1") digits = digits.slice(1);
+        digits = digits.slice(0, 10);
+        phone.value = formatPhone(digits);
+        let pos = 0;
+        for (let seen = 0; pos < phone.value.length && seen < caretDigits; pos++) {
+            if (/\d/.test(phone.value[pos])) seen++;
+        }
+        phone.setSelectionRange(pos, pos);
+    });
 
     form?.addEventListener("submit", async (event) => {
         if (!form.checkValidity()) {
