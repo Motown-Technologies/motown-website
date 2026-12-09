@@ -2,6 +2,10 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Faq from "../components/Faq.astro";
 
+// Public Turnstile site key. Falls back to Cloudflare's always-pass test key
+// so the widget renders in dev; the server rejects test tokens in production.
+const turnstileSiteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? "1x00000000000000000000AA";
+
 const faqs = [
     {
         q: "How long does a typical project take?",
@@ -175,6 +179,10 @@ const faqs = [
                             autocomplete="off"
                             aria-hidden="true"
                         />
+
+                        <!-- Cloudflare Turnstile: only shows a challenge when it
+                             can't confirm the visitor silently. -->
+                        <div data-turnstile data-sitekey={turnstileSiteKey}></div>
 
                         <p
                             class="hidden border border-ink bg-paper-2 px-4 py-3 text-sm font-mono text-ink"
@@ -401,6 +409,32 @@ const faqs = [
         phone.setSelectionRange(pos, pos);
     });
 
+    // Turnstile, rendered explicitly: this script re-runs on every visit to
+    // /contact (ClientRouter), but Cloudflare's script loads only once.
+    const turnstileMount = form?.querySelector("[data-turnstile]");
+    let turnstileId;
+    const renderTurnstile = () => {
+        if (!turnstileMount?.isConnected) return;
+        turnstileId = window.turnstile.render(turnstileMount, {
+            sitekey: turnstileMount.dataset.sitekey,
+            appearance: "interaction-only",
+            theme: "light",
+            size: "flexible",
+        });
+    };
+    if (window.turnstile) {
+        renderTurnstile();
+    } else if (turnstileMount) {
+        window.motownTurnstileReady = renderTurnstile;
+        if (!document.querySelector("script[data-turnstile-api]")) {
+            const s = document.createElement("script");
+            s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=motownTurnstileReady";
+            s.async = true;
+            s.dataset.turnstileApi = "";
+            document.head.append(s);
+        }
+    }
+
     form?.addEventListener("submit", async (event) => {
         if (!form.checkValidity()) {
             event.preventDefault();
@@ -444,6 +478,8 @@ const faqs = [
             showMessage("error", errorText);
         } finally {
             setSubmittingState(false);
+            // Tokens are single-use: get a fresh one for the next attempt.
+            if (turnstileId !== undefined) window.turnstile?.reset(turnstileId);
         }
     });
 </script>

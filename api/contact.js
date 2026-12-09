@@ -1,12 +1,34 @@
 // Contact form handler (Vercel Function). Sends the form as a plain-text
 // email through Resend's REST API.
 // Env: RESEND_API_KEY, CONTACT_TO (inbox), CONTACT_FROM (address on a domain
-// verified in Resend, e.g. "Motown Website <website@motowntech.com>").
+// verified in Resend, e.g. "Motown Website <website@motowntech.com>"),
+// TURNSTILE_SECRET_KEY (Cloudflare Turnstile widget secret).
 
 const REQUIRED = ["firstName", "lastName", "email", "message"];
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const json = (status, body) => Response.json(body, { status });
+
+// Cloudflare Turnstile check. Fails closed: no secret means no email.
+async function turnstileOk(token, ip) {
+    const secret = process.env.TURNSTILE_SECRET_KEY;
+    if (!secret) {
+        console.error("TURNSTILE_SECRET_KEY is not set");
+        return false;
+    }
+    if (typeof token !== "string" || !token) return false;
+    const body = new URLSearchParams({ secret, response: token });
+    if (ip) body.set("remoteip", ip);
+    try {
+        const res = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", { method: "POST", body });
+        const result = await res.json();
+        if (!result.success) console.error("Turnstile rejected", result["error-codes"]);
+        return result.success === true;
+    } catch (error) {
+        console.error("Turnstile unreachable", error);
+        return false;
+    }
+}
 
 export async function POST(request) {
     let form;
@@ -19,9 +41,17 @@ export async function POST(request) {
     // Honeypot: real visitors never see this field. Pretend success to bots.
     if (form.get("botcheck")) return json(200, { success: true });
 
+    const ip = request.headers.get("x-forwarded-for")?.split(",")[0].trim();
+    if (!(await turnstileOk(form.get("cf-turnstile-response"), ip))) {
+        return json(403, {
+            success: false,
+            message: "We couldn't confirm you're not a bot. Please wait a moment and try again.",
+        });
+    }
+
     const fields = {};
     for (const [key, value] of form) {
-        if (key === "botcheck" || typeof value !== "string") continue;
+        if (key === "botcheck" || key === "cf-turnstile-response" || typeof value !== "string") continue;
         fields[key.slice(0, 100)] = value.trim().slice(0, 5000);
     }
     if (Object.keys(fields).length > 30) {
