@@ -44,9 +44,9 @@ Before posting, recheck any prices, model names, product versions, plan names an
 
 | Date | Post | Type | Format | Link |
 |---|---|---|---|---|
-| Wed 2027-03-03 | Taking a health data prototype into production | backlog | text | https://motowntech.com/go/prototype-to-production-health-data |
-| Wed 2027-03-10 | How do you get AI to answer from your company documents? | backlog | carousel | https://motowntech.com/go/rag-or-fine-tuning |
-| Wed 2027-03-17 | Build vs buy software: count the cost of workarounds | backlog | carousel | https://motowntech.com/go/build-vs-buy-software |
+| Wed 2027-03-03 | EDI explained for small carriers | new | text | https://motowntech.com/go/edi-explained-for-small-carriers |
+| Wed 2027-03-10 | Turning paperwork into data | new | text | https://motowntech.com/go/turn-paperwork-into-data |
+| Wed 2027-03-17 | The cyber insurance questionnaire | new | text | https://motowntech.com/go/cyber-insurance-questionnaire |
 | Wed 2027-03-24 | Sanctions screening on a donation platform: what we decided | backlog | text | https://motowntech.com/go/donation-platform-screening |
 | Wed 2027-03-31 | AI agent or automation: how to tell which a process needs | backlog | carousel | https://motowntech.com/go/ai-agent-or-automation |
 | Wed 2027-04-07 | MVP scope: deciding what the first version leaves out | backlog | carousel | https://motowntech.com/go/mvp-what-to-build-first |
@@ -61,3 +61,6 @@ Before posting, recheck any prices, model names, product versions, plan names an
 | Wed 2027-06-09 | Technical due diligence: what investors will ask to see | backlog | carousel | https://motowntech.com/go/technical-due-diligence-explained |
 | Wed 2027-06-16 | Shopify or headless: finding where your store loses sales | backlog | carousel | https://motowntech.com/go/shopify-custom-or-headless |
 | Wed 2027-06-23 | Technical debt explained for the people who pay for it | backlog | carousel | https://motowntech.com/go/technical-debt-explained |
+| Wed 2027-06-30 | Taking a health data prototype into production | backlog | text | https://motowntech.com/go/prototype-to-production-health-data |
+| Wed 2027-07-07 | How do you get AI to answer from your company documents? | backlog | carousel | https://motowntech.com/go/rag-or-fine-tuning |
+| Wed 2027-07-14 | Build vs buy software: count the cost of workarounds | backlog | carousel | https://motowntech.com/go/build-vs-buy-software |

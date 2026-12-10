@@ -1,0 +1,29 @@
+{
+    "cover": "Before you sign the insurance questionnaire",
+    "slides": [
+        {
+            "title": "Multi-factor login",
+            "body": "Who is required to use it? Check email, remote access and admin accounts first."
+        },
+        {
+            "title": "Backups kept separate",
+            "body": "Could an intruder in your main systems delete them? And has anyone restored one lately?"
+        },
+        {
+            "title": "Admin access",
+            "body": "List every admin account with a name beside it. Close any that belong to people who have left."
+        },
+        {
+            "title": "Patching",
+            "body": "Do updates go in on a schedule, or whenever someone notices?"
+        },
+        {
+            "title": "A recovery plan",
+            "body": "Is there a written answer to who does what on the first morning after an attack?"
+        },
+        {
+            "title": "Add an evidence column",
+            "body": "Beside each answer, note the proof and who can show it. A row you can't fill in is a no or a task."
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "cover": "Questions to ask before you get on EDI",
+    "slides": [
+        {
+            "title": "Which documents do you require?",
+            "body": "Tender, response, status, invoice, acknowledgment. Some shippers need all of them and some need a few."
+        },
+        {
+            "title": "How fast must we respond?",
+            "body": "Ask for the window on a load tender. A tender that ages out is a load someone else hauls."
+        },
+        {
+            "title": "Can you send your spec?",
+            "body": "Get the published document layout and status codes in writing before anyone starts building."
+        },
+        {
+            "title": "Will you run a test load?",
+            "body": "Find out if they test with new carriers, and who answers when a test message is rejected."
+        },
+        {
+            "title": "What does our TMS already do?",
+            "body": "Ask your vendor which documents it handles and whether this shipper's variation is covered."
+        },
+        {
+            "title": "Who hears when one fails?",
+            "body": "Name the person who gets told about an unacknowledged tender or a short-paid invoice."
+        }
+    ]
+}

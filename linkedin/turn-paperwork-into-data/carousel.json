@@ -1,0 +1,25 @@
+{
+    "cover": "Where to start when you're done retyping paperwork",
+    "slides": [
+        {
+            "title": "Gather last month's paperwork",
+            "body": "Pull a folder of real documents, the ugly ones included, and highlight every field your team types."
+        },
+        {
+            "title": "Pick one document type",
+            "body": "Each type fails in its own way. Learn what a mistake looks like on one before adding the next."
+        },
+        {
+            "title": "Add plain checks",
+            "body": "Line items should add up to the total. Dates and countries should be real ones."
+        },
+        {
+            "title": "Send doubtful records to a person",
+            "body": "Show the original page beside the extracted fields so fixing one value takes seconds."
+        },
+        {
+            "title": "Widen only when the queue is trusted",
+            "body": "A second document type reuses the same review screen and hand-off into your system."
+        }
+    ]
+}
