@@ -1,9 +1,9 @@
 ---
-title: "Technical debt explained for the people who pay for it"
+title: "Technical debt explained: how to pay it down without a rewrite"
 image: ../../assets/blog/technical-debt-explained-image.jpg
 imageAlt: "A pale stone column of mismatched blocks propped up by a stack of blue wooden wedges"
 cover: ../../assets/blog/technical-debt-explained.png
-description: "What technical debt is, how to spot it without reading code, and why paying it down where it hurts usually beats a full rewrite."
+description: "What technical debt is, how to spot it without reading code, and how to pay it down where it hurts instead of rewriting everything."
 pubDate: 2026-09-16
 relatedPages: ["/legacy-system-modernization", "/technical-due-diligence"]
 category: software

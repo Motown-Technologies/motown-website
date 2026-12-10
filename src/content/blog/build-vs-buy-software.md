@@ -31,7 +31,7 @@ A monthly subscription and a one-off build price cover different time spans and 
 
 The choice is rarely all or nothing. You can keep the bought tools for the standard work and build a thin layer for the part that's specific to you, connected through the tools' APIs (the doors other software uses to read and write their data).
 
-For the agency, that could mean keeping the scheduling app and building a small system for certifications and visit notes that reads from it and writes back to it. The morning export goes away, and the parts of the app that work stay put. Scope that addition the way you'd [scope an MVP](/blog/mvp-what-to-build-first/): the smallest thing that removes the workaround.
+For the agency, that could mean keeping the scheduling app and building a small system for certifications and visit notes that reads from it and writes back to it. The morning export goes away, and the parts of the app that work stay put. It's the same move as [turning a spreadsheet into an app](/spreadsheet-to-app/), connected to a tool you already pay for. Scope that addition the way you'd [scope an MVP](/blog/mvp-what-to-build-first/): the smallest thing that removes the workaround.
 
 It only works if the tools you buy have a decent API and let you get your data out. Check both before you sign, even if you have no plans to build anything yet.
 
