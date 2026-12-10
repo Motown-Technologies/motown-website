@@ -4,7 +4,7 @@ image: ../../assets/blog/cyber-insurance-questionnaire-image.jpg
 imageAlt: "A steel vault door ajar beside a blue folder on a stone shelf"
 cover: ../../assets/blog/cyber-insurance-questionnaire.png
 description: "A cyber insurance questionnaire asks about logins, backups, admin access and patching. How to answer honestly when you can't verify half of it."
-pubDate: 2027-03-17
+pubDate: 2026-12-10
 relatedPages: ["/it-strategy-consulting", "/soc-2-readiness"]
 category: software
 ---

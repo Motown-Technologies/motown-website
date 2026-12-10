@@ -4,7 +4,7 @@ image: ../../assets/blog/edi-explained-for-small-carriers-image.jpg
 imageAlt: "A truck key and a stack of stamped paper bills of lading beside a slim blue binder"
 cover: ../../assets/blog/edi-explained-for-small-carriers.png
 description: "EDI for trucking in plain terms: what the shipper's request means, three routes to EDI integration for carriers, and the one we'd start with."
-pubDate: 2027-03-03
+pubDate: 2026-12-10
 relatedPages: ["/freight-edi-integration", "/logistics-software-development"]
 category: software
 ---
