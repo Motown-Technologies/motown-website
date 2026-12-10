@@ -4,10 +4,9 @@ image: ../../assets/blog/move-ai-built-website-without-losing-seo-image.jpg
 imageAlt: "A sealed display case holding a brochure next to an open ring binder of loose pages"
 cover: ../../assets/blog/move-ai-built-website-without-losing-seo.png
 description: "How to give your team an editor for a site built with Bolt, v0, Lovable, Replit or Base44, and move it without losing your Google rankings."
-pubDate: 2027-02-24
+pubDate: 2026-12-10
 relatedPages: ["/prototype-to-production", "/migrate-from-wordpress"]
 category: software
-draft: true
 ---
 
 Picture a boutique hotel whose owner built the website over a weekend with an AI builder. It looks better than the old one. Then the front-desk manager needs to change the winter package rate and swap in new room photos, and finds there's no login. Every edit goes back to the owner to re-prompt the tool, or to a developer. Rates on the site stay wrong for a week.

@@ -4,10 +4,9 @@ image: ../../assets/blog/choosing-a-technical-due-diligence-firm-image.jpg
 imageAlt: "A toy moving truck beside a folded blue route map with a jeweler's loupe on it"
 cover: ../../assets/blog/choosing-a-technical-due-diligence-firm.png
 description: "How investors and buyers can pick a technical due diligence firm: who the reviewer answers to, what the report should contain and what to ask first."
-pubDate: 2027-02-17
+pubDate: 2026-12-10
 relatedPages: ["/technical-due-diligence"]
 category: software
-draft: true
 ---
 
 Picture a hypothetical buyer weighing a company that sells route-planning and booking software to moving companies. The seller's deck calls the platform "modern and scalable." Exclusivity runs out in a few weeks, and the buyer has no engineer on staff to check the claim. Someone has to read the software, and who the buyer picks decides whether the answer is any use.

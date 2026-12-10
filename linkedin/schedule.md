@@ -29,16 +29,16 @@ Before posting, recheck any prices, model names, product versions, plan names an
 | Wed 2026-12-02 | AI feature running costs: how to budget before launch | new | text | https://motowntech.com/go/ai-feature-running-costs |
 | Wed 2026-12-09 | What a staging environment is and when you need one | new | text | https://motowntech.com/go/staging-environment-explained |
 | Wed 2026-12-16 | Backups vs disaster recovery: what gets you working again | new | text | https://motowntech.com/go/backups-vs-disaster-recovery |
-| Wed 2026-12-23 | How to write a software brief a developer can price | backlog | carousel | https://motowntech.com/go/software-brief-developers-can-price |
-| Wed 2026-12-30 | Technical debt explained for the people who pay for it | backlog | carousel | https://motowntech.com/go/technical-debt-explained |
+| Wed 2026-12-23 | Choosing a technical due diligence firm: what to ask | new | carousel | https://motowntech.com/go/choosing-a-technical-due-diligence-firm |
+| Wed 2026-12-30 | Moving an AI-built website without losing SEO | new | text | https://motowntech.com/go/move-ai-built-website-without-losing-seo |
 | Wed 2027-01-06 | Single sign-on: what it covers when someone leaves | new | text | https://motowntech.com/go/single-sign-on-explained |
 | Wed 2027-01-13 | Spreadsheet or database: signs it's time to move | new | text | https://motowntech.com/go/when-a-spreadsheet-should-become-a-database |
 | Wed 2027-01-20 | Fixed price or hourly: how to read a software quote | new | text | https://motowntech.com/go/fixed-price-or-time-and-materials |
 | Wed 2027-01-27 | Software maintenance after launch: what to budget for | new | text | https://motowntech.com/go/software-maintenance-after-launch |
 | Wed 2027-02-03 | Core Web Vitals: why your site feels slow to customers | new | text | https://motowntech.com/go/core-web-vitals-explained |
 | Wed 2027-02-10 | Open source licenses: which ones to check before a sale | new | text | https://motowntech.com/go/open-source-licenses-explained |
-| Wed 2027-02-17 | Choosing a technical due diligence firm: what to ask | new | carousel | https://motowntech.com/go/choosing-a-technical-due-diligence-firm |
-| Wed 2027-02-24 | Moving an AI-built website without losing SEO | new | text | https://motowntech.com/go/move-ai-built-website-without-losing-seo |
+| Wed 2027-02-17 | Before you migrate to WordPress | new | text | https://motowntech.com/go/before-you-migrate-to-wordpress |
+| Wed 2027-02-24 | How to write a software brief a developer can price | backlog | carousel | https://motowntech.com/go/software-brief-developers-can-price |
 
 ## After the scheduled posts run out: weekly from the backlog
 
@@ -60,3 +60,4 @@ Before posting, recheck any prices, model names, product versions, plan names an
 | Wed 2027-06-02 | Cloud migration: read the bill before you move anything | backlog | carousel | https://motowntech.com/go/cloud-migration-route-by-route |
 | Wed 2027-06-09 | Technical due diligence: what investors will ask to see | backlog | carousel | https://motowntech.com/go/technical-due-diligence-explained |
 | Wed 2027-06-16 | Shopify or headless: finding where your store loses sales | backlog | carousel | https://motowntech.com/go/shopify-custom-or-headless |
+| Wed 2027-06-23 | Technical debt explained for the people who pay for it | backlog | carousel | https://motowntech.com/go/technical-debt-explained |
