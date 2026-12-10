@@ -3,11 +3,10 @@ title: "Before you migrate to WordPress: pages or a working site?"
 image: ../../assets/blog/before-you-migrate-to-wordpress-image.jpg
 imageAlt: "A tall stack of paper pages next to a small clockwork mechanism of gears on a blue floor"
 cover: ../../assets/blog/before-you-migrate-to-wordpress.png
-description: "Moving a custom PHP, Django or proprietary site to WordPress suits sites that are mostly pages. Here is what changes when your site does real work."
+description: "WordPress suits a site that's mostly pages. If customers log in, book or pay on your PHP or Django site, moving to WordPress means rebuilding that as plugins."
 pubDate: 2027-02-17
 relatedPages: ["/migrate-from-wordpress", "/web-application-development"]
 category: software
-draft: true
 ---
 
 Take a swim school (a made-up one) whose website was built by a freelancer years ago in PHP. Parents log in to see their child's level, register for the next session, join a waitlist when a class is full and book a make-up lesson after a missed week. The front desk also wants to edit the pricing page without calling anyone. A friend says to put the whole thing on WordPress, since everyone knows it. That advice fits about half the site.
