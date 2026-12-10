@@ -11,11 +11,11 @@ category: ai
 
 Say you run an insurance brokerage, and your account managers want an AI assistant that answers from carrier policy wordings and your own procedures. The proposal on your desk says fine-tuning. Before you sign, look at three things the brokerage lives with. Carriers update their wordings. Not every account manager should see every client's file. And a client who asks whether they're covered will want to see the clause.
 
-Any one of those points to retrieval (RAG): look up the relevant passages each time someone asks. Fine-tuning is a separate decision about how the model behaves. If the terms are new, start with [what RAG and fine-tuning do to a model](/blog/rag-and-fine-tuning-explained).
+Any one of those points to retrieval (RAG): look up the relevant passages each time someone asks. Fine-tuning is a separate decision about how the model behaves. If the terms are new, start with [what RAG and fine-tuning do to a model](/blog/rag-and-fine-tuning-explained/).
 
 ## Retrieval keeps the documents in charge
 
-With RAG the model stays as it is. The wordings and procedures are indexed, usually with [vector embeddings](/blog/vector-embeddings-explained) plus keyword search, and each question triggers a search. The best passages go to the model, which answers from them and can cite where each part came from.
+With RAG the model stays as it is. The wordings and procedures are indexed, usually with [vector embeddings](/blog/vector-embeddings-explained/) plus keyword search, and each question triggers a search. The best passages go to the model, which answers from them and can cite where each part came from.
 
 That covers the brokerage's three problems. When a carrier issues a new wording, you update the index and the next answer uses it. Access is checked at search time, so an account manager only gets answers from files they're allowed to open. Every answer can point to the clause it came from.
 
@@ -37,4 +37,4 @@ The tradeoff is upkeep. OpenAI is winding down its fine-tuning platform; its [de
 
 Whichever way it goes, we build the test set first: a fixed list of real questions with agreed answers, scored the same way on every version. It's how you tell a real improvement from a lucky run. Start it this week: collect the coverage questions your account managers answered last month and the answers they'd stand behind.
 
-Our [RAG development](/rag-development) and [LLM fine-tuning](/llm-fine-tuning) pages cover how we build each. If a proposal is on your desk, [send it over](/contact).
+Our [RAG development](/rag-development/) and [LLM fine-tuning](/llm-fine-tuning/) pages cover how we build each. If a proposal is on your desk, [send it over](/contact/).

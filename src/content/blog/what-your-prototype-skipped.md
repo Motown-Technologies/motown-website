@@ -31,10 +31,10 @@ For each outside service (payments, email reminders, sign-in), know who owns the
 
 ## The workflow is usually worth keeping
 
-In one rebuild we took on, for [a senior-care operator's low-code prototype](/blog/prototype-to-production-health-data), "submitted by" was a dropdown of six hard-coded names. Anyone with the link could submit as anyone. We kept the screens the team already knew and changed almost everything underneath. A booking flow your tutors and parents already like deserves the same treatment.
+In one rebuild we took on, for [a senior-care operator's low-code prototype](/blog/prototype-to-production-health-data/), "submitted by" was a dropdown of six hard-coded names. Anyone with the link could submit as anyone. We kept the screens the team already knew and changed almost everything underneath. A booking flow your tutors and parents already like deserves the same treatment.
 
 ## Something to try this week
 
 In a test copy of the app with dummy data, sign in as two different parents and try to open each other's bookings, including by calling the app directly. Then restart it and check the bookings are still there. If real records turn out to be exposed in the live app, restrict access right away, and replace any secret key that has leaked.
 
-Our [prototype to production](/prototype-to-production) page covers the rest of the way. If you have an app that's about to meet real customers, [tell us what it does](/contact).
+Our [prototype to production](/prototype-to-production/) page covers the rest of the way. If you have an app that's about to meet real customers, [tell us what it does](/contact/).

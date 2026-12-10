@@ -14,11 +14,11 @@ const { page, category } = Astro.props;
 const posts = page.data;
 const all = await getPosts();
 const filters = [
-    { label: "All", href: "/blog", count: all.length, active: !category },
+    { label: "All", href: "/blog/", count: all.length, active: !category },
     ...Object.entries(CATEGORIES)
         .map(([key, label]) => ({ key, label, count: all.filter((p) => p.data.category === key).length }))
         .filter((c) => c.count > 0)
-        .map((c) => ({ label: c.label, href: `/blog/category/${c.key}`, count: c.count, active: c.key === category })),
+        .map((c) => ({ label: c.label, href: `/blog/category/${c.key}/`, count: c.count, active: c.key === category })),
 ];
 ---
 
@@ -44,7 +44,7 @@ const filters = [
                     <div class="border-t border-ink/30">
                         {posts.map((post) => (
                             <a
-                                href={`/blog/${post.id}`}
+                                href={`/blog/${post.id}/`}
                                 class="group block relative border-b border-ink/30 hover:border-ink transition-colors"
                             >
                                 <span

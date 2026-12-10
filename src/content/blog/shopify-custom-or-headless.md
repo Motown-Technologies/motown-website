@@ -33,4 +33,4 @@ Our view: fix what's losing sales on the platform you have, and go headless only
 
 ## Buy from your own store on a phone
 
-Buy something from your own store on a mid-range phone on mobile data. Note every point where finding a product or checking out gets hard, then ask which of those your current store can fix. Our [Shopify development](/shopify-development) and [headless commerce](/headless-commerce-development) pages cover both routes, and we can [look at the list with you](/contact).
+Buy something from your own store on a mid-range phone on mobile data. Note every point where finding a product or checking out gets hard, then ask which of those your current store can fix. Our [Shopify development](/shopify-development/) and [headless commerce](/headless-commerce-development/) pages cover both routes, and we can [look at the list with you](/contact/).

@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": true,
   "headers": [
     {
       "source": "/(.*)",
@@ -20,6 +21,24 @@
       ]
     },
     {
+      "source": "/:path*/index.md",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://motowntech.com/:path*/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/index.md",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://motowntech.com/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
       "source": "/llms.txt",
       "headers": [
         {
@@ -31,14 +50,20 @@
   ],
   "redirects": [
     {
-      "source": "/go/salesforce-to-custom-crm",
-      "destination": "/salesforce-to-custom-crm?utm_source=linkedin&utm_medium=social&utm_campaign=salesforce-to-custom-crm",
+      "source": "/go/salesforce-to-custom-crm/",
+      "destination": "/salesforce-to-custom-crm/?utm_source=linkedin&utm_medium=social&utm_campaign=salesforce-to-custom-crm",
       "permanent": false
     },
     {
-      "source": "/go/:slug",
-      "destination": "/blog/:slug?utm_source=linkedin&utm_medium=social&utm_campaign=:slug",
+      "source": "/go/:slug/",
+      "destination": "/blog/:slug/?utm_source=linkedin&utm_medium=social&utm_campaign=:slug",
       "permanent": false
-    }
+    },
+    { "source": "/cloudflare-migration/", "destination": "/cloud-migration-services/", "permanent": true },
+    { "source": "/production-ready/", "destination": "/prototype-to-production/", "permanent": true },
+    { "source": "/services/mobile-app-development/", "destination": "/services/mobile-development/", "permanent": true },
+    { "source": "/services/it-consulting/", "destination": "/services/consulting/", "permanent": true },
+    { "source": "/services/cloud-solutions/", "destination": "/services/", "permanent": true },
+    { "source": "/services/digital-marketing/", "destination": "/services/", "permanent": true }
   ]
 }

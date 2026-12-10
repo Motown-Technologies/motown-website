@@ -35,10 +35,10 @@ Google's [page experience guidance](https://developers.google.com/search/docs/ap
 
 Suppose the firm launched a fast site last year. Since then someone added a live chat widget, marketing added two tracking tags, and the new attorney headshots went up straight from the camera. Nobody saw a problem with any single change. Each one still costs something. Full-size photos slow LCP. The widget and tags give the browser more to do, so taps lag. A banner added without space set aside pushes the page around.
 
-That's why we think checking the scores belongs in regular [website maintenance](/website-maintenance), with someone responsible for it.
+That's why we think checking the scores belongs in regular [website maintenance](/website-maintenance/), with someone responsible for it.
 
 ## Try the booking form on a real phone
 
 Take your most important page and do the task a visitor came for, booking a consultation or checking out, on a real phone. Then write down its scores, so the next widget or tracking tag has something to be measured against.
 
-If the numbers worry you, [tell us about your site](/contact).
+If the numbers worry you, [tell us about your site](/contact/).

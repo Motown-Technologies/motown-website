@@ -29,7 +29,7 @@ Then list every system it has to talk to, like the accounting package you invoic
 
 Many people hold the budget back to see what comes in. We'd give a range, because without one a developer can't tell whether you want the smallest version that works or the complete one. Give the deadline and the reason for it too. "Live before our biggest contract renews in March" lets someone plan a smaller first release that makes the date.
 
-Mark each feature as needed at launch or useful later. That list controls the price, and it's hard to write when every feature has a champion. We wrote about making those cuts in [what to build first in an MVP](/blog/mvp-what-to-build-first).
+Mark each feature as needed at launch or useful later. That list controls the price, and it's hard to write when every feature has a champion. We wrote about making those cuts in [what to build first in an MVP](/blog/mvp-what-to-build-first/).
 
 ## What to leave out
 
@@ -48,4 +48,4 @@ A short brief leaves questions open, and a good developer will ask about them. O
 7. Rules you have to follow, like patient records or card payments.
 8. Who on your side decides, and how fast they can answer questions.
 
-Fill in the first two lines this week. Nobody outside your business can write them for you. Then [send it to us](/contact) for a quote.
+Fill in the first two lines this week. Nobody outside your business can write them for you. Then [send it to us](/contact/) for a quote.

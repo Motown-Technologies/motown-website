@@ -31,10 +31,10 @@ The combination to watch for is a tool that reads outside content, can see priva
 
 That's OWASP's guidance and our own practice. Give the AI the least access that does the job: an assistant that drafts replies doesn't need to send them. A person at the agency approves refunds, booking changes and anything that goes to a client. Permissions are enforced outside the model, so when it answers an email it only receives the booking for the client on that thread. If it never gets anyone else's itinerary, no hidden instruction can leak it. Its output gets checked like any other input, and before launch we try the attacks ourselves and then log what it does.
 
-The price is an assistant that does less on its own, with someone approving the expensive steps. We think that's worth paying. If you're still deciding how much freedom a process needs, see [choosing between an AI agent and plain automation](/blog/ai-agent-or-automation).
+The price is an assistant that does less on its own, with someone approving the expensive steps. We think that's worth paying. If you're still deciding how much freedom a process needs, see [choosing between an AI agent and plain automation](/blog/ai-agent-or-automation/).
 
 ## One thing to do this week
 
 Pick one AI feature you run and write down what it reads, what private data it can see and what it can do. If it reads outside content and can act, make sure the worst thing it can do alone is something you could live with.
 
-If you'd like help working through that for an [AI agent](/ai-agent-development) you're building or already running, [get in touch](/contact).
+If you'd like help working through that for an [AI agent](/ai-agent-development/) you're building or already running, [get in touch](/contact/).

@@ -33,14 +33,14 @@ Copying a template policy set is the next. Templates describe a company you aren
 
 Then there's treating the report as a one-off. Buyers usually want a current one every year, so the controls keep running after the first audit.
 
-If your customers are independent pharmacies and nobody has asked, a SOC 2 report is usually a cost with no buyer waiting for it. Investors may still ask about it in [technical due diligence](/blog/technical-due-diligence-explained).
+If your customers are independent pharmacies and nobody has asked, a SOC 2 report is usually a cost with no buyer waiting for it. Investors may still ask about it in [technical due diligence](/blog/technical-due-diligence-explained/).
 
 ## Readiness is the work before the audit
 
-A CPA firm issues the report. Everything before that is readiness: deciding the scope, finding the gaps, closing them and collecting evidence. Keep the scope tight, because everything inside it has to be documented and tested. The chain cares about the inventory app, so your marketing site probably doesn't belong in scope. Rank the gaps by how long they take to fix, since the slowest one sets your timeline. If you bring in help, ask who owns each part and what your own team still has to do. Our [SOC 2 readiness](/soc-2-readiness) page covers how we approach it.
+A CPA firm issues the report. Everything before that is readiness: deciding the scope, finding the gaps, closing them and collecting evidence. Keep the scope tight, because everything inside it has to be documented and tested. The chain cares about the inventory app, so your marketing site probably doesn't belong in scope. Rank the gaps by how long they take to fix, since the slowest one sets your timeline. If you bring in help, ask who owns each part and what your own team still has to do. Our [SOC 2 readiness](/soc-2-readiness/) page covers how we approach it.
 
 ## One thing to do this week
 
 Ask the buyer which report type and scope they need, and by when. Compare that with the controls and evidence you already have. If the dates don't fit, say so early and ask what their security team can review in the meantime.
 
-If a deal is waiting on this, [tell us where things stand](/contact).
+If a deal is waiting on this, [tell us where things stand](/contact/).

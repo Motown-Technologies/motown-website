@@ -23,7 +23,7 @@ The plumber's customers are the web case. Booking a visit and checking on the va
 
 Notifications are the catch. Since iOS 16.4, a web app can [send push notifications on iPhone](https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/), but only after someone adds it to their home screen and says yes. If the product lives on reminders, that's a lot to ask.
 
-For a first version we build a web app by default, and our post on [what to build first in an MVP](/blog/mvp-what-to-build-first) explains why.
+For a first version we build a web app by default, and our post on [what to build first in an MVP](/blog/mvp-what-to-build-first/) explains why.
 
 ## The signs you need an app in the store
 
@@ -38,10 +38,10 @@ If it's only the listing you want, don't wrap your website in a thin app shell. 
 
 Most of a typical business app is rules, data and talking to the server. That part behaves the same on iPhone and Android, so one team can share it across both. Each platform still needs its own testing and some code of its own. The risk is an app that feels slightly wrong on both, so we keep each platform's habits where people would notice, like navigation and gestures.
 
-Two fully native apps earn their cost when performance is the product (heavy graphics, real-time audio, advanced camera work) or when the app lives on the newest phone features. A single native-only need rarely justifies that. We usually build that one part natively and share the rest. Our [cross-platform app development](/cross-platform-app-development) page covers how we approach it.
+Two fully native apps earn their cost when performance is the product (heavy graphics, real-time audio, advanced camera work) or when the app lives on the newest phone features. A single native-only need rarely justifies that. We usually build that one part natively and share the rest. Our [cross-platform app development](/cross-platform-app-development/) page covers how we approach it.
 
 ## One thing to do this week
 
 Write down who would use the app and how often, then the tasks they need to finish on a phone, including the awkward ones: poor signal, a missed notification. If nothing on that list needs more than a browser, build a web app.
 
-If you're weighing this for a product of your own, [tell us what people need to do with it](/contact).
+If you're weighing this for a product of your own, [tell us what people need to do with it](/contact/).

@@ -19,13 +19,13 @@ A language model doesn't fail loudly. It gives an answer that reads well and is 
 
 So for each thing the AI does, the useful question is what happens if it's wrong and nobody looks. If it tags a split bag of kibble as a delivery question, someone sorts it again. If it promises a refund on an opened bag your policy doesn't cover, money goes out or a customer gets let down twice.
 
-That sorts the store's work into three groups. Reading and summarizing emails can run with less review, though a bad summary can still mislead whoever reads it. Replies to customers and refunds get prepared by the AI and approved by a person. Deleting customer records, refunds above a set amount and changing who can see what stay outside the AI's permissions entirely, so the rule holds even when it misreads an instruction. Drawing those lines is most of the design work on an [AI agent](/ai-agent-development).
+That sorts the store's work into three groups. Reading and summarizing emails can run with less review, though a bad summary can still mislead whoever reads it. Replies to customers and refunds get prepared by the AI and approved by a person. Deleting customer records, refunds above a set amount and changing who can see what stay outside the AI's permissions entirely, so the rule holds even when it misreads an instruction. Drawing those lines is most of the design work on an [AI agent](/ai-agent-development/).
 
 ## What we did at an auction house
 
 We built an operations system for an auction house where a vision model reads item photos and drafts the catalog copy. A cataloger reviews each draft and either sends it back with feedback or approves it into inventory. The model never publishes anything on its own, and if the AI provider is failing, the queue stops instead of retrying over and over.
 
-The split worked because the slow part, writing copy for thousands of items, went to the model, and the judgment stayed with the person who knows the collection. The [auction house case study](/case-studies/auction-operations) has the full story.
+The split worked because the slow part, writing copy for thousands of items, went to the model, and the judgment stayed with the person who knows the collection. The [auction house case study](/case-studies/auction-operations/) has the full story.
 
 ## A review screen people can keep up with
 
@@ -37,4 +37,4 @@ Starting with more review than you need is fine. After a few weeks the approval 
 
 Sit with the person who does the approving and ask them to show you a routine item and a hard one. If they can't see why the draft came out the way it did, or can't fix it without starting over, the review step needs work.
 
-If you're planning an AI workflow and want a second opinion on where the checkpoints go, [get in touch](/contact).
+If you're planning an AI workflow and want a second opinion on where the checkpoints go, [get in touch](/contact/).

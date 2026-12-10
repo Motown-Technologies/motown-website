@@ -15,7 +15,7 @@ At an outpatient endoscopy center we worked with, WordPress could now be down fo
 
 The center's staff were comfortable in WordPress and didn't want a new tool. The trouble was what patients got. Without a page cache, WordPress builds every page on the spot for each visitor, using its database and whatever plugins are installed. A cache helps, but visitors still reach the live install, so a bad plugin update or a slow database can still land in front of a patient.
 
-If your complaints are more about running WordPress, like updates nobody trusts and upkeep that eats the week, that's a different problem. We wrote about [when it's time to leave WordPress](/blog/when-to-leave-wordpress). Here, replacing the editor would have thrown away the one part that worked.
+If your complaints are more about running WordPress, like updates nobody trusts and upkeep that eats the week, that's a different problem. We wrote about [when it's time to leave WordPress](/blog/when-to-leave-wordpress/). Here, replacing the editor would have thrown away the one part that worked.
 
 ## We kept WordPress and stopped serving pages from it
 
@@ -37,4 +37,4 @@ We'd suggest this setup when the editors like WordPress and the complaints come 
 
 If someone pitches it to you, ask to see a full publishing cycle, failed build included. Your editors need to know how they'll notice a failure and who helps them publish again.
 
-The [endoscopy center case study](/case-studies/endoscopy-center) has the full build. If your site sounds like theirs, [tell us how your editors publish today](/contact).
+The [endoscopy center case study](/case-studies/endoscopy-center/) has the full build. If your site sounds like theirs, [tell us how your editors publish today](/contact/).

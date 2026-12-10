@@ -29,11 +29,11 @@ Every integration is an outside company that can change underneath you. The stud
 
 Member data raises the stakes. The app holds members' contact details and payment history, so if one of its packages has a known vulnerability, the fix can't wait for next month's cycle. Each platform adds its own updates too: the website plus iPhone and Android apps is three to keep current, and two of them answer to app store reviews.
 
-Software where each update can be tried on a test copy first is cheaper to change than software someone has to check by hand. A product left alone for two years usually needs a catch-up project before routine maintenance can start. If you've taken over one like that, we wrote about [inheriting a codebase that still works](/blog/inherited-codebase).
+Software where each update can be tried on a test copy first is cheaper to change than software someone has to check by hand. A product left alone for two years usually needs a catch-up project before routine maintenance can start. If you've taken over one like that, we wrote about [inheriting a codebase that still works](/blog/inherited-codebase/).
 
 ## A monthly plan or a block of hours
 
-Most [maintenance](/app-maintenance-and-support) runs on a monthly plan or a block of hours. A plan is easier to budget for. A block of hours suits a product that rarely changes but sometimes needs a burst of work.
+Most [maintenance](/app-maintenance-and-support/) runs on a monthly plan or a block of hours. A plan is easier to budget for. A block of hours suits a product that rarely changes but sometimes needs a burst of work.
 
 Either way, ask what the monthly report contains: what was patched, what broke, what was fixed and what needs a decision, in words the studio owner can use. If you never hear from your maintenance provider, you can't tell whether the work is happening.
 
@@ -43,4 +43,4 @@ While your developer still has the whole system in their head, ask which parts d
 
 Then write down who receives alerts and who can approve urgent work, along with what the budget covers. Give a copy to the person running the studios as well as the person running the software.
 
-If your software launched without a plan like this, [tell us what it runs on](/contact).
+If your software launched without a plan like this, [tell us what it runs on](/contact/).

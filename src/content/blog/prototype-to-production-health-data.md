@@ -41,4 +41,4 @@ Before launch, we checked it against realistic data the way we'd check a strange
 
 Keep the workflow your staff helped shape, and review the data boundaries as a separate job. This week, ask someone to show you what an outside account can see, including one that's been set up wrong.
 
-The [senior care case study](/case-studies/senior-care-concierge) covers the full rebuild, and the [general prototype checklist](/blog/what-your-prototype-skipped) covers sign-in, data and deploys. If your prototype is about to hold real records, [tell us what it will hold](/contact).
+The [senior care case study](/case-studies/senior-care-concierge/) covers the full rebuild, and the [general prototype checklist](/blog/what-your-prototype-skipped/) covers sign-in, data and deploys. If your prototype is about to hold real records, [tell us what it will hold](/contact/).

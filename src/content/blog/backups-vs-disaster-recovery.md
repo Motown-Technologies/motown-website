@@ -39,4 +39,4 @@ Around the drill, a sound setup lets you restore the database to the moment befo
 
 Ask whoever runs your software when a backup was last restored and how long it took. If nobody knows, book a restore and time it.
 
-We set this up as part of our [cloud application work](/cloud-application-development) and [database design](/database-design). If you'd like help planning your first drill, [get in touch](/contact).
+We set this up as part of our [cloud application work](/cloud-application-development/) and [database design](/database-design/). If you'd like help planning your first drill, [get in touch](/contact/).

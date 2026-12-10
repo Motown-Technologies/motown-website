@@ -31,7 +31,7 @@ A monthly subscription and a one-off build price cover different time spans and 
 
 The choice is rarely all or nothing. You can keep the bought tools for the standard work and build a thin layer for the part that's specific to you, connected through the tools' APIs (the doors other software uses to read and write their data).
 
-For the agency, that could mean keeping the scheduling app and building a small system for certifications and visit notes that reads from it and writes back to it. The morning export goes away, and the parts of the app that work stay put. Scope that addition the way you'd [scope an MVP](/blog/mvp-what-to-build-first): the smallest thing that removes the workaround.
+For the agency, that could mean keeping the scheduling app and building a small system for certifications and visit notes that reads from it and writes back to it. The morning export goes away, and the parts of the app that work stay put. Scope that addition the way you'd [scope an MVP](/blog/mvp-what-to-build-first/): the smallest thing that removes the workaround.
 
 It only works if the tools you buy have a decent API and let you get your data out. Check both before you sign, even if you have no plans to build anything yet.
 
@@ -39,4 +39,4 @@ It only works if the tools you buy have a decent API and let you get your data o
 
 Ask the people doing the work what they do by hand today and how many hours a week it takes. Price that per month, then compare it with a small addition or a replacement, including upkeep and who would look after it. If a vendor is on your shortlist, ask them to demonstrate your actual workflow, awkward exception included.
 
-We help with [software selection](/software-selection-consulting) and with building the small pieces in between. If your team is working around a tool, [tell us where](/contact).
+We help with [software selection](/software-selection-consulting/) and with building the small pieces in between. If your team is working around a tool, [tell us where](/contact/).

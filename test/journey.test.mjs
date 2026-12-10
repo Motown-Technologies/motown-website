@@ -90,3 +90,10 @@ test("ignores same-site referrers and repeated page-load events", () => {
     assert.equal(f["Pages viewed"], "/about > /contact");
     assert.equal(f["Page before contact"], "/about");
 });
+
+test("labels slash-ended paths like their slash-less versions", () => {
+    const b = browser("https://motowntech.com/about/", "");
+    b.go("/blog/");
+    b.go("/contact/");
+    assert.equal(b.fields()["Came from"], "Blog index");
+});

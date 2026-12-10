@@ -39,4 +39,4 @@ Adding new patients to the practice's newsletter list is a simple one-way flow, 
 
 Pick the connection your team leans on most and ask who gets told when it fails. If nobody owns the alerts, a broken connection can go unnoticed until a patient or customer reports it.
 
-We build these through our [data integration](/data-integration-services) and [API development](/api-development) work. If two of your tools keep disagreeing, [tell us which ones](/contact).
+We build these through our [data integration](/data-integration-services/) and [API development](/api-development/) work. If two of your tools keep disagreeing, [tell us which ones](/contact/).

@@ -42,4 +42,4 @@ Switching everything in one weekend makes a problem hard to pin down. Where the 
 
 Pull last month's invoice and find the few line items that make up most of it, then check whether another platform charges less for those. If one does, price the easy moves on their own, each with its expected saving, the work involved and what it would take to reverse.
 
-We plan and carry out moves like this as part of our [cloud migration](/cloud-migration-services) work. If your bill has crept up, [send us the breakdown](/contact).
+We plan and carry out moves like this as part of our [cloud migration](/cloud-migration-services/) work. If your bill has crept up, [send us the breakdown](/contact/).

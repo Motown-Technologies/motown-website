@@ -23,7 +23,7 @@ An AI feature also fails without any noise. A wrong answer sounds as sure as a r
 
 ## Your inbox is a better test than the demo
 
-Before launch we'd build a test set. For the furniture store, that's fifty or so messages from the last few months of the inbox, wobbly table included. Add a few it should hand to a person, like a sofa that arrived with a torn cushion, and one telling it to ignore its rules (our post on [prompt injection](/blog/prompt-injection-explained) explains why). Next to each message, write down what a good answer says.
+Before launch we'd build a test set. For the furniture store, that's fifty or so messages from the last few months of the inbox, wobbly table included. Add a few it should hand to a person, like a sofa that arrived with a torn cushion, and one telling it to ignore its rules (our post on [prompt injection](/blog/prompt-injection-explained/) explains why). Next to each message, write down what a good answer says.
 
 Every change then runs the whole list before it goes live. Some misses are worse than others. Telling a covered customer they aren't covered should block a change on its own, however well everything else scored. Every real mistake after launch goes on the list too, so it can't come back unnoticed.
 
@@ -31,10 +31,10 @@ You don't need special tools to start. A spreadsheet and someone who knows the p
 
 ## Where a good score still isn't enough
 
-Some mistakes are cheap to undo and some aren't. In the [auction house system](/case-studies/auction-operations) we built, a model drafts catalog copy from item photos. A cataloger reads every draft, sends it back with notes when it's off, and approves it before it becomes inventory. However well the model does, nothing it writes goes live on its own. We'd keep a [person in the loop](/blog/human-in-the-loop-ai) anywhere a wrong answer is hard to take back.
+Some mistakes are cheap to undo and some aren't. In the [auction house system](/case-studies/auction-operations/) we built, a model drafts catalog copy from item photos. A cataloger reads every draft, sends it back with notes when it's off, and approves it before it becomes inventory. However well the model does, nothing it writes goes live on its own. We'd keep a [person in the loop](/blog/human-in-the-loop-ai/) anywhere a wrong answer is hard to take back.
 
 ## One thing to do this week
 
 Pull twenty real customer messages and write down what a good answer to each would say. If your team can't agree on some of them, settle that before anyone calls the feature ready.
 
-If you'd like help building the test set, [tell us about the feature](/contact).
+If you'd like help building the test set, [tell us about the feature](/contact/).

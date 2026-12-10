@@ -27,7 +27,7 @@ Each has a cost. Keeping WordPress for editing keeps a tool she knows, but adds 
 
 ## A clinic that kept WordPress for editing
 
-An endoscopy center we worked with ran its whole site on WordPress. Staff liked editing in it; nobody liked how it loaded for patients. So we kept WordPress as the back office and rebuilt the public site as pages built ahead of time from its content. Staff still edit in the admin they know. Patients never touch WordPress, and if it has a bad day, only staff notice. We wrote up [how that rebuild works](/blog/headless-wordpress-clinic), and the [endoscopy center case study](/case-studies/endoscopy-center) has the details.
+An endoscopy center we worked with ran its whole site on WordPress. Staff liked editing in it; nobody liked how it loaded for patients. So we kept WordPress as the back office and rebuilt the public site as pages built ahead of time from its content. Staff still edit in the admin they know. Patients never touch WordPress, and if it has a bad day, only staff notice. We wrote up [how that rebuild works](/blog/headless-wordpress-clinic/), and the [endoscopy center case study](/case-studies/endoscopy-center/) has the details.
 
 ## What a move involves around the pages
 
@@ -37,4 +37,4 @@ Then the old addresses. Past couples and wedding blogs link to old gallery pages
 
 ## Start with a list this week
 
-Write down the maintenance and publishing problems you actually want to solve, and the work your editors would have to learn if you moved. If the list is short, fix the site you have. If it's long, our [WordPress migration](/migrate-from-wordpress) page covers what moving involves, and we're happy to [go through the list with you](/contact).
+Write down the maintenance and publishing problems you actually want to solve, and the work your editors would have to learn if you moved. If the list is short, fix the site you have. If it's long, our [WordPress migration](/migrate-from-wordpress/) page covers what moving involves, and we're happy to [go through the list with you](/contact/).

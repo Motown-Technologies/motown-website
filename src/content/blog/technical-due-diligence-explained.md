@@ -31,10 +31,10 @@ The cost is time. You need room before the data room opens (the shared folder re
 
 A useful finding explains the problem in plain language and shows the evidence. It says what could happen, how likely that is and what a repair would involve. It separates work needed before the deal from work that can wait until after, and it comes with an owner and an estimated cost, uncertainty included. Then you, your engineers and the investor are discussing the same problem in the same terms.
 
-If you're on the receiving end of a handover instead, we wrote about [inheriting a codebase that still works](/blog/inherited-codebase).
+If you're on the receiving end of a handover instead, we wrote about [inheriting a codebase that still works](/blog/inherited-codebase/).
 
 ## Find the contractor assignments now
 
 Find the signed IP assignment for every contractor who has written code for you. If any are missing, start there, even with no deal on the horizon. Then ask your team to pull together the evidence they already have before anyone orders a new report.
 
-Our [technical due diligence](/technical-due-diligence) page has more on reviews. If a raise or sale is coming up, [talk to us early](/contact).
+Our [technical due diligence](/technical-due-diligence/) page has more on reviews. If a raise or sale is coming up, [talk to us early](/contact/).

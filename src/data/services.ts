@@ -19,7 +19,7 @@ const services: Service[] = [
             "Legacy System Modernization",
             "Cloud-Native Applications",
         ],
-        href: "/services/software-development",
+        href: "/services/software-development/",
     },
     {
         icon: "ai",
@@ -33,7 +33,7 @@ const services: Service[] = [
             "AI Agents & Workflow Automation",
             "MLOps, Guardrails & Monitoring",
         ],
-        href: "/services/ai-development",
+        href: "/services/ai-development/",
     },
     // {
     //     icon: "marketing",
@@ -47,7 +47,7 @@ const services: Service[] = [
     //         "Pay-Per-Click Advertising",
     //         "Analytics & Reporting",
     //     ],
-    //     href: "/services/digital-marketing",
+    //     href: "/services/digital-marketing/",
     // },
     {
         icon: "web",
@@ -61,7 +61,7 @@ const services: Service[] = [
             "Website Maintenance",
             "Performance Optimization",
         ],
-        href: "/services/web-design",
+        href: "/services/web-design/",
     },
     // {
     //     icon: "marketing",
@@ -75,7 +75,7 @@ const services: Service[] = [
     //         "Pay-Per-Click Advertising",
     //         "Analytics & Reporting",
     //     ],
-    //     href: "/services/digital-marketing",
+    //     href: "/services/digital-marketing/",
     // },
     // {
     //     icon: "ai",
@@ -89,7 +89,7 @@ const services: Service[] = [
     //         "Data pipeline readiness & labeling",
     //         "MLOps monitoring & governance",
     //     ],
-    //     href: "/services/ai-integrations",
+    //     href: "/services/ai-integrations/",
     // },
     {
         icon: "mobile",
@@ -103,7 +103,7 @@ const services: Service[] = [
             "Mobile UI/UX Design",
             "App Maintenance & Support",
         ],
-        href: "/services/mobile-development",
+        href: "/services/mobile-development/",
     },
     {
         icon: "automation",
@@ -117,7 +117,7 @@ const services: Service[] = [
             // "Robotic Process Automation (RPA)",
             "Custom Automation Tools",
         ],
-        href: "/services/automation",
+        href: "/services/automation/",
     },
     {
         icon: "consulting",
@@ -131,7 +131,7 @@ const services: Service[] = [
             "Security & Compliance",
             "Project Management",
         ],
-        href: "/services/consulting",
+        href: "/services/consulting/",
     },
 ];
 

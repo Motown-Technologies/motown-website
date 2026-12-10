@@ -43,6 +43,6 @@ If you do go the agent route, set its limits before you give it tools: what it m
 
 ## Mark each step rule or judgment
 
-Sit with the person who does the job today and write the process down, including the exceptions they handle without thinking. Mark each step "rule" or "judgment," then circle the judgment steps where a mistake would be expensive. The rule steps are your [automation](/workflow-automation). The judgment steps are where AI might help, and the circled ones keep a person's final say.
+Sit with the person who does the job today and write the process down, including the exceptions they handle without thinking. Mark each step "rule" or "judgment," then circle the judgment steps where a mistake would be expensive. The rule steps are your [automation](/workflow-automation/). The judgment steps are where AI might help, and the circled ones keep a person's final say.
 
-If your sheet points to an [agent](/ai-agent-development), or you'd like a second opinion on it, [tell us about the process](/contact).
+If your sheet points to an [agent](/ai-agent-development/), or you'd like a second opinion on it, [tell us about the process](/contact/).

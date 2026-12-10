@@ -17,7 +17,7 @@ Most ownership problems start in that first week. Our advice: open every account
 
 Under US law, commissioned work only counts as "work made for hire" if it falls into one of nine listed categories and both sides sign a written agreement saying so, as the US Copyright Office's [circular on works made for hire](https://www.copyright.gov/circs/circ30.pdf) explains. Custom software often doesn't fit, so development contracts usually include a clause assigning the intellectual property to the client.
 
-So before the landscaper's developer starts, that clause should be signed and should cover anyone the developer brings in to help. Have a lawyer review the contract itself. Contractor code with no assignment on file is one of the gaps a [technical due diligence](/technical-due-diligence) looks for before a raise or a sale.
+So before the landscaper's developer starts, that clause should be signed and should cover anyone the developer brings in to help. Have a lawyer review the contract itself. Contractor code with no assignment on file is one of the gaps a [technical due diligence](/technical-due-diligence/) looks for before a raise or a sale.
 
 ## The accounts are where the risk sits
 
@@ -31,8 +31,8 @@ The same goes for the services the app depends on: the card processor that takes
 
 ## The handover should include how to run it
 
-Make documentation part of the agreed handover: how to run the app on a new machine, how to put out a change, where each secret is stored, and which outside services it uses. Picture the landscaper's next developer on their first morning. If they need the old one on the phone to get it running, the handover isn't finished. We wrote about receiving that kind of handover in [taking over someone else's codebase](/blog/inherited-codebase).
+Make documentation part of the agreed handover: how to run the app on a new machine, how to put out a change, where each secret is stored, and which outside services it uses. Picture the landscaper's next developer on their first morning. If they need the old one on the phone to get it running, the handover isn't finished. We wrote about receiving that kind of handover in [taking over someone else's codebase](/blog/inherited-codebase/).
 
 ## Whose name is on the domain
 
-Look up your domain with ICANN's lookup tool and see whose name is on it as the [registrant](https://www.icann.org/registrants). If it's not your company's, start there, while the person who registered it still answers your emails. If you're about to hire one, [we can help you set it up](/contact).
+Look up your domain with ICANN's lookup tool and see whose name is on it as the [registrant](https://www.icann.org/registrants). If it's not your company's, start there, while the person who registered it still answers your emails. If you're about to hire one, [we can help you set it up](/contact/).

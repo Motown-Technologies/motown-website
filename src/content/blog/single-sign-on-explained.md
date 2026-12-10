@@ -23,7 +23,7 @@ Two standards do most of this work: [SAML 2.0](https://www.oasis-open.org/standa
 
 Without SSO, someone at the firm has to remember every tool the designer had an account in and close each one, and something usually gets missed. With SSO, disabling one account stops them signing in to every connected app. Revoke their active sessions at the same time, because a file-sharing app they're already signed in to can keep them in until that session ends.
 
-Security rules get set once, too. Require a second factor in the identity provider and every connected app inherits it. If you're working toward [SOC 2](/soc-2-readiness), or a large client sends a security questionnaire, you'll be asked how you grant and remove access, and one directory gives you a clear answer.
+Security rules get set once, too. Require a second factor in the identity provider and every connected app inherits it. If you're working toward [SOC 2](/soc-2-readiness/), or a large client sends a security questionnaire, you'll be asked how you grant and remove access, and one directory gives you a clear answer.
 
 ## Signing in and having an account are different things
 
@@ -38,10 +38,10 @@ Many vendors include SSO only on their more expensive plans. Before the firm sig
 
 Ask the fourth even if the others check out. If staff can still sign in with a password, someone who has left may have a way back in that SSO never closed.
 
-The same questions come back from the other side if you [build your own software](/web-application-development). Larger customers often ask whether your product supports SSO before they'll buy.
+The same questions come back from the other side if you [build your own software](/web-application-development/). Larger customers often ask whether your product supports SSO before they'll buy.
 
 ## Before the next person leaves
 
 Sit down with whoever handles IT and list which apps require the company login, which allow a separate password and which accounts still get removed by hand. Keep that list with the person responsible for access.
 
-If your own software needs to work with company logins, [tell us about it](/contact).
+If your own software needs to work with company logins, [tell us about it](/contact/).

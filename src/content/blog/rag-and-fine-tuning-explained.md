@@ -19,7 +19,7 @@ A model answers from two places. One is what it absorbed in training, stored in 
 
 ## RAG changes what the model reads
 
-RAG looks things up before answering. The term comes from a [2020 research paper](https://arxiv.org/abs/2005.11401) from Facebook AI Research. Your documents are split into passages and indexed so they can be found by meaning, usually with [vector embeddings](/blog/vector-embeddings-explained), and by exact words. The customer's question triggers a search, and the best passages go to the model with an instruction to answer from them and say which ones it used.
+RAG looks things up before answering. The term comes from a [2020 research paper](https://arxiv.org/abs/2005.11401) from Facebook AI Research. Your documents are split into passages and indexed so they can be found by meaning, usually with [vector embeddings](/blog/vector-embeddings-explained/), and by exact words. The customer's question triggers a search, and the best passages go to the model with an instruction to answer from them and say which ones it used.
 
 Think of an open-book exam. Change the refund rule, update the index, and the next answer uses the new wording. The model itself never changes.
 
@@ -44,4 +44,4 @@ The two can work together: retrieval supplies this week's refund rule while a tu
 
 Before either, write clear instructions and include a few good examples in the prompt. For many tasks that's enough. Even when it isn't, it gives you a baseline to measure anything fancier against.
 
-This week, pick five real refund questions your customers asked recently and write down the answers you'd accept. That's the start of a test set, and it'll tell you more about any proposal than its name does. When you're ready to choose, read [how to get AI to answer from your company documents](/blog/rag-or-fine-tuning), see our [RAG development](/rag-development) and [fine-tuning](/llm-fine-tuning) pages, or [ask us](/contact).
+This week, pick five real refund questions your customers asked recently and write down the answers you'd accept. That's the start of a test set, and it'll tell you more about any proposal than its name does. When you're ready to choose, read [how to get AI to answer from your company documents](/blog/rag-or-fine-tuning/), see our [RAG development](/rag-development/) and [fine-tuning](/llm-fine-tuning/) pages, or [ask us](/contact/).

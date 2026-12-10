@@ -33,10 +33,10 @@ Keep it when one person owns it, when it's for analysis or a one-off calculation
 
 Every formula and workaround records how things actually get done, exceptions included: the venue that won't let caterers in before 4 p.m., the client who only answers texts. Write it all down before anyone designs a screen, then agree what a client, an event and a menu mean, and which links between them must stay intact. That's where the duplicates surface, and a new screen won't settle a disagreement about the records underneath. Import the data and keep the old sheet running alongside until the team trusts the new system.
 
-The [auction house project](/blog/auction-house-spreadsheets) shows one version of that move, and our [spreadsheet to app](/spreadsheet-to-app) page has more.
+The [auction house project](/blog/auction-house-spreadsheets/) shows one version of that move, and our [spreadsheet to app](/spreadsheet-to-app/) page has more.
 
 ## One thing to do this week
 
 Ask the person who knows the workbook to walk you through a normal day and a difficult one. Write down the exceptions as well as the formulas. That list is most of the brief for whatever replaces the sheet.
 
-If your business runs on a sheet like this, [tell us what's in it](/contact).
+If your business runs on a sheet like this, [tell us what's in it](/contact/).

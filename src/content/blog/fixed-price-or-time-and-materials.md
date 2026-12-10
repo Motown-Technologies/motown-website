@@ -29,7 +29,7 @@ You can also change direction without renegotiating. If your first patients show
 
 Nobody has looked yet at how the clinic's practice software lets other systems connect. A fixed quote has to price the worst case. A time-and-materials quote can only give a range until someone looks. In that spot we'd pay for a short fixed-price discovery and get the build quoted after.
 
-Another option fixes the date and budget and lets the scope move, so a new requirement means something else waits. The post on [choosing an MVP scope](/blog/mvp-what-to-build-first) goes through that decision.
+Another option fixes the date and budget and lets the scope move, so a new requirement means something else waits. The post on [choosing an MVP scope](/blog/mvp-what-to-build-first/) goes through that decision.
 
 ## What to ask of either quote
 
@@ -42,4 +42,4 @@ Another option fixes the date and budget and lets the scope move, so a new requi
 
 Ask both developers to price the same first phase and list their assumptions and exclusions. If the quotes still differ, you'll have something concrete to discuss beyond the number at the bottom.
 
-If you're weighing quotes for an [MVP](/mvp-development), [tell us about the project](/contact).
+If you're weighing quotes for an [MVP](/mvp-development/), [tell us about the project](/contact/).

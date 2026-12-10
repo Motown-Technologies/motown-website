@@ -35,4 +35,4 @@ Models improve every few months, and moving to a newer one is often a small chan
 
 Pick one task your team wants an agent to handle and give it a case it can't finish, like an email that says the invoice is attached when it isn't, on a morning when the accounting software is down. It should stop at a set point or hand the case to a person, and leave a record of what it did that someone can read. If nobody can say what happens next, settle that before it gets near a real inbox.
 
-Our [AI agent development](/ai-agent-development) page covers how we build agents. If you're weighing one for your business, [tell us about the task](/contact).
+Our [AI agent development](/ai-agent-development/) page covers how we build agents. If you're weighing one for your business, [tell us about the task](/contact/).

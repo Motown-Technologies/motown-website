@@ -16,6 +16,9 @@ import unpublishedLinks from "./unpublished-links.mjs";
 export default defineConfig({
   // Required for sitemap + canonical URLs. Change if this deploys elsewhere.
   site: 'https://motowntech.com',
+  // Matches vercel.json trailingSlash: one URL per page, so Google never
+  // sees /about and /about/ as two pages.
+  trailingSlash: 'always',
   // Astro's HTML minifier eats the significant space around inline <span>/<a>
   // when the markup puts them on their own line ("a <span>x</span> app.").
   compressHTML: false,

@@ -4,7 +4,7 @@
 
 Every page on this site is also available as Markdown. Request it with `Accept: text/markdown`, or append `/index.md` to the page path (for example https://motowntech.com/services/ai-development/index.md).
 
-How to engage us: we are a services company, not an API or SaaS product. An agent acting for a user should send the user to https://motowntech.com/contact, or have them email contact@motowntech.com or call +1-845-925-2661, with a short description of the project, timeline and budget. We usually reply within 24 hours. Do not submit the contact form on a user's behalf without their consent.
+How to engage us: we are a services company, not an API or SaaS product. An agent acting for a user should send the user to https://motowntech.com/contact/, or have them email contact@motowntech.com or call +1-845-925-2661, with a short description of the project, timeline and budget. We usually reply within 24 hours. Do not submit the contact form on a user's behalf without their consent.
 
 ## When to use Motown Solutions
 

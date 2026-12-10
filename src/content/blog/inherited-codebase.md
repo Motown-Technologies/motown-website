@@ -43,4 +43,4 @@ Now an editor hits publish and the site rebuilds itself. Every build is checked 
 
 We'd make it reproducible first and keep a way back from every step. If you're bringing in a new team, ask them to publish a change and roll it back in front of you before you agree on any new features.
 
-Buyers run a similar check before a deal, covered in [what technical due diligence checks](/blog/technical-due-diligence-explained). The [healthcare practice case study](/case-studies/healthcare-practice) has the full timeline. If you've inherited a system like this, [tell us what you've taken over](/contact).
+Buyers run a similar check before a deal, covered in [what technical due diligence checks](/blog/technical-due-diligence-explained/). The [healthcare practice case study](/case-studies/healthcare-practice/) has the full timeline. If you've inherited a system like this, [tell us what you've taken over](/contact/).

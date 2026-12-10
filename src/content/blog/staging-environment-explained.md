@@ -39,10 +39,10 @@ On a donation platform we're building, staging updates automatically as work is 
 
 If the app takes bookings or payments, holds customer records or connects to other systems, you need staging. A small second copy costs far less than one bad release on a busy night.
 
-The restaurants' menu site, with no logins and no data, can go straight live after a quick preview. So can a prototype nobody relies on yet. Once real users or real data arrive, staging belongs in the plan. It's one of the gaps we cover in [what an AI-built prototype needs before real users arrive](/blog/what-your-prototype-skipped), and part of how we approach [cloud application development](/cloud-application-development).
+The restaurants' menu site, with no logins and no data, can go straight live after a quick preview. So can a prototype nobody relies on yet. Once real users or real data arrive, staging belongs in the plan. It's one of the gaps we cover in [what an AI-built prototype needs before real users arrive](/blog/what-your-prototype-skipped/), and part of how we approach [cloud application development](/cloud-application-development/).
 
 ## Ask where changes go before customers see them
 
 Ask your developer four questions. Where do changes go before customers see them? How close is that to the live app? Who signs off there? And if a release goes wrong, how long does going back take, and when did anyone last try it?
 
-If the answers worry you, [tell us how your releases work today](/contact).
+If the answers worry you, [tell us how your releases work today](/contact/).

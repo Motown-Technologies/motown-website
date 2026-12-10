@@ -19,7 +19,7 @@ We'd start by writing out the journey from the user's problem to the point where
 
 A short list leaves room to make that one journey work properly. Customers need to understand the screens, order from whatever phone they have and recover when a card is declined. The journey also needs its foundations: sign-in and permissions that fit, storage you can trust, and a way to release and roll back changes. The deposit goes in the first version because payment is part of the question you're testing.
 
-Ordering a cake works fine in a browser, so a responsive web version is the place to start. A product that needs more from the phone should go through [whether it needs an installed app](/blog/native-cross-platform-or-web-app) before anyone commits to one.
+Ordering a cake works fine in a browser, so a responsive web version is the place to start. A product that needs more from the phone should go through [whether it needs an installed app](/blog/native-cross-platform-or-web-app/) before anyone commits to one.
 
 ## "Later" needs a reason written beside it
 
@@ -39,4 +39,4 @@ The code and hosting belong in your company's own accounts, with setup notes and
 
 At your next scope meeting, ask what a first customer must be able to finish and what you need to learn from it. Write the excluded features down next to the included ones, each with its reason, so everyone leaves with the same release in mind.
 
-Our [MVP development](/mvp-development) page covers how we build first versions. If your list keeps growing, [tell us what you're building](/contact).
+Our [MVP development](/mvp-development/) page covers how we build first versions. If your list keeps growing, [tell us what you're building](/contact/).

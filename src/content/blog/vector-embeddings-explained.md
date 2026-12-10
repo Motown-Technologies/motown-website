@@ -39,4 +39,4 @@ Say the shared drive also holds your dealer price lists and the discount each co
 
 Collect a few dozen searches your team gave up on, along with the passages they should have found, and include part numbers if you use them. Bring that list to any vendor, us included. Without it, search quality gets judged by reading a handful of answers, and a system can look fine that way while getting the hard questions wrong.
 
-Our [RAG development](/rag-development) page covers how we build search over company documents. If your team keeps giving up on searches, [tell us what they can't find](/contact).
+Our [RAG development](/rag-development/) page covers how we build search over company documents. If your team keeps giving up on searches, [tell us what they can't find](/contact/).

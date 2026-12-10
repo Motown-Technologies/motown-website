@@ -31,4 +31,4 @@ Members share a lot here, so each record is treated as hers. Closing an account 
 
 Start with what your community needs between events. That's the part hardest to hold in anyone's head, and it's where software helps a stretched staff most. We'd also ask early about any date or ritual your members keep, because it decides how reminders have to work.
 
-The [case study](/case-studies/nonprofit-community) covers the full build. If you're running a community like this, [tell us what your members need between events](/contact).
+The [case study](/case-studies/nonprofit-community/) covers the full build. If you're running a community like this, [tell us what your members need between events](/contact/).

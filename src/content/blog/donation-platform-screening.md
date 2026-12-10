@@ -37,4 +37,4 @@ Checking whether a charity is registered looks like the same feature, since both
 
 Pick each default by asking what a wrong answer costs: a problematic payment let through, or a legitimate donor turned away. Then sit down with whoever handles compliance and walk through two cases, a possible match and a screening service that's down. Decide who reviews the case, what the donor sees and what you keep.
 
-The [donation platform case study](/case-studies/donation-platform) covers the rest of the build, including how grants stay safe when a payment partner might process a request twice. If you're building something that moves money for other organizations, [tell us how the money moves](/contact).
+The [donation platform case study](/case-studies/donation-platform/) covers the rest of the build, including how grants stay safe when a payment partner might process a request twice. If you're building something that moves money for other organizations, [tell us how the money moves](/contact/).

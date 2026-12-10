@@ -17,13 +17,13 @@ Technical debt is the extra work of changing software whose earlier design or sh
 
 Some of it was a sensible choice. Launching with a simple checkout to find out whether people would order bouquets online was the right call, as long as someone planned to pay it back.
 
-Most of it built up without anyone deciding. The shop added weekly subscriptions, then same-day delivery, and each time the software got bent to fit. Contractors came and went, each leaving their own style. If the first version was a prototype that went straight to production, we've written about [what those prototypes usually skip](/blog/what-your-prototype-skipped). Some of it is just what an early version looks like once the company outgrows it, which isn't anyone's fault.
+Most of it built up without anyone deciding. The shop added weekly subscriptions, then same-day delivery, and each time the software got bent to fit. Contractors came and went, each leaving their own style. If the first version was a prototype that went straight to production, we've written about [what those prototypes usually skip](/blog/what-your-prototype-skipped/). Some of it is just what an early version looks like once the company outgrows it, which isn't anyone's fault.
 
 ## You can see it without reading code
 
 The two-week question and the broken report are typical. Other signs turn up in schedules and support tickets. Estimates keep growing, and engineers hedge them more each time. One person understands how delivery fees and same-day cutoffs are worked out, and everyone waits for them. Updates keep getting postponed because the software feels unsafe to touch. Any of these can have another cause, but several at once usually mean debt.
 
-You pay for it in features that cost more and ship later, outages that reach customers and good engineers leaving because the work is frustrating. It also comes up when you raise money or sell the company, because a buyer's [technical review](/blog/technical-due-diligence-explained) may weigh it.
+You pay for it in features that cost more and ship later, outages that reach customers and good engineers leaving because the work is frustrating. It also comes up when you raise money or sell the company, because a buyer's [technical review](/blog/technical-due-diligence-explained/) may weigh it.
 
 ## Paying it down where it hurts beats a rewrite
 
@@ -37,4 +37,4 @@ The tradeoff is patience. You keep shipping while the debt comes down over month
 
 Ask your team which part of the system they're most nervous about changing, and why. Then ask what they'd fix first if they had two free weeks. Put a cost and a priority against the answers.
 
-If the nervous answer turns out to be most of the system, our [legacy system modernization](/legacy-system-modernization) page covers how we approach that. Or [tell us what you're working with](/contact).
+If the nervous answer turns out to be most of the system, our [legacy system modernization](/legacy-system-modernization/) page covers how we approach that. Or [tell us what you're working with](/contact/).

@@ -41,4 +41,4 @@ Set a spending alert with the provider, and track usage per salon inside your pr
 
 Ask for a cost estimate at expected usage and at that uncomfortable higher volume. Then write down who gets the spending alerts and what they do when the limit is reached.
 
-Our [AI integration services](/ai-integration-services) page covers how we scope this. If you want the numbers worked out, [tell us what the feature does](/contact).
+Our [AI integration services](/ai-integration-services/) page covers how we scope this. If you want the numbers worked out, [tell us what the feature does](/contact/).

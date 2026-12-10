@@ -2,14 +2,14 @@ import { ChevronDown, Menu, X } from "lucide-react"
 import { useEffect, useRef, useState } from "react"
 import logo from "../img/motown_solutions_logo.png"
 
-// "/about/" and "/about" are the same page.
-const normalize = (path: string) => path.replace(/\/+$/, "") || "/"
+// "/about/" and "/about" are the same page; links all end in a slash.
+const normalize = (path: string) => path.replace(/\/*$/, "/")
 
 const links = [
   { name: "Home", href: "/" },
-  { name: "About", href: "/about" },
-  { name: "Case Studies", href: "/case-studies" },
-  { name: "Blog", href: "/blog" },
+  { name: "About", href: "/about/" },
+  { name: "Case Studies", href: "/case-studies/" },
+  { name: "Blog", href: "/blog/" },
 ]
 
 // Rendered on the server with the real path so the active link is right
@@ -52,19 +52,19 @@ export function Navigation({ pathname: initialPath = "/" }: { pathname?: string 
   }, [])
 
   const services = [
-    { name: "Software Development", href: "/services/software-development" },
-    { name: "AI Development", href: "/services/ai-development" },
-    { name: "Web Design & Development", href: "/services/web-design" },
-    { name: "Mobile Development", href: "/services/mobile-development" },
-    { name: "Automation", href: "/services/automation" },
-    { name: "Consulting", href: "/services/consulting" },
+    { name: "Software Development", href: "/services/software-development/" },
+    { name: "AI Development", href: "/services/ai-development/" },
+    { name: "Web Design & Development", href: "/services/web-design/" },
+    { name: "Mobile Development", href: "/services/mobile-development/" },
+    { name: "Automation", href: "/services/automation/" },
+    { name: "Consulting", href: "/services/consulting/" },
   ]
 
   const linkBase =
     "inline-flex items-center font-mono text-xs uppercase tracking-[0.15em] leading-none hover:text-accent transition-colors"
   // A section stays active on its child pages (/blog/some-post marks Blog).
   const inSection = (href: string) =>
-    href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(href + "/")
+    href === "/" ? pathname === "/" : pathname.startsWith(href)
   const current = (href: string) => (pathname === href ? "page" : undefined)
   // linkBase carries no color so the active color can't lose a cascade fight with text-ink.
   const linkState = (href: string) =>
@@ -101,9 +101,9 @@ export function Navigation({ pathname: initialPath = "/" }: { pathname?: string 
 
               <div className="relative group inline-flex items-center">
                 <a
-                  href="/services"
-                  className={`${linkBase} gap-1 ${linkState("/services")}`}
-                  aria-current={current("/services")}
+                  href="/services/"
+                  className={`${linkBase} gap-1 ${linkState("/services/")}`}
+                  aria-current={current("/services/")}
                   aria-haspopup="menu"
                 >
                   Services
@@ -145,7 +145,7 @@ export function Navigation({ pathname: initialPath = "/" }: { pathname?: string 
               </div>
 
               <a
-                href="/contact"
+                href="/contact/"
                 className="group inline-flex items-center gap-2 bg-ink text-paper font-mono text-xs uppercase tracking-[0.15em] px-5 py-3 border-2 border-ink hover:bg-paper hover:text-ink transition-colors"
               >
                 Start Project
@@ -231,7 +231,7 @@ export function Navigation({ pathname: initialPath = "/" }: { pathname?: string 
                 </div>
 
                 <a
-                  href="/contact"
+                  href="/contact/"
                   className="mt-4 inline-flex items-center justify-center gap-2 bg-ink text-paper font-mono text-xs uppercase tracking-[0.15em] px-5 py-3 border-2 border-ink"
                   onClick={() => setIsMobileMenuOpen(false)}
                 >

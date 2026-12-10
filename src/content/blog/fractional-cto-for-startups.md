@@ -15,7 +15,7 @@ Before hiring a CTO, part time or full time, work out what's missing: experience
 
 ## The rewrite is rarely the only call waiting
 
-Without a technical lead, the open questions pile up. Someone has to plan what to build next against the runway, work out what the clinic chain's [SOC 2 questions](/soc-2-readiness) require, and decide who the next engineer should be and how to interview for that role. Before the next raise, someone has to make sure the code holds up when [investors look at it](/blog/technical-due-diligence-explained).
+Without a technical lead, the open questions pile up. Someone has to plan what to build next against the runway, work out what the clinic chain's [SOC 2 questions](/soc-2-readiness/) require, and decide who the next engineer should be and how to interview for that role. Before the next raise, someone has to make sure the code holds up when [investors look at it](/blog/technical-due-diligence-explained/).
 
 These gaps are hard to spot while everyone's busy. A stack picked from a blog post, or an agency build nobody in-house can maintain, seems reasonable until the team has to live with it. Reversing those choices takes time.
 
@@ -41,4 +41,4 @@ Look at the team you already have as well. A senior engineer may need clearer au
 
 List the last few technical decisions that stalled. For each, write down who could have made the call and what stopped them. Shape the role from that list before you pick a title.
 
-Our [fractional CTO](/fractional-cto) and [startup consulting](/startup-consulting) pages cover the help we offer. If decisions keep stalling on your team, [tell us which ones](/contact).
+Our [fractional CTO](/fractional-cto/) and [startup consulting](/startup-consulting/) pages cover the help we offer. If decisions keep stalling on your team, [tell us which ones](/contact/).

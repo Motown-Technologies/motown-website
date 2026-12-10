@@ -29,7 +29,7 @@ The MCP project's [security best practices](https://modelcontextprotocol.io/docs
 
 Where the server came from matters too. A local MCP server is a program running on the manager's computer with their permissions, so install it like any software, from sources you trust.
 
-Then there's what the assistant reads. Cafes send orders by email, and an email arriving through a tool can carry hidden instructions, such as a line telling the assistant to mark an invoice paid. We wrote about that in [prompt injection explained](/blog/prompt-injection-explained).
+Then there's what the assistant reads. Cafes send orders by email, and an email arriving through a tool can carry hidden instructions, such as a line telling the assistant to mark an invoice paid. We wrote about that in [prompt injection explained](/blog/prompt-injection-explained/).
 
 If you go further and build an agent that acts on its own, the same questions apply: what it may do alone, what needs approval and what gets logged. Those decisions need an owner before any tool that changes data goes live.
 
@@ -41,4 +41,4 @@ Your customers will increasingly expect to use your product from inside their AI
 
 Count the requests you've had from customers or staff to use your system through an AI assistant. If there are some, an MCP server is worth looking into. If there aren't, spend the time on the API it would sit on.
 
-Our [AI integration services](/ai-integration-services) page has more on connecting AI to your systems, or [tell us what you'd like connected](/contact).
+Our [AI integration services](/ai-integration-services/) page has more on connecting AI to your systems, or [tell us what you'd like connected](/contact/).

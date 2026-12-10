@@ -33,4 +33,4 @@ You don't need to run an auction house to have this problem. The first sign here
 
 If that sounds familiar, start with one recent disagreement about an item or an order. Trace where each version came from and decide who should own that information. You may be able to fix part of the process before replacing any software.
 
-The [auction operations case study](/case-studies/auction-operations) covers the inventory system and the catalogers' review step. If your team is ready to [move off spreadsheets](/spreadsheet-to-app), [tell us how it works today](/contact).
+The [auction operations case study](/case-studies/auction-operations/) covers the inventory system and the catalogers' review step. If your team is ready to [move off spreadsheets](/spreadsheet-to-app/), [tell us how it works today](/contact/).
