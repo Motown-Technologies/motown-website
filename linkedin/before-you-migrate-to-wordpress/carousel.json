@@ -1,0 +1,25 @@
+{
+    "cover": "Pages or a working site? A pre-migration list",
+    "slides": [
+        {
+            "title": "Do customers log in?",
+            "body": "Accounts and member areas are work. List what each logged-in person can see and do."
+        },
+        {
+            "title": "Does money or a booking change hands?",
+            "body": "Payments, deposits, bookings and quotes each need a plan on WordPress, usually a plugin."
+        },
+        {
+            "title": "Do rules decide the answer?",
+            "body": "Waitlists, pricing tiers and eligibility live in old code. Write each rule down before anyone rebuilds it."
+        },
+        {
+            "title": "Who updates each plugin?",
+            "body": "Every plugin that touches this work needs updates for good. Name who owns them."
+        },
+        {
+            "title": "Who edits the pages?",
+            "body": "If staff only need to edit pages, a content system beside your working site can cover it."
+        }
+    ]
+}
