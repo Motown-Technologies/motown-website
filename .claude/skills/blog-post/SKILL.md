@@ -69,9 +69,14 @@ topics, `software` for everything else), `relatedPages` (the site paths the post
   Link to the relevant service or case-study pages and end with a line
   pointing to /contact.
 
-## 3. Humanize
+## 3. Copy-edit, then humanize
 
-Run the `humanizer` skill in embedded mode on the title, description and body.
+Run the `copy-editing` skill on the draft (review mode: the clarity, voice,
+"so what" and specificity sweeps, then its AI-tell check). Follow the
+limits in `CLAUDE.md`: no proof, emotion or zero-risk sweeps, and no
+invented numbers; write `[NEED: ...]` and ask when a fact is missing.
+
+Then run the `humanizer` skill in embedded mode on the title, description and body.
 The final text must have no em or en dashes. Use American spelling (color, license, organize, catalog).
 
 ## 4. Title card (always)
@@ -131,6 +136,11 @@ which is fine.
   running. Give the user the URL `/blog/<slug>`.
 
 ## 7. LinkedIn post and carousel
+
+Follow the `linkedin-skills:linkedin-post-writer` rules as adapted in the
+LinkedIn section of `CLAUDE.md` (no question opener, no number-first hook,
+one contrast and one triple at most, no reveal bridges, no hashtags). Then
+run `copy-editing` and `humanizer` on the result.
 
 Everything for LinkedIn lives in `linkedin/<slug>/` (see
 `linkedin/backups-vs-disaster-recovery/` for the voice to match). Run the
