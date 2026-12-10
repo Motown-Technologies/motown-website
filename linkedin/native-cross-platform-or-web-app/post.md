@@ -2,30 +2,29 @@
 
 ## Post 1: native text
 
-For a first version, we build a web app by default. If you do need one in the app store, build it once for both iPhone and Android.
+"We need an app" can mean three different builds, and the cost difference is huge.
 
-A tenant reporting a repair needs a form, a photo upload and a status page. A browser handles that with no store review, and nobody installs an app for something they do now and then.
+Take a plumbing company.
 
-An installed app earns its place when:
+The customer with a dripping tap uses it once a year, maybe twice. They want to send a photo and know when the van is coming. They won't install anything for that. A web app they open from a text message does the job and costs the least to build.
 
-• The camera or location is central and used every day.
-• People work without a signal and need changes to sync later.
-• Notifications are part of how the product works, like a reminder to take a dose.
-• Customers expect to find you in the App Store or Google Play.
+The technicians are in it all day, often in a basement with no signal, taking photos and notes that sync to the office once they're back in range. That needs a real installed app. One cross-platform build usually covers both iPhone and Android, offline sync included.
 
-Notifications are the catch for web apps. Since iOS 16.4 they can send them on iPhone, but only after someone adds the site to their home screen, and most people don't.
+Separate native apps, one for iPhone and one for Android, cost roughly twice as much to build and maintain. They're worth it when the app pushes the phone hard, like heavy graphics or the newest hardware features. Most service businesses never get there.
 
-Once you need an app, most of it is business rules, data and talking to the server, which work the same on both platforms. One team can build that once. When one feature really needs native code, we usually build that piece natively and share the rest.
+So before anyone quotes you, write down who uses it and how often.
 
-A website in a thin app wrapper tends to fail Apple's review. If you need the listing, build a real app.
+Twice a year: a web app.
+All day: one cross-platform app.
+Pushing the hardware: native.
 
-We wrote up how we'd make that call, and where each option breaks down. Link's in the comments.
+We wrote up when native is actually worth the cost. Link in the first comment.
 
 ## Post 2: carousel (~/Documents/Motown Carousels/native-cross-platform-or-web-app.pdf)
 
 Document title: Five questions before you build a mobile app
 
-Answer these before anyone picks a framework, and you'll know whether you need a web app, a cross-platform app or native code. The last slide shows how to read your answers.
+Answer these before anyone quotes you for an app, and you'll know whether you need a web app, a cross-platform app or native code. The last slide shows how to read your answers.
 
 ## First comment (both posts)
 

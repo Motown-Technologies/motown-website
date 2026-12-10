@@ -9,37 +9,34 @@ relatedPages: ["/data-integration-services", "/api-development"]
 category: software
 ---
 
-A deposit clears in Stripe, but someone still marks the booking as paid by hand. A customer changes their address, and two departments update different copies. Connecting the tools sounds simple until both hold information the business relies on.
+Say you run a dental practice that takes a deposit when a patient books a cleaning. The deposit clears in Stripe, the card payment service, and then a receptionist opens the booking system and marks the appointment paid by hand. Every so often one gets missed, and a patient who already paid gets a reminder to pay.
+
+Connecting the two systems fixes that, and it's usually worth doing. The tradeoff is that the connection becomes something someone has to own, because it can break without anyone noticing.
 
 ## Two ways for software to talk
 
-An API is a list of requests a piece of software will accept, with replies another program can read. Your accounting system might accept "give me all unpaid invoices" or "create this customer." With an API, whoever wants something has to ask. Asking on a schedule, every five minutes or every night, is called polling.
+An API is a list of requests a piece of software will accept, with replies another program can read. Your booking system might accept "give me today's appointments" or "mark this one paid." With an API, whoever wants something has to ask. Asking on a schedule, every five minutes or every night, is called polling.
 
-A webhook works the other way round. You give a system a web address, and it sends a message there the moment something happens: a payment succeeds, a form is submitted, an order ships.
-
-Say a dental practice takes deposits through Stripe. With a webhook, Stripe tells the booking system as soon as a deposit clears, and the appointment confirms itself. Without one, the booking system checks every so often, or a receptionist does.
+A webhook works the other way round. You give a system a web address, and it sends a message there the moment something happens. With a webhook, Stripe tells the booking system as soon as the deposit clears, and the appointment confirms itself.
 
 ## The part nobody sees gets skipped
 
-The receiving side has to be built for webhooks, and [Stripe's documentation](https://docs.stripe.com/webhooks) sets out rules that apply to most providers. Anyone can send a request to your web address, so every message has to be checked as genuine. Without that check, a forged "payment succeeded" could mark an order as paid. The same event can arrive twice, and Stripe doesn't guarantee events arrive in order. The receiver should reply at once and do the work afterwards, because a slow or offline receiver gets retried, in Stripe's live mode for up to three days.
+The receiving side has to be built for webhooks, and [Stripe's documentation](https://docs.stripe.com/webhooks) sets out rules that apply to most providers. Anyone can send a request to the practice's web address, so every message has to be checked as genuine. Without that check, a forged "payment succeeded" could confirm an appointment nobody paid for. The same event can arrive twice, and Stripe doesn't guarantee events arrive in order. The receiver should reply at once and do the work afterwards, because a slow or offline receiver gets retried, in Stripe's live mode for up to three days.
 
-People using the system never see any of this, so a quick build often leaves it out. Then you get the occasional double charge, or the booking that never confirmed, and nobody can explain why.
+Patients and the front desk never see any of this, so a quick build often leaves it out. Then a deposit gets recorded twice or an appointment never confirms, and nobody can say why.
 
 ## Most of an integration is decisions
 
-An integration is the whole job of keeping two systems in agreement, and the hard parts are choices:
+Once deposits flow, the practice will want more connected. A patient updates their address on the intake form, and billing changes it the same week after a letter comes back. One system has to win, and someone has to decide which. The booking system says "patient," the accounting software says "customer," and those may or may not be the same records, so each field gets mapped.
 
-- Which system wins for each piece of data? If an address changes in the CRM and in accounting on the same day, one of them has to.
-- Do the words match? "Client", "account" and "customer" might mean the same thing in three tools, or they might not.
-- What happens when a call fails: retry, queue it, alert someone, or a mix?
-- How will you know it's working? We add a check that compares totals on both sides, so a silent failure shows up the same day instead of at month end.
+Then there's what happens when a call fails: retry, queue it, alert someone, or a mix. And how you'll know it's working. We add a check that compares totals on both sides, so if the day's deposits in Stripe don't match the paid appointments, someone hears about it that day instead of at month end.
 
 ## When Zapier is enough
 
-For a simple one-way flow, such as adding new form submissions to a mailing list, a built-in connector or Zapier is the right choice and costs very little. We'd think twice once the flow carries money or sensitive data, needs the duplicate and ordering handling above, or needs a record of what happened to each item. A custom integration can earn its place there, but someone has to look after it and answer its alerts.
+Adding new patients to the practice's newsletter list is a simple one-way flow, and a built-in connector or Zapier is the right choice for it at very little cost. We'd think twice once the flow carries money or health information, needs the duplicate and ordering handling above, or needs a record of what happened to each item. A custom integration can earn its place there, but someone has to look after it and answer its alerts.
 
-## This week
+## One thing to do this week
 
-Pick the connection your team leans on most and ask who gets told when it fails. If nobody owns the alerts, a broken connection can go unnoticed until a customer reports it.
+Pick the connection your team leans on most and ask who gets told when it fails. If nobody owns the alerts, a broken connection can go unnoticed until a patient or customer reports it.
 
 We build these through our [data integration](/data-integration-services) and [API development](/api-development) work. If two of your tools keep disagreeing, [tell us which ones](/contact).

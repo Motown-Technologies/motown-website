@@ -2,19 +2,17 @@
 
 ## Post 1: native text
 
-You pay to bring people to your store, then watch them leave before checkout. The usual pitch is a new platform, and it might not touch the reason they left.
+Say you sell running shoes online. People click your ads, then leave before checkout, and someone suggests a new platform. A rebuild might not touch the reason they left.
 
-A slow product page, search that fails on a typo and a long checkout each need a different repair. Most of those repairs can happen on the Shopify store you already have.
+Maybe the product page crawls on a phone. Maybe someone types "trial shoes" and search finds nothing, or checkout asks for an account before it asks for a card. Each needs a different repair, and most of those repairs can happen on the Shopify store you already have.
 
-A custom theme can replace a premium one carrying code from four other themes. Shopify's own checkout tools handle discount, shipping and payment rules where Shopify allows, and custom apps cover what no plugin does.
+The slow page is often a premium theme carrying code nobody uses, plus a stack of apps each loading scripts on every page. A custom theme is lighter. Before adding another app, remove the ones you have one at a time and test a purchase after each, because every app was put there for something.
 
-Before adding another app, look at the ones you have. Remove one at a time and test a purchase after each. Every app was put there for something.
+Shopify's own tools can change discount and shipping rules at checkout, and a custom app can cover what no plugin does.
 
-Headless keeps Shopify for carts, orders and tax and swaps out the storefront. It's worth it when the theme can't show what the brand needs, you run a separate store per market, or marketing waits on a developer for every landing page.
+Headless keeps Shopify for carts, orders and tax and swaps out the storefront. It earns its cost when you run a separate store for every country, or every race-season landing page waits on a developer. It's also a second system someone has to look after, and with a two-person team or a six-week deadline that's usually more than the store needs.
 
-The tradeoff is a second system someone has to look after. With a two-person team or a six-week deadline, that's usually more than the store needs.
-
-This week, buy something from your own store on a mid-range phone. Note every point where it gets hard, then ask which of those your current store can fix.
+This week, buy something from your own store on a mid-range phone and note every point where it gets hard. Then ask which of those your current store can fix.
 
 ## Post 2: carousel (~/Documents/Motown Carousels/shopify-custom-or-headless.pdf)
 

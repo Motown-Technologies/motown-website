@@ -11,7 +11,7 @@
         },
         {
             "title": "Does the old version stay running?",
-            "body": "Keep the old API up and frozen, and remove nothing from it to make the new one work."
+            "body": "Keep the old back end up and frozen, and remove nothing from it to make the new one work."
         },
         {
             "title": "Is rollback one setting?",

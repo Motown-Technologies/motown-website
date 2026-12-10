@@ -9,21 +9,21 @@ relatedPages: ["/migrate-from-wordpress"]
 category: software
 ---
 
-A dozen plugins are waiting on updates, and nobody is sure which one will break the site. Bots hammer `/wp-admin` all day. Visitors say pages are slow, and nobody has worked out why. The theme is something only the original developer understands.
+Say you run a wedding venue, and the website is where most couples find you. Your events coordinator posts photos after each weekend's wedding, and the inquiry form feeds her calendar. Lately a dozen plugins are waiting on updates and nobody is sure which one will break the gallery. Bots hammer `/wp-admin` all day. Couples say the photo pages crawl on their phones, and nobody has worked out why. The theme only makes sense to the developer who built it, and he's moved on.
 
-That's what we hear on first calls about WordPress sites. Our rule of thumb: leave WordPress when keeping the site alive takes more of your team's time than writing for it.
+That's close to what we hear on first calls. Our rule of thumb: leave WordPress when keeping the site alive takes more of your team's time than writing for it.
 
 ## When staying is fine
 
-If your site runs a handful of plugins, updates go through without drama and pages load quickly on a phone, WordPress is doing its job. A migration takes real work, and we wouldn't spend it on a site that isn't causing problems.
+If the venue's site ran a handful of plugins, updates went through without drama and the gallery loaded quickly on a phone, WordPress would be doing its job. A migration takes real work, and we wouldn't spend it on a site that isn't causing problems.
 
-Even if some of the complaints sound familiar, find the cause before deciding. Which updates are risky, what is slowing the pages, and could another developer take over the theme? Then compare the cost of those repairs with the disruption of a move.
+Even when the complaints sound familiar, find the cause before deciding. The slow pages might come down to oversized photos, and the risky updates to one abandoned plugin. Ask another developer whether they could take over the theme. Then compare the cost of those repairs with the disruption of a move.
 
 ## You might not need to replace the editor
 
-Leaving WordPress for visitors doesn't have to mean leaving it for staff. WordPress can stay the place people write while the public pages are built ahead of time and served separately. Or the content can move to another content system.
+The coordinator likes posting in WordPress, and leaving it for visitors doesn't have to mean taking it away from her. WordPress can stay the place she writes while the public pages are built ahead of time and served separately. Or the content can move to another content system.
 
-Each has a cost. Keeping WordPress for editing keeps a tool your staff know, but adds a build process someone has to maintain. A new system can fix editing frustrations, but staff have to learn it and every page has to be checked in its new home. Have the people who publish try the workflow before you choose.
+Each has a cost. Keeping WordPress for editing keeps a tool she knows, but adds a build process someone has to maintain. A new system can fix editing frustrations, but she has to learn it and every page has to be checked in its new home. Have the people who publish try the workflow before you choose.
 
 ## A clinic that kept WordPress for editing
 
@@ -31,9 +31,9 @@ An endoscopy center we worked with ran its whole site on WordPress. Staff liked 
 
 ## What a move involves around the pages
 
-The pages are the easy part. Contact forms, newsletter signups, media and analytics all need someone to run them afterward, so name that person before the move. A simpler site for visitors can still create new chores for staff.
+The pages are the easy part. The inquiry form, the newsletter signup, the archive of wedding photos and the analytics all need someone to run them afterward, so name that person before the move. A simpler site for couples can still create new chores for the coordinator.
 
-Then the old addresses. Record every URL and where it should go, plan a redirect wherever one changes, and test it. Keep the current site running until the new one checks out, agree who approves the switch, and watch Search Console after launch.
+Then the old addresses. Past couples and wedding blogs link to old gallery pages, and those links should still work. Record every URL and where it should go, plan a redirect wherever one changes, and test it. Keep the current site running until the new one checks out, agree who approves the switch, and watch Search Console after launch.
 
 ## Start with a list this week
 

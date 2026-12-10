@@ -15,7 +15,7 @@
         },
         {
             "title": "Keep the editor or replace it?",
-            "body": "Keeping WordPress for editing adds a build process. A new CMS means training staff and checking every page."
+            "body": "Keeping WordPress for editing adds a build process. A new content system means training staff and checking every page."
         },
         {
             "title": "Who runs what afterward?",
@@ -23,7 +23,7 @@
         },
         {
             "title": "What happens to every URL?",
-            "body": "Record old URLs and destinations, 301-redirect any that change, and watch Search Console after launch."
+            "body": "Record old URLs and where each goes, redirect any that change, and watch Search Console after launch."
         }
     ]
 }

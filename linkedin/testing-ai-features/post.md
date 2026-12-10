@@ -2,19 +2,17 @@
 
 ## Post 1: native text
 
-A good demo is one person's impression. Before an AI feature goes in front of customers, we'd want a test set.
+A furniture store's new AI assistant aced the demo. The owner asked "What's your return policy?" and got a tidy answer about the 30-day window.
 
-Someone tries a few questions, likes the answers and calls it ready. Then a customer asks the same thing differently and gets an answer that's confident and wrong. Nothing crashes when an AI feature gets worse, and it can change without anyone touching your product, when the provider updates its model or someone tweaks the instructions.
+Three weeks after launch, a customer writes: "bought the oak table 5 wks ago legs already wobbly can i get my money back". The assistant tells them, with total confidence, that returns close after 30 days. But wobbly legs are a defect, and the two-year warranty covers them. The customer leaves a one-star review.
 
-A test set is a fixed list of realistic questions, an agreed way to grade the answers, and a score you compare across versions.
+What would your assistant say to that message? If you'd have to try it to find out, it isn't ready.
 
-For a dental group's appointment and insurance assistant, that means questions phrased the way patients phrase them, typos included. Add ones it should decline, two insurance plans with similar names, and a message telling it to ignore its instructions. Every real mistake after launch becomes a new case.
+Before launch we'd build a test set: fifty or so real messages from the inbox, wobbly table included, each with a note on what a good answer says. Every change runs the whole list before it goes live. Some misses, like telling a covered customer they aren't covered, block a change on their own. Every real mistake after launch goes on the list.
 
-Then every change runs the full set before it ships. Mark the cases you can't afford to miss as must-pass, so a single failure blocks the change.
+A spreadsheet and someone who knows the policies is enough to start.
 
-A good score still doesn't replace a person where a mistake is hard to undo. In an auction house system we built, a model drafts catalog copy from photos and a cataloger approves every draft before it becomes inventory.
-
-Start by writing down what a good answer looks like. If nobody can agree, that's your first problem.
+Pull twenty real customer messages this week and write down a good answer to each. If your team can't agree on some, settle that first.
 
 ## Post 2: carousel (~/Documents/Motown Carousels/testing-ai-features.pdf)
 

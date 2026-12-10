@@ -9,9 +9,9 @@ relatedPages: ["/mvp-development", "/technical-due-diligence"]
 category: software
 ---
 
-One developer offers a fixed price. Another quotes an hourly rate and a range. The totals look close, and you still can't tell whether they cover the same work or what happens when the project changes.
+Say you run a physical therapy clinic and want online booking that talks to your practice software. One developer offers a fixed price. Another quotes an hourly rate and a range. The totals look close, and you still can't tell whether they cover the same work or what happens when the project changes.
 
-Both are fair ways to price software. Where they differ is who pays when the estimate turns out wrong.
+Both are fair ways to price software. Where they differ is who pays when the estimate turns out wrong. Our rule of thumb: a fixed price when two developers would build roughly the same thing from your description, hourly when the work means finding things out.
 
 ## A fixed price fixes the scope, too
 
@@ -23,20 +23,18 @@ It works best when the work is well understood: an audit with defined deliverabl
 
 Time and materials bills for the hours worked at an agreed rate, usually with a weekly report. You pay for what the work turns out to need, which can be less than a fixed quote's padding or more than anyone hoped.
 
-You can also change direction without renegotiating. If your first users show you the reporting screen matters more than onboarding, the team switches and the invoice follows. The catch is that nothing keeps the total down except someone on your side who reads the report, asks why a task took twice the estimate and decides what to drop when the budget gets tight.
+You can also change direction without renegotiating. If your first patients show you that text reminders matter more than the intake form, the team switches and the invoice follows. The catch is that nothing keeps the total down except someone on your side who reads the report, asks why a task took twice the estimate and decides what to drop when the budget gets tight.
 
-## An unknown costs money under either model
+## The practice software is the unknown
 
-Say a clinic wants a booking system that talks to its existing practice software, and nobody has looked at how that software connects yet. A fixed quote has to price the worst case. A time-and-materials quote can only give a range until someone looks.
-
-Choose a fixed price when you can describe the finished thing well enough that two developers would build roughly the same product. Choose time and materials when the work means finding things out: an unknown integration, a legacy system nobody documented, a product still looking for its users. If you can't describe it yet, pay for a short fixed-price discovery and get the build quoted after.
+Nobody has looked yet at how the clinic's practice software lets other systems connect. A fixed quote has to price the worst case. A time-and-materials quote can only give a range until someone looks. In that spot we'd pay for a short fixed-price discovery and get the build quoted after.
 
 Another option fixes the date and budget and lets the scope move, so a new requirement means something else waits. The post on [choosing an MVP scope](/blog/mvp-what-to-build-first) goes through that decision.
 
-## Four questions for either quote
+## What to ask of either quote
 
-- What exactly is included? A fixed quote should list the screens, user roles, integrations and data. "Booking system" alone gets argued over later.
-- How are changes priced and approved? An expensive change process can make a fixed quote cost more than paying by the hour would have.
+- What exactly is included? A fixed quote should list the screens, user roles, integrations and data. "Online booking" alone gets argued over later.
+- How are changes priced and approved? If you decide halfway through that you want those reminders after all, an expensive change process can make a fixed quote cost more than paying by the hour would have.
 - What does "done" mean? Look for testing, deployment, a handover and support after launch. Some quotes stop at "code delivered."
 - Who owns the result? The repository, hosting accounts and domain should be in your name. That decides whether you can take the work elsewhere, which matters more than the pricing model.
 

@@ -6,8 +6,8 @@
             "body": "As the live app, on smaller, cheaper machines. It can be switched off outside working hours if cost matters."
         },
         {
-            "title": "Deploys from the same pipeline",
-            "body": "Then every release to staging is also a rehearsal of the release to production."
+            "title": "Releases go out the same way",
+            "body": "As they will on the live app, so every release to staging rehearses the real one."
         },
         {
             "title": "Realistic data, personal details removed",

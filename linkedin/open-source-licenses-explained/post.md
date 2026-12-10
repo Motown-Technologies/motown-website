@@ -2,21 +2,21 @@
 
 ## Post 1: native text
 
-Sell the company or raise money, and someone will ask for a list of every open source package your software uses, with its license.
+Imagine a driving school that had a portal built for booking lessons and tracking each student's progress. Other driving schools want it, and an investor's reviewers ask for every open source package inside it, with its license.
 
-A typical web app pulls in hundreds. Most of those licenses ask very little. MIT and Apache 2.0 let you use the code in a closed commercial product if you keep the copyright notice.
+A typical web app pulls in hundreds. Most ask very little: MIT and Apache 2.0 let you use the code in a closed commercial product if you keep the copyright notice.
 
-A few ask more. Distribute software built on GPL code, as a desktop program or a device, and you have to make your source available under the same license. Code that only runs on your own servers generally doesn't count.
+A few ask more, and the portal shows when. While it ran only on the school's own server, GPL code inside it generally didn't count as distributed. Install a copy on another school's server and it does, so the source has to be available under the same license.
 
-The AGPL closes that gap by treating network use as distribution. Change AGPL code and offer it over the web, and your changed source has to be available to its users. In a web app, it's the license to check first.
+Host the portal for them instead and the GPL mostly stays quiet. The AGPL doesn't. It treats network use as distribution, so if you changed AGPL code and other schools log in over the web, your changed source has to be available to them.
 
 (General information from a software team, not legal advice.)
 
-Licenses also come up in a big customer's procurement questionnaire. If a clinic commissions a patient portal and later licenses it to other clinics, code that was harmless in one private system now ships to other organizations.
+The licenses only came up once the portal became a product.
 
-This week, ask your developers for a tool-generated list of your dependencies and their licenses. If something needs replacing, now is when there's time to do it.
+Ask your developers for a tool-generated list of your dependencies and their licenses. If something needs replacing, now is when there's time to do it.
 
-Link's in the comments.
+P.S. The write-up explains the main license families in plain words. First comment.
 
 ## Post 2: carousel (~/Documents/Motown Carousels/open-source-licenses-explained.pdf)
 

@@ -18,8 +18,8 @@
             "body": "Start there. Debt in code nobody touches costs almost nothing. Debt in the checkout flow costs you every week."
         },
         {
-            "title": "Do tests cover what it does today?",
-            "body": "Capture current behavior, including the odd parts people depend on, before anyone changes it."
+            "title": "Is today's behavior written down?",
+            "body": "Pin down what the system does now, including the odd parts people depend on, before anyone changes it."
         },
         {
             "title": "How long until a new engineer ships?",

@@ -9,32 +9,34 @@ relatedPages: ["/rag-development", "/services/ai-development"]
 category: ai
 ---
 
-A customer types "how do I get my money back" and the help page is called "refund policy." A staff member knows the answer is somewhere in a contract folder but can't remember the wording. Both searches fail for the same reason: they depend on guessing words the documents may not use.
+Say you sell heating and cooling parts to contractors, and your counter staff search the service bulletins when someone calls with a problem. A contractor says the unit keeps shutting off after a few minutes. The bulletin that answers it is titled "compressor short cycling." Staff type what the contractor said, the search looks for those words and finds nothing.
 
-Vector embeddings let software search by meaning. An embedding model reads a passage and returns a long list of numbers. OpenAI's current models return 1,536 or 3,072 of them by default, according to [OpenAI's embeddings guide](https://developers.openai.com/api/docs/guides/embeddings). Software treats those numbers as a position, like coordinates on a map with far more than two dimensions.
+Vector embeddings let software search by meaning instead of matching words. We'd use them for a search like this one, with keyword search running alongside. The tradeoff is that you have to decide who can see what before anything goes in.
 
-## A bookshop shelved by subject
+## How meaning becomes a place on a map
 
-Picture a bookshop that shelves books by what they're about instead of by title. A book on sourdough sits next to one on bread machines and a long way from a biography of a general. Embeddings put every passage of your documents on a map like that, so "terminate the agreement" lands near "cancel the contract" even though the two share no words.
+An embedding model reads a passage and returns a long list of numbers, often more than a thousand of them ([OpenAI's embeddings guide](https://developers.openai.com/api/docs/guides/embeddings) shows the idea). Software treats those numbers as a position, like coordinates on a map with far more than two dimensions.
 
-A question becomes numbers too, and search returns the passages nearest to it. That's the search half of retrieval-augmented generation, usually shortened to RAG: the embeddings find the passages, and a language model writes an answer from them.
+Picture a bookshop that shelves books by what they're about instead of by title. A book on sourdough sits next to one on bread machines and a long way from a biography of a general. Embeddings put every passage of your documents on a map like that, so "keeps shutting off" lands near "short cycling" even though the two share no words. The question becomes numbers too, and search returns the passages nearest to it.
 
-The numbers need somewhere to live. Dedicated vector databases exist, but often the database you already run can do the job. Postgres, which a lot of business software is built on, has an open-source extension called [pgvector](https://github.com/pgvector/pgvector) that adds vector search to it. We usually start with the database a client already has. A separate system means another bill, another set of credentials and another copy of the data to keep in sync, and that only pays off once the volume or speed calls for it.
+That's the search half of retrieval-augmented generation, usually shortened to RAG: the embeddings find the passages, and a language model writes an answer from them.
 
-## Where it goes wrong
+The numbers need somewhere to live. Dedicated vector databases exist, but Postgres, which a lot of business software is built on, has an open-source extension called [pgvector](https://github.com/pgvector/pgvector) that adds vector search to it. We usually start with the database a client already has. A separate system means another bill, another set of credentials and another copy of the data to keep in sync, which pays off only once volume or speed calls for it.
 
-Embeddings are good at meaning and bad at exact strings. Say a parts distributor builds a catalog search and a technician types HX-4410-B. To the model that looks almost the same as HX-4410-C, so the closest match can be the wrong part. Order numbers, policy codes and names have the same problem. Running keyword search alongside it, usually called hybrid search, handles that.
+## Part numbers are where meaning trips up
 
-A few other limits are worth knowing before you buy anything:
+The same staff also search by part number. To an embedding model, HX-4410-B looks almost the same as HX-4410-C, so the closest match can be the wrong part, and the contractor finds out at the job site. Running keyword search alongside, usually called hybrid search, catches the exact strings.
 
-- Search by meaning always returns something, even when nothing relevant exists. Without a way to report that it came up empty, the language model writes an answer from the closest weak match.
-- If the HR folder is in the index, anyone who can ask a question can surface it, unless access rules are checked at the moment of each search.
-- Embeddings from different models can't be compared, so switching models later means processing every document again.
+Search by meaning also always returns something. Ask about a unit you've never stocked and it still hands back the nearest bulletin, and the language model writes a confident answer from it. The system needs a way to say it came up empty.
 
-## What to settle before a vendor demo
+Switching embedding models later costs more than it sounds. Numbers from different models can't be compared, so every bulletin has to be processed again.
 
-Decide what people should be able to find and where it lives today, which searches use exact identifiers, and who is allowed to see what. Write that last one down before anything is indexed.
+## The price list is in the same folder
 
-Then build a test. This week, collect a few dozen searches your team gave up on, along with the passages they should have found, and include part numbers or policy codes if you use them. Bring that list to any vendor, us included. Without it, search quality gets judged by reading a handful of answers, and a system can look fine that way while getting the hard questions wrong.
+Say the shared drive also holds your dealer price lists and the discount each contractor gets. Once that folder is indexed, anyone who can ask a question can surface it, unless access rules are checked at the moment of each search. Write down who's allowed to see what before anything is indexed.
+
+## Collect the searches your team gave up on
+
+Collect a few dozen searches your team gave up on, along with the passages they should have found, and include part numbers if you use them. Bring that list to any vendor, us included. Without it, search quality gets judged by reading a handful of answers, and a system can look fine that way while getting the hard questions wrong.
 
 Our [RAG development](/rag-development) page covers how we build search over company documents. If your team keeps giving up on searches, [tell us what they can't find](/contact).

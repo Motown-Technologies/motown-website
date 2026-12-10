@@ -2,11 +2,13 @@
 
 ## Post 1: native text
 
-A simple name check on a donation platform we're building kept flagging ordinary donor names. "Maria Garcia" sits inside a longer name on a sanctions list.
+A simple name check on a donation platform we're building for nonprofits kept flagging ordinary donor names. "Maria Garcia" sits inside a longer name on a sanctions list.
 
-Every donor on the platform, which we're building for nonprofits, is screened against those lists. Most of the work was deciding what happens around a possible match.
+Every donor on the platform is screened against those lists. Most of the work was deciding what happens around a possible match.
 
-Allowing exactly one extra word cut the false alarms by half, and the ones left were genuine possible matches for a person to review. Then came the decisions we made on purpose:
+So matching allows exactly one extra word. A middle name still matches, but a short name can't hide inside a long one, and the names still flagged are genuine possible matches for a person to review.
+
+The rest were decisions we made on purpose.
 
 • If the lists can't be checked, the gift is declined. A check that switches off in an outage protects nobody.
 • A flagged donor sees a neutral decline that never mentions a watchlist while a person reviews the match.

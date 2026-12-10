@@ -9,26 +9,19 @@ relatedPages: ["/fractional-cto", "/startup-consulting"]
 category: software
 ---
 
-The engineers disagree about a rewrite, and the founder has no clear way to settle it. A customer is waiting on answers to security questions before signing. Work carries on, but the decisions don't have an owner.
+Say you run a startup that sells scheduling software to veterinary clinics. Your engineers ship every week, but two of them have spent a month arguing about rewriting the booking engine, and you have no clear way to settle it. A chain of clinics is ready to sign once someone answers its security questionnaire. Work carries on, and the decisions don't have an owner.
 
-Before hiring a CTO, part time or full time, work out what's actually missing: experience, authority, or just the time to do the work. Each answer points to a different hire, and sometimes to no hire at all.
+Before hiring a CTO, part time or full time, work out what's missing: experience, authority, or the time to do the work. Each answer points to a different hire, and sometimes to no hire at all.
 
-## What goes unowned
+## The rewrite is rarely the only call waiting
 
-Without a technical lead, calls like these tend to drift:
-
-- What to build, what to skip and in what order, planned against the runway.
-- Stack choices the team can still defend in two years.
-- The scope of the first version, [cut down to the one journey](/blog/mvp-what-to-build-first) that proves value.
-- The technical part of the fundraising deck, and code that holds up when [investors look at it](/blog/technical-due-diligence-explained).
-- The [SOC 2 questions](/soc-2-readiness) enterprise buyers raise before they sign.
-- Scoping the first engineering roles and running the technical interviews.
+Without a technical lead, the open questions pile up. Someone has to plan what to build next against the runway, work out what the clinic chain's [SOC 2 questions](/soc-2-readiness) require, and decide who the next engineer should be and how to interview for that role. Before the next raise, someone has to make sure the code holds up when [investors look at it](/blog/technical-due-diligence-explained).
 
 These gaps are hard to spot while everyone's busy. A stack picked from a blog post, or an agency build nobody in-house can maintain, seems reasonable until the team has to live with it. Reversing those choices takes time.
 
-## What a part-time CTO does
+## What a part-time CTO would do here
 
-A fractional CTO takes on technical leadership part time, often a day or two a week. That means making calls like rewrite or refactor and build or buy, and writing each one down with its tradeoffs so it doesn't slide to the next sprint. It means one-to-ones and code review standards for engineers who've never had anyone senior to go to. It covers hiring, spend and risk, and the technical section of the board update, written by someone who can field the follow-up questions.
+A fractional CTO takes on technical leadership part time, often a day or two a week. For the vet software company, that starts with hearing both sides of the rewrite, making the call and writing it down with its tradeoffs so it doesn't slide to the next sprint. It means answering the clinic chain's questionnaire, and giving engineers who've never had anyone senior to go to their one-to-ones and code review standards. It covers hiring, spend and risk, and the technical section of the board update, written by someone who can field the follow-up questions.
 
 Check whether a proposed arrangement includes owning decisions or only giving advice. Both can be useful, but they leave you with different responsibilities.
 
@@ -40,12 +33,12 @@ Separate projects from the role, too. A migration or a first engineering hire ha
 
 ## Part time or full time
 
-Part-time leadership fits when decisions come up now and then and the team can carry the work between them. Full time is worth considering when people are stuck waiting for the next scheduled day.
+If the rewrite and the questionnaire are the main open items, a day or two a week can carry them while the team works in between. Full time is worth considering when people are stuck waiting for the next scheduled day.
 
 Look at the team you already have as well. A senior engineer may need clearer authority or protected time more than a new boss.
 
-## This week
+## Shape the role from the stalled decisions
 
 List the last few technical decisions that stalled. For each, write down who could have made the call and what stopped them. Shape the role from that list before you pick a title.
 
-Our [fractional CTO](/fractional-cto) and [startup consulting](/startup-consulting) pages cover the help we offer. If decisions keep stalling on your team, [tell us about it](/contact).
+Our [fractional CTO](/fractional-cto) and [startup consulting](/startup-consulting) pages cover the help we offer. If decisions keep stalling on your team, [tell us which ones](/contact).

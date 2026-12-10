@@ -11,7 +11,7 @@
         },
         {
             "title": "Agree what each record means",
-            "body": "What's an order, a tenant, a repair? Which links between them must stay intact?"
+            "body": "What's a client, an event, a menu? Which links between them must stay intact?"
         },
         {
             "title": "Find the duplicates",

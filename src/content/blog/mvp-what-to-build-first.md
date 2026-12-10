@@ -9,34 +9,34 @@ relatedPages: ["/mvp-development"]
 category: software
 ---
 
-A potential customer asked for one feature, and a competitor already has another. Your team can explain why each belongs in the first version. Meanwhile the launch date moves every time the list grows.
+Say you run a bakery and you're building the custom-cake ordering tool you always wished you had, with a plan to sell it to other bakeries. One bakery you've talked to wants inventory tracking. A competitor's tool has a loyalty program. Each one makes sense, and the launch date moves every time the list grows.
 
-An MVP is the smallest thing that answers the question your business depends on. Usually that's whether people will do a particular thing, and pay for it, if you make it easy enough. Everything else can wait. The hard part is getting people to agree that it waits.
+An MVP is the smallest thing that answers the question your business depends on. For the cake tool, that's whether customers will order and pay a deposit online, and whether bakeries will pay to take orders that way. Everything else can wait. The hard part is getting people to agree that it waits.
 
 ## One journey decides the scope
 
-Describe the journey from the user's starting problem to the point where they get value. Then go down the feature list and ask, for each one, whether that journey can be completed without it. If it can, the feature waits.
+We'd start by writing out the journey from the user's problem to the point where they get value. Here it's a customer who needs a birthday cake by Saturday. They pick a design, type the message for the top, choose a pickup time and pay the deposit, and the order lands on the bakery's list. Then each feature gets one question: does that journey work without it? Inventory tracking and loyalty points both wait.
 
-A short list leaves room to make that one journey work properly. People need to understand the screens, reach them on the devices they have, and recover when something goes wrong. The journey also needs its foundations: sign-in and permissions that fit, storage you can trust, and a way to release and roll back changes. Payments belong in the first version if payment is part of the question you're testing.
+A short list leaves room to make that one journey work properly. Customers need to understand the screens, order from whatever phone they have and recover when a card is declined. The journey also needs its foundations: sign-in and permissions that fit, storage you can trust, and a way to release and roll back changes. The deposit goes in the first version because payment is part of the question you're testing.
 
-If the task can be done in a browser, a responsive web version is a good place to start. If it needs more from a phone, work through [whether it needs an installed app](/blog/native-cross-platform-or-web-app) before committing to one.
+Ordering a cake works fine in a browser, so a responsive web version is the place to start. A product that needs more from the phone should go through [whether it needs an installed app](/blog/native-cross-platform-or-web-app) before anyone commits to one.
 
 ## "Later" needs a reason written beside it
 
-This is where we'd put the effort. Writing "later" next to a feature doesn't settle the disagreement that put it on the list. Someone valued that idea, and they'll raise it again at the next meeting unless the decision is written down with its reasons.
+This is where we'd put the effort. Writing "later" next to inventory tracking doesn't settle the disagreement that put it on the list. Someone valued that idea, and they'll raise it again at the next meeting unless the decision is written down with its reasons.
 
-For each feature that waits, record who needs it, what they'd do without it, and what evidence would bring it back into scope. Then people can point to the decision instead of reopening it.
+So each feature that waits gets a note: who needs it, what they'd do without it, and what evidence would bring it back. For inventory, that might read "bakery owners; they keep counting stock by hand; back in scope if bakeries tell us they won't sign up without it." Then people can point to the decision instead of reopening it.
 
-The same record handles requests that arrive mid-build. A good idea that turns up halfway through goes on the list for the next cycle, and the launch date stays put. If it truly has to go in, say plainly what it costs: the date, the budget or another feature.
+The same note handles requests that arrive mid-build. A good idea that turns up halfway through goes on the list for the next cycle, and the launch date stays put. If it truly has to go in, someone says plainly what it costs: the date, the budget or another feature.
 
 ## Small still has to last
 
-Estimate what the first version will cost to run and what changes at a larger number of users. You'll know the next constraint without paying for capacity you may never need.
+It's worth estimating what the first version costs to run and what changes when far more bakeries sign up. You'll know the next constraint without paying for capacity you may never need.
 
-Keep the code and hosting in the company's own accounts, with setup notes and the list of deferred work, so the first version stays usable when the original builder moves on.
+The code and hosting belong in your company's own accounts, with setup notes and the list of deferred work, so the first version stays usable when the original builder moves on.
 
-## This week
+## Before the next scope meeting
 
-At your next scope discussion, ask what a first user must be able to finish and what you need to learn from it. Write the excluded features down next to the included ones, each with its reason, so everyone leaves with the same release in mind.
+At your next scope meeting, ask what a first customer must be able to finish and what you need to learn from it. Write the excluded features down next to the included ones, each with its reason, so everyone leaves with the same release in mind.
 
 Our [MVP development](/mvp-development) page covers how we build first versions. If your list keeps growing, [tell us what you're building](/contact).

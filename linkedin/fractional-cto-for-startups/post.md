@@ -2,13 +2,13 @@
 
 ## Post 1: native text
 
-Your engineers ship every week. They also can't settle an argument about a rewrite, and a customer won't sign until someone answers their security questions.
+Say you run a startup selling scheduling software to vet clinics. Your engineers ship every week, and two of them have still spent a month arguing about a rewrite that nobody has the authority to settle.
 
-That team can deliver. What it's missing is someone who owns the technical decisions, so the decisions wait while the work carries on.
+Meanwhile a chain of clinics is ready to sign once someone answers its security questionnaire. Nobody owns either decision, so both wait while the work carries on.
 
-A fractional CTO takes that on part time, often a day or two a week: rewrite or refactor, build or buy, which engineers to hire first. Each decision gets written down with its tradeoffs instead of sliding to the next sprint. Engineers get someone senior to go to, and the board update comes from someone who can field the follow-ups.
+A fractional CTO takes that on part time, often a day or two a week. They'd hear both sides of the rewrite, make the call and write it down with its tradeoffs, so it doesn't slide to the next sprint. Engineers get someone senior to go to, and the board update comes from someone who can field the follow-ups.
 
-The title fixes less than you'd hope, though. Whoever you bring in, full time or fractional, agree first which calls they can make, who controls the budget and how disagreements get settled. Without that, a senior person can review your tech, team and roadmap and still leave the same decisions open.
+The title fixes less than you'd hope, though. Whoever you bring in, full time or fractional, agree first which calls they can make, who controls the budget and how disagreements get settled. Without that, a senior person can review everything and still leave the same decisions open.
 
 Look at the team you already have, too. A senior engineer may need clearer authority or protected time more than a new boss.
 

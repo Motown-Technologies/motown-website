@@ -2,22 +2,22 @@
 
 ## Post 1: native text
 
-If your booking system went down at 4pm today, how long until you're back?
+A green backup dashboard tells you there's a copy of your data. It doesn't tell you when your staff could work again.
 
-The backup dashboard is probably green, which is good. But someone still has to know how to restore it, where it'd run, and whether today's appointments would be there.
+Say you run a dental practice and the scheduling app stops at 4pm with a waiting room full of patients. Someone has to know how to restore it, where it would run, and whether today's appointments would still be there.
 
-A backup is a copy of your data. Getting back to work also takes somewhere for the app to run, its settings and passwords, its links to payments and email, and a person who knows the steps.
+Getting back to work takes more than the data. The app needs somewhere to run, its settings and passwords, its links to payments and email, and a person who knows the steps.
 
 Two questions decide what you need, and lower answers cost more:
 
 • How much recent work could you lose and live with?
 • How long could you be down?
 
-A dental practice might want to lose a few minutes of bookings at most, because the alternative is phoning patients one by one. An hour offline is annoying but survivable. A wholesaler taking orders around the clock might weigh it the other way.
+For the practice, losing the morning's bookings means phoning patients one by one, so a few minutes of lost data is the most it can accept. An hour offline is annoying but survivable. A wholesaler taking orders around the clock might weigh it the other way.
 
 The gap we see most often is a backup nobody has ever restored. We schedule restore tests, time them, and treat a failed one as an incident.
 
-Easiest test there is: restore a backup and time it. Then you know.
+Ask whoever runs your software when a backup was last restored and how long it took. If nobody knows, book a restore and time it.
 
 ## Post 2: carousel (~/Documents/Motown Carousels/backups-vs-disaster-recovery.pdf)
 

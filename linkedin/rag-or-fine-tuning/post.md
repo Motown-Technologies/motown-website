@@ -2,23 +2,23 @@
 
 ## Post 1: native text
 
-Your team wants an AI assistant that answers from your policies and manuals, and the proposal says fine-tuning. Ask three questions before you sign.
+Say you run an insurance brokerage and want an AI assistant that answers from carrier policy wordings. The proposal says fine-tuning. For that job, we'd start with retrieval.
 
-Do the documents change? With retrieval (RAG), you update the index and the next answer uses the new version. A fine-tuned model keeps the old policy until someone retrains it.
+Carriers update their wordings. With retrieval (RAG), the assistant searches your documents each time someone asks, so you update the index and the next answer uses the new wording. A fine-tuned model keeps the old one until someone retrains it.
 
-Do different people have different access? Retrieval can check permissions at search time. A tuned model can repeat anything it was trained on to anyone who asks the right way.
+Not every account manager should see every client's file. Retrieval checks permissions at search time, while anything a tuned model was trained on, it can repeat to anyone who asks the right way.
 
-Does an answer need to show its source? Retrieval can cite the passage. A tuned model has no passage to point to.
+And when a client asks whether they're covered, they'll want to see the clause. Retrieval can point to the passage it used. A tuned model has nothing to point to.
 
-A yes to any of these points to retrieval. Fine-tuning is a separate decision about behavior: the model knows the right thing but says it in the wrong shape, thousands of times. An insurance broker sorting every incoming email into one of fifteen categories, in a fixed format for its claims system, fits. It could use both, with retrieval pulling the customer's policy wording into each summary.
+Fine-tuning earns its place elsewhere at the same brokerage: sorting every incoming claim email into the right category and summarizing it in the fixed format the claims system expects. The model already knows the facts there. It has to say them in the same shape every time. The brokerage could use both, with retrieval pulling the client's policy wording into each summary.
 
 If you do tune, keep the dataset and test set yourself. OpenAI is winding down its fine-tuning platform, and base models get replaced every year or so.
 
-Whatever you choose, we build the test set first: real questions with agreed answers, scored the same way on every version. Link's in the comments.
+Either way, we build the test set first: real questions with agreed answers, scored the same way on every version. Which would your team find harder to write today, the questions or the agreed answers?
 
 ## Post 2: carousel (~/Documents/Motown Carousels/rag-or-fine-tuning.pdf)
 
-Document title: RAG or fine-tuning: a decision table
+Document title: RAG or fine-tuning? A decision table
 
 For when an AI proposal lands on your desk: each card is a requirement and the approach it points to. The full write-up, with the test set we build first, is in the comments.
 

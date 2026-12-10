@@ -2,17 +2,19 @@
 
 ## Post 1: native text
 
-If a prospect's security team asks for your SOC 2 report and you don't have one, don't promise a date on that call. The version most buyers want takes months of evidence.
+Picture a startup that sells inventory software to independent pharmacies. A regional pharmacy chain wants it in every store, and the chain's security team asks for a SOC 2 report. If you're that startup and you don't have one, don't promise a date on that call.
 
-SOC 2 is an audit report on your controls (the checks you say you run), written by a licensed CPA firm. Nobody gets certified. The report describes your system and records what the auditor tested and found.
+Until now the customers were pharmacy owners who signed up with a card and never asked about security. The report this chain wants takes months of evidence.
 
-There are two types. Type 1 checks your controls are designed properly at one point in time. Type 2 asks whether they worked throughout a period, often several months. Say you review access every quarter: the auditor wants every review in that window, dated and signed off. Miss one and the report lists an exception.
+SOC 2 is a report on your controls (the checks you say you run), written by a licensed CPA firm. Nobody gets certified.
 
-Most enterprise buyers want Type 2, and that's where startups get caught. A deal hangs on the report and the observation period hasn't even started.
+A Type 1 report checks those controls at one point in time. A Type 2 report asks whether they worked throughout a period, often several months. Say your policy is a quarterly review of who can see each store's data. The auditor wants every review in that window, dated and signed off. Miss one and the report lists an exception.
 
-Two other mistakes are common. Template policies describe a company you aren't, and every policy you don't follow becomes a finding. And buyers usually want a fresh report each year, so the controls have to keep running.
+Most enterprise buyers want Type 2, and the window only opens once the controls are running. That's where startups get caught. The deal is waiting and the observation period hasn't started.
 
-When a prospect asks, find out which type and scope they need, and by when. Compare that with the evidence you already have. If the dates don't fit, say so early and ask what their security team can review in the meantime.
+So ask the chain which report type and scope it needs, and by when. Compare that with the evidence you already have. If the dates don't fit, say so early and ask what their security team can review in the meantime.
+
+The write-up covers the other mistakes we see, and when you can skip SOC 2 for now. Link's in the comments.
 
 ## Post 2: carousel (~/Documents/Motown Carousels/soc-2-explained-for-startups.pdf)
 

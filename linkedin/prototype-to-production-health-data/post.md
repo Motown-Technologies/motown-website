@@ -10,9 +10,9 @@ Most of the work was underneath. Each facility's records are walled off in one p
 
 Some rules needed a judgment call. HIPAA calls automatic logoff "addressable" and names no time limit, so someone has to pick the numbers. The app uses an idle timeout, a hard cap on session length and a warning about a minute before sign-out.
 
-Two reviews ran against realistic data before anyone signed in. The biggest catch was outside accounts showing up in internal staff lists, which could eventually have sent a resident's name outside the organization.
+Before launch, we checked it against realistic data the way we'd check a stranger's code. The biggest catch was outside accounts showing up in internal staff lists, which could eventually have sent a resident's name outside the organization.
 
-If your prototype is about to hold patient or resident records, keep the screens and check what's underneath them. Link's in the comments.
+If your prototype is about to hold patient or resident records, keep the screens and check what's underneath them.
 
 ## Post 2: carousel (~/Documents/Motown Carousels/prototype-to-production-health-data.pdf)
 

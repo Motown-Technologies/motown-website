@@ -15,7 +15,7 @@
         },
         {
             "title": "A minute or two to go live is fine",
-            "body": "Edits appear after a rebuild. At a clinic we worked with, a plugin waits ninety seconds so ten quick saves become one rebuild."
+            "body": "Edits appear after a rebuild. At a clinic we worked with, a plugin waits ninety seconds so a burst of quick saves becomes one rebuild."
         },
         {
             "title": "Ask the builder: how strict is the build?",

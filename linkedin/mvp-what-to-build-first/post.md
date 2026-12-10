@@ -2,17 +2,17 @@
 
 ## Post 1: native text
 
-A customer asked for one feature. A competitor has another. Each one makes sense, and your launch date moves every time the list grows.
+Say you run a bakery and you're building the cake-ordering tool you always wanted, to sell to other bakeries. Your launch date moves every time someone adds a feature.
 
-A first version only has to answer one question: will people do this thing, and pay for it, if you make it easy enough?
+One bakery you've talked to wants inventory tracking. A competitor has a loyalty program. Each makes sense.
 
-So map the journey from the user's starting problem to the moment they get value. For each proposed feature, ask whether that journey works without it. If it does, the feature waits.
+The first version only has to answer one question: will customers order and pay a deposit online, and will bakeries pay to take orders that way?
 
-The part people skip is writing down why. "Later" next to a feature doesn't settle the argument that put it there, and it'll come back at the next meeting. Note who needs it, what they'd do without it and what evidence would bring it back. Then people can point to the decision instead of reopening it.
+So write out the journey. A customer needs a birthday cake by Saturday, picks a design, types the message for the top, chooses a pickup time and pays the deposit. The order lands on the bakery's list. Any feature that journey works without can wait, and inventory and loyalty points both do.
 
-A shorter list leaves room to make the one journey work properly: sign-in that fits, storage you can trust, a way to roll back a bad release. Payments go in if paying is part of the test.
+The part people skip is writing down why. "Later" next to inventory tracking doesn't settle the argument, and it'll come back at the next meeting. Note who needs it and what would bring it back. For inventory, that's bakery owners, who can count stock by hand for now, and it comes back if bakeries won't sign up without it.
 
-When a new request turns up mid-build, hold it against the journey. If it has to go in, say what it costs: the date, the budget or another feature.
+That note also handles the request that turns up mid-build. If it really has to go in, say what it costs: the date, the budget or another feature.
 
 We wrote up the questions to bring to your next scope meeting. Link's in the comments.
 

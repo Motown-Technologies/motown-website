@@ -3,42 +3,38 @@ title: "Testing an AI feature before your customers do"
 image: ../../assets/blog/testing-ai-features-image.jpg
 imageAlt: "A row of blue glass bottles lined up at a stone ring, one of them slightly too wide to pass through"
 cover: ../../assets/blog/testing-ai-features.png
-description: "A good demo is one person's impression. How to build a test set of real questions and use its score to decide whether an AI change ships."
+description: "Your AI assistant aced the demo. What does it say to a customer who types like a real person? How to test an AI feature on real questions before launch."
 pubDate: 2026-11-04
 relatedPages: ["/mlops-services", "/llm-fine-tuning", "/case-studies/auction-operations"]
 category: ai
 ---
 
-Someone tries a few questions in the demo, likes the answers and says the AI feature is ready. Then a customer phrases the same question differently and gets an answer that is confident and wrong.
+Picture a furniture store that adds an AI assistant to its website. In the demo, the owner types "What's your return policy?" and gets a tidy answer about the 30-day window. Everyone nods. It's ready.
 
-A demo is one person's impression. Before launch we'd want a test set: realistic questions, an agreed way to grade the answers, and a score you can compare from one version to the next. The usual name for this is an eval. It takes more effort than a demo, and in return you find out whether a change made things better or worse.
+Three weeks after launch, a customer writes: "bought the oak table 5 wks ago legs already wobbly can i get my money back". The assistant replies, politely and with total confidence, that returns close after 30 days. Wobbly legs are a defect, though, and the store's two-year warranty covers them. The customer doesn't argue with a chatbot. They leave a one-star review.
 
-## Why a demo can't tell you
+So what would your assistant say to that message? If you'd have to try it to find out, it isn't ready to launch.
 
-Ordinary software gives the same output for the same input. An AI feature can answer differently each time, and a wrong answer sounds as sure as a right one. Nothing crashes when it gets worse.
+## The demo asked the easy questions
 
-It also changes when nobody has touched your product. The provider updates its model, someone tweaks the instructions to fix one complaint, new documents go into what it searches. Any of these can fix one thing and break three others, and you won't know which unless you measure.
+Whoever runs a demo types clean questions and already knows the answer they want. Customers misspell things, cram two problems into one message and use words your policy documents never use.
 
-## What goes in the test set
+An AI feature also fails without any noise. A wrong answer sounds as sure as a right one, and nothing crashes. It can get worse while nobody touches your product: the provider updates its model, someone rewrites the instructions to fix one complaint, a new policy document goes in. Any of those can fix one answer and break three others.
 
-Start with real inputs if you have them: past support tickets, real documents, questions customers have actually asked. For something new, write them with the people who do the job today. They know what the strange cases look like.
+## Your inbox is a better test than the demo
 
-Say a dental group is adding an assistant for patients' questions about appointments and insurance. Its first test set would have the common questions, phrased the way patients phrase them, typos included. It would have questions the assistant should decline because they need a clinician, and two insurance plans with similar names that need different answers. It would also have a message telling the assistant to ignore its instructions; our post on [prompt injection](/blog/prompt-injection-explained) explains why that one matters.
+Before launch we'd build a test set. For the furniture store, that's fifty or so messages from the last few months of the inbox, wobbly table included. Add a few it should hand to a person, like a sofa that arrived with a torn cushion, and one telling it to ignore its rules (our post on [prompt injection](/blog/prompt-injection-explained) explains why). Next to each message, write down what a good answer says.
 
-A few dozen well-chosen cases are a reasonable start. Every real mistake after launch becomes a new case, so it can't come back unnoticed.
+Every change then runs the whole list before it goes live. Some misses are worse than others. Telling a covered customer they aren't covered should block a change on its own, however well everything else scored. Every real mistake after launch goes on the list too, so it can't come back unnoticed.
 
-## Grade with the simplest thing that works
+You don't need special tools to start. A spreadsheet and someone who knows the policies can grade the first round.
 
-When the right answer is a category, a yes or no, or a number, an automatic check grades it the same way every time. For open-ended answers, like a reply to a customer, a separate model can grade each one against a written rubric. [Anthropic's guide to building evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) suggests using a different model from the one being tested, and someone should check a sample of its grades by hand. Save people for the judgment calls that need someone who knows the work.
+## Where a good score still isn't enough
 
-## Let the score decide what ships
-
-Every change to the instructions, the model or the documents runs the full set before it goes live. Mark the cases you can't afford to get wrong as must-pass, so failing any one of them blocks the change whatever the overall score says.
-
-A good score still doesn't replace a person where an answer leads to something hard to undo. In the [auction house system](/case-studies/auction-operations) we built, a model drafts catalog copy from photos, and a cataloger reviews and approves every draft before it becomes inventory.
+Some mistakes are cheap to undo and some aren't. In the [auction house system](/case-studies/auction-operations) we built, a model drafts catalog copy from item photos. A cataloger reads every draft, sends it back with notes when it's off, and approves it before it becomes inventory. However well the model does, nothing it writes goes live on its own. We'd keep a [person in the loop](/blog/human-in-the-loop-ai) anywhere a wrong answer is hard to take back.
 
 ## One thing to do this week
 
-Write down what a good answer looks like for your AI feature. If the people involved can't agree, settle that before anyone calls it ready.
+Pull twenty real customer messages and write down what a good answer to each would say. If your team can't agree on some of them, settle that before anyone calls the feature ready.
 
 If you'd like help building the test set, [tell us about the feature](/contact).

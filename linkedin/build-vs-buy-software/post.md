@@ -2,20 +2,15 @@
 
 ## Post 1: native text
 
-A home-care agency buys a scheduling app. Two years on, the coordinators still use it, but every morning they export a spreadsheet to check certifications and paste visit notes back by hand.
+Say you run a home-care agency and bought a scheduling app two years ago. Every morning your coordinators export a spreadsheet to check whose certifications are about to lapse, then paste visit notes back in by hand.
 
 The app works. It just doesn't cover the whole job, and the workarounds never show up on an invoice.
 
-Most businesses should buy most of their software. Payroll and accounting are much the same everywhere, and the vendor's already hit the odd cases you haven't. It gets harder when a team works around a tool every day. The signs:
+Most businesses should buy most of their software, and the agency should keep buying its payroll. Work that's much the same everywhere is the vendor's job: they've already hit the odd cases you haven't, and they handle the tax changes.
 
-• A spreadsheet sits open beside the tool doing the part it can't.
-• You pay for a higher tier, or a second tool, to fill one gap.
-• One decision needs data from three places, matched up by hand.
-• The vendor's roadmap decides what your team can do next.
+The morning export is different. A spreadsheet open beside a tool, doing the part it can't, is the clearest sign the tool no longer fits. If the vendor's answer is a higher tier or a spot on their roadmap, you're paying for the gap one way or another.
 
-One of these is normal. Three or more usually means the tool costs more than its invoice says.
-
-The agency could keep the app and add a small system for certifications and visit notes that reads from it and writes back to it. The morning export goes away, and the parts that work stay put. Before you sign with any vendor, check that other software can connect to it and that you can get your data out.
+The agency could keep the app and add a small system for certifications and visit notes that reads from the app and writes back to it. The export goes away, and the parts that work stay put. That only works if the app lets other software connect to it and lets you get your data out, so check both before you sign with any vendor.
 
 Then price the workarounds per month and compare them with a small addition or a replacement, upkeep included.
 

@@ -2,23 +2,21 @@
 
 ## Post 1: native text
 
-Two AI agents on the same model can behave nothing alike. The difference is the harness, the software around the model that decides what it can see, use and change.
+Consider an accounting firm in tax season that wants an AI agent to sort the client emails piling up every morning. Reading the name off a scanned receipt is the easy part. Everything that decides whether it's safe comes from the software around the model, usually called the harness.
 
-Say an insurance broker wants an agent to sort claims emails. Reading the policy number is the easy part. Can it change the policy record? Who looks at a big claim? What if an attachment won't open? None of that comes from the model.
+The harness decides what the agent can touch. It might read the inbox and look up client files but never change the books, and hold any payment above a set value for a person.
 
-When an agent goes wrong, look past its answer. Did it get the right data? Did a tool fail in a way it couldn't read? Did anything check the result? Did it know when to stop? A newer model won't necessarily fix any of that.
+It also runs the checks, and that's the part we'd get right first. Anthropic's engineering team wrote that agents "reliably skew positive when grading their own work." So when the agent files a blurry scan under the wrong client, its own review may not catch it. A separate check that compares the client on the document with the sender will.
 
-Checks are the part we'd get right first. Anthropic's engineering team wrote that agents "reliably skew positive when grading their own work." Their fix was a separate checker that clicked through the running app like a user would and rejected work that failed.
+The harness is also the part you keep. Models improve every few months, and your permissions and payment limits carry over to the next one.
 
-The harness is also the part you keep. Models improve every few months, and your permissions, business rules and checks carry over to the next one.
-
-If you've got an agent running, give it a case it can't finish, like a missing attachment or a policy system that's down. It should stop at a set point or hand off to a person. Check the record it left as well as its reply.
+If you've got an agent running, give it a case it can't finish: an email that says the invoice is attached when it isn't, on a morning when the accounting software is down. It should stop at a set point or hand the case to a person, and leave a record someone can read.
 
 ## Post 2: carousel (~/Documents/Motown Carousels/ai-agent-harness-explained.pdf)
 
 Document title: Questions to ask before you trust an AI agent
 
-If someone's pitching you an AI agent, or your team wants to build one, ask these before it touches real work. They're all about the software around the model, and the link's in the comments.
+Ask these before an agent touches real work, whether someone's selling it to you or your team is building it. Every question is about the software around the model.
 
 ## First comment (both posts)
 

@@ -9,37 +9,35 @@ relatedPages: ["/soc-2-readiness"]
 category: software
 ---
 
-A larger prospect is ready to buy, and then its security team asks for your SOC 2 report. If you don't have one, the worst move is promising a date on that call. The report most buyers want takes months of evidence, and nobody can hurry it.
+Take a startup that sells inventory software to independent pharmacies. Owners sign up with a credit card, use it to reorder before a shelf runs empty and never ask about security. Then a regional pharmacy chain wants it in every one of its stores, and the chain's security team asks for your SOC 2 report.
 
-So before you answer, find out what the buyer will actually accept and by when.
+If you don't have one, the worst move is promising a date on that call. The report most buyers want takes months of evidence, and nobody can hurry it. Find out first what the chain will accept and by when.
 
-## What SOC 2 is
+## What the security team is asking for
 
-SOC 2 is a framework from the [AICPA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2), the American body that sets standards for accountants. A licensed CPA firm examines your controls, meaning the checks you say you run, and writes a report. Nobody gets certified. You get a document that describes your system, lists your controls and records what the auditor tested and found.
+SOC 2 is a framework from the [AICPA](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2), the American body that sets standards for accountants. A licensed CPA firm examines your controls, meaning the checks you say you run, and writes a report. Nobody gets certified. You get a document that describes your system and its controls, and records what the auditor tested and found.
 
-The auditor works from the AICPA's [Trust Services Criteria](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022). Security is in every report. Availability, processing integrity, confidentiality and privacy get added only when they matter to what you sell.
+The auditor works from the AICPA's [Trust Services Criteria](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022). Security is in every report. Availability, processing integrity, confidentiality and privacy get added only when they matter to what you sell. A chain with 24-hour stores may well ask about availability, because a pharmacist checking stock at 2 a.m. needs the app to be up.
 
-## Type 1 is quick, Type 2 takes months
+## Why Type 2 takes months
 
-A Type 1 report looks at your controls at one point in time and says whether they're designed properly.
+A Type 1 report looks at your controls at one point in time and says whether they're designed properly. A Type 2 report covers a period, often several months, and says whether the controls worked throughout it.
 
-A Type 2 report covers a period, often several months, and says whether the controls worked throughout it. If you say you review access every quarter, the auditor asks to see each review in that window, dated and signed off. Miss one and the report lists an exception.
-
-Most enterprise buyers want Type 2. The controls have to be running before the window opens, and then the window has to run its course. You can't produce one by scrambling the week the auditor arrives.
+Say your policy is that someone reviews who can see each store's data every quarter. For Type 2, the auditor asks to see each review in the window, dated and signed off. Miss one and the report lists an exception. Most enterprise buyers want Type 2, and the controls have to be running before the window even opens.
 
 ## Where startups get caught
 
-The most common mistake is starting too late. A deal hangs on the report, and the observation period hasn't started.
+Starting too late is the mistake we see most. The deal hangs on the report, and the observation period hasn't started.
 
-The second is copying a template policy set that describes a company you aren't. The auditor tests whether you do what your policies say, so every policy you don't follow becomes a finding. Write policies that match how your team really works.
+Copying a template policy set is the next. Templates describe a company you aren't, and the auditor tests whether you do what your policies say, so a promise you don't keep becomes a finding. Write policies that match how your team works.
 
-The third is treating it as a one-off. Buyers usually want a current report every year, so the controls keep running after the first one.
+Then there's treating the report as a one-off. Buyers usually want a current one every year, so the controls keep running after the first audit.
 
-If you sell mostly to consumers or small businesses and nobody has asked, a SOC 2 report is usually a cost with no buyer waiting for it. It also tends to come up in [technical due diligence](/blog/technical-due-diligence-explained), so expect investors to ask too.
+If your customers are independent pharmacies and nobody has asked, a SOC 2 report is usually a cost with no buyer waiting for it. Investors may still ask about it in [technical due diligence](/blog/technical-due-diligence-explained).
 
-## Separate the readiness work from the audit
+## Readiness is the work before the audit
 
-A CPA firm issues the report. Everything before that is readiness: deciding the scope, finding the gaps, closing them and collecting evidence. Keep the scope tight, because everything inside it has to be documented and tested. Rank the gaps by how long they take to fix, since the slowest one sets your timeline. If you bring in help, ask who owns each part and what your own team still has to do. Our [SOC 2 readiness](/soc-2-readiness) page covers how we approach it.
+A CPA firm issues the report. Everything before that is readiness: deciding the scope, finding the gaps, closing them and collecting evidence. Keep the scope tight, because everything inside it has to be documented and tested. The chain cares about the inventory app, so your marketing site probably doesn't belong in scope. Rank the gaps by how long they take to fix, since the slowest one sets your timeline. If you bring in help, ask who owns each part and what your own team still has to do. Our [SOC 2 readiness](/soc-2-readiness) page covers how we approach it.
 
 ## One thing to do this week
 

@@ -8,7 +8,7 @@ Staff liked editing their site in WordPress. Nobody liked how it loaded. Without
 
 We kept WordPress for editing and built the public site from it ahead of time as plain pages, which developers call headless WordPress. Staff edit the way they always have. Patients never touch WordPress.
 
-The decision we cared most about was publishing. If every edit needed a developer, we'd have traded a slow site for slow publishing. Now an editor presses publish, the site waits ninety seconds so a burst of quick saves becomes one rebuild, and the new pages go live only once the whole set is ready. Edits take a minute or two to appear.
+The decision we cared most about was publishing. If every edit needed a developer, we'd have traded a slow site for slow publishing. Now an editor presses publish and a small plugin waits ninety seconds, so a burst of quick saves becomes one rebuild. The new pages go live only once the whole set is ready. Edits take a minute or two to appear.
 
 If WordPress is down during a build, the build fails and the previous site stays up.
 

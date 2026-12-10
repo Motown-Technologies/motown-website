@@ -9,7 +9,7 @@ relatedPages: ["/case-studies/endoscopy-center", "/migrate-from-wordpress"]
 category: case-stories
 ---
 
-At an outpatient endoscopy center we worked with, WordPress could now be down for a week and patients wouldn't notice. Staff would, and that was the point.
+At an outpatient endoscopy center we worked with, WordPress could now be down for a week and patients wouldn't notice. Staff would, because they still edit in it every day.
 
 ## Staff liked editing, and nobody liked how it loaded
 
@@ -25,16 +25,16 @@ A slow database or an expiring certificate on the editing side is now an inconve
 
 ## Publishing had to stay one button
 
-If every edit needed a developer to run a deploy, we'd have swapped a slow site for slow publishing. Editors still publish with one button. Pressing it tells the build server to start, but the server waits ninety seconds first, so a burst of quick saves turns into one rebuild instead of several. The new pages replace the old ones only once the whole set is ready. The tradeoff is that an edit takes a minute or two to show up.
+If every edit needed a developer to run a deploy, we'd have swapped a slow site for slow publishing. Editors still publish with one button. A small plugin we wrote notices the change, waits ninety seconds, and then asks the host for a fresh build, so a burst of quick saves turns into one rebuild instead of several. The new pages replace the old ones only once the whole set is ready. The tradeoff is that an edit takes a minute or two to show up.
 
 ## The risk moved into the build
 
 The build needs WordPress reachable while it runs. If WordPress is down at that moment, the build fails and the previous version of the site stays up. That only works if the build is strict. When something in the content looks wrong, like a field that's been renamed, it stops with a clear error instead of publishing a broken page. It never fills a gap with placeholder text that looks real.
 
-## What we'd tell another practice
+## Ask to watch a failed build
 
-This setup fits when your editors like WordPress, the complaints come from visitors, the site is mostly pages people read rather than shopping carts or logins, and a minute or two before an edit goes live is fine.
+We'd suggest this setup when the editors like WordPress and the complaints come from visitors. It suits a site that's mostly pages people read, with no shopping cart or logins, where a minute or two before an edit goes live is fine.
 
 If someone pitches it to you, ask to see a full publishing cycle, failed build included. Your editors need to know how they'll notice a failure and who helps them publish again.
 
-The [endoscopy center case study](/case-studies/endoscopy-center) has the full build. If your site sounds like theirs, [tell us about it](/contact).
+The [endoscopy center case study](/case-studies/endoscopy-center) has the full build. If your site sounds like theirs, [tell us how your editors publish today](/contact).

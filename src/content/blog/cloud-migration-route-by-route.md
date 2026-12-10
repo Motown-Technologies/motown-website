@@ -9,41 +9,37 @@ relatedPages: ["/cloud-migration-services"]
 category: software
 ---
 
-The cloud bill has gone up, and nothing obvious changed in the business. The tempting answer is to move everything somewhere cheaper. That's a lot of work if the expensive part turns out to be a database you have to keep anyway.
+Say you run a wedding photography studio. Couples log in to your site to download their full galleries, and this year the cloud bill climbed even though the bookings look much like last year's. Someone suggests moving everything to a cheaper provider. That's a lot of work if the expensive part turns out to be a database you'd keep anyway.
 
-Our view: read the invoice first, move the pieces that actually save money, and leave the rest where it is.
+Our view: read the invoice first, move the pieces that save money, and leave the rest where it is. The tradeoff is that someone has to look after the new setup and whatever stayed behind, so a small saving can cost more than it's worth.
 
-## Read the invoice before you plan the move
+## The invoice shows what grew
 
-Group a recent bill by what each line pays for. Three things tend to stand out. There's egress, the fee charged on every file a user downloads. There are servers sized for peak traffic that sit idle most of the month. And there's a load balancer, firewall, CDN and TLS, each billed on its own.
+Grouped by what each line pays for, the studio's bill probably leads with egress, the fee charged every time a file leaves the provider's network, which means every photo a couple downloads. Next might be servers sized for the June rush that sit idle in February, then a load balancer, firewall and CDN, each billed on its own.
 
-If most of the cost sits in those lines, a platform that bills differently can make a real difference. If most of it is GPU time or a large database that has to stay put, moving saves less.
+If most of the cost sits in lines like those, a platform that bills differently can make a real difference. If most of it is GPU time or a large database that has to stay put, moving saves less.
 
-## Sort every workload into three groups
+## Each piece moves, needs a bridge or stays
 
-List everything the application runs and put each item in a group. Some things move as they are. Some need a bridge, so they keep running where they are while the rest moves around them. Some stay. GPU workloads, long-running services that hold their own data, and anything behind a compliance boundary that took real effort to get right are usually best left alone. Moving them too can turn a cost-saving project into a rewrite.
+Everything the application runs goes in one of three groups. Some things move as they are. Some need a bridge: they keep running where they are while the rest moves around them. Some stay. GPU workloads, long-running services that hold their own data, and anything behind a compliance boundary that took real effort to get right are usually best left alone. Moving those too can turn a cost-saving project into a rewrite, and leaving them alone is a perfectly good decision.
 
-## What a move to Cloudflare can look like
+For the studio, the database of bookings and galleries probably stays at first. The photos are the obvious mover.
 
-Here's a starting map for Cloudflare. Check each workload's fit and limits before treating it as a plan:
+## What that looks like on Cloudflare
 
-- API routes and the glue between services become Workers, billed per request, so there are no servers to size.
-- Files in S3 move to R2, which uses the same S3 API and charges no egress fees. For an app that serves a lot of files, that line alone is often the whole business case.
-- Small databases can move to D1. Postgres or MySQL databases that need to stay put get Hyperdrive in front of them.
-- Scheduled jobs become Cron Triggers, and the server whose only job was running them can be shut down.
+Here's a starting map. Each workload's fit and limits still need checking before it becomes a plan.
 
-## Move one route at a time
+- Files in Amazon S3 move to R2, which uses the same S3 API and charges no egress fees. For the studio, that line alone may be the whole business case.
+- API routes and the glue between services become Workers, billed per request, so there are no servers to size for June.
+- Small databases can move to D1. A Postgres or MySQL database that stays put gets Hyperdrive in front of it, so the new code can still reach it quickly.
+- Scheduled jobs, like a nightly email telling couples a gallery is about to expire, become Cron Triggers, and the server whose only job was running them can be shut down.
 
-Switching everything in one weekend makes a problem hard to pin down. Where the traffic setup allows it, move individual routes while the rest keep running on the old platform. Users keep the same URLs the whole way through, and most never notice anything changed. Ask the migration team to show you the split, and how to roll it back, before you rely on it.
+## One route at a time keeps problems small
 
-File storage is often a good first candidate when downloads are a big share of the bill.
+Switching everything in one weekend makes a problem hard to pin down. Where the traffic setup allows it, we move individual routes, such as gallery downloads, while the rest keep running on the old platform. Couples keep the same links the whole way through, and most never notice anything changed.
 
-## The work after the move counts too
+## One thing to do this week
 
-A lower hosting bill is only part of the comparison. Someone still has to look after the new setup, learn its limits and support whatever stayed behind. If the saving is small or the workload is hard to move, leaving it alone is a perfectly good decision.
-
-## This week
-
-Pull last month's invoice and find the few line items that make up most of it. Ask whether another platform actually charges less for those. If it does, price the easy moves on their own, each with its expected saving, the work involved and what it would take to reverse.
+Pull last month's invoice and find the few line items that make up most of it, then check whether another platform charges less for those. If one does, price the easy moves on their own, each with its expected saving, the work involved and what it would take to reverse.
 
 We plan and carry out moves like this as part of our [cloud migration](/cloud-migration-services) work. If your bill has crept up, [send us the breakdown](/contact).

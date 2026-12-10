@@ -2,19 +2,19 @@
 
 ## Post 1: native text
 
-If the only places your team can try a change are a developer's laptop and the live app, you're missing a step. It's called staging.
-
-A laptop often runs a different database, has settings found nowhere else and talks to stand-ins for the payment or accounting tools. The live app puts your customers in the experiment.
+Say you run a small restaurant group and your developer says the reservation app update is ready. If the only places it's been tried are a laptop and the live app, you're missing a step called staging.
 
 A staging environment is a private copy of your app, as close to the live one as you can afford. Only your team sees it, and changes go there first.
 
-Say a clinic's booking app gets a new reminder feature. On the laptop it sends one test text. On staging, loaded with realistic appointments and on the text provider's test mode, it sends every reminder twice. That's a ten-minute fix on staging. On the live app, it's an apology to every patient.
+Say the update adds a reminder text the afternoon before each booking. On the laptop it sends one test text. On staging, loaded with a realistic week of reservations and using the text provider's test mode, it sends every reminder twice. That's a ten-minute fix on staging. On the live app, it's an apology to every guest booked that night.
 
-It's also where the people who use the software sign off. Your operations lead clicks through the new flow and whoever asked for the report checks the numbers, before Monday morning.
+Staging is also where your managers sign off. The general manager clicks through the new deposit step for large parties on a Tuesday afternoon, with nobody waiting for a table.
 
-On a donation platform we're building, staging updates automatically. The live site updates only when someone deliberately marks a version for release, so going live names exactly what ships.
+On a donation platform we're building, staging updates automatically. The live site changes only when someone deliberately marks a version for release, so going live names exactly what ships.
 
-If more than a few people rely on the app, or it takes payments, holds customer records or connects to other systems, it needs staging. A prototype nobody relies on yet can wait.
+If the app takes bookings or payments, holds customer records or connects to other systems, it needs staging. The menu site can go straight live after a quick preview.
+
+Ask your developer where changes go before customers see them. If the answer is "straight to live," the write-up has the checklist we use. First comment.
 
 ## Post 2: carousel (~/Documents/Motown Carousels/staging-environment-explained.pdf)
 

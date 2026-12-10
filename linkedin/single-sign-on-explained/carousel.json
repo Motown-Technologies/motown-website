@@ -11,7 +11,7 @@
         },
         {
             "title": "Does it support SCIM?",
-            "body": "Without it, accounts inside the app get created and removed by hand, even after sign-in's blocked."
+            "body": "Without it, accounts inside the app get created and removed by hand, even after sign-in is blocked."
         },
         {
             "title": "Can we turn off password login?",

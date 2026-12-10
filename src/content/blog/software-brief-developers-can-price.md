@@ -9,31 +9,31 @@ relatedPages: ["/mvp-development", "/web-application-development"]
 category: software
 ---
 
-You send the same description to three developers and get three very different quotes. Before deciding which one is overpriced, check whether they pictured the same product. "We need an app for our field team" could mean anything from a single form to a scheduling system that works offline.
+Say you run a commercial cleaning company. You email three developers the same line, "we need an app for our crews," and get three very different quotes. Before deciding which one is overpriced, check whether they pictured the same product. That line could mean a single checklist form or a scheduling system that works offline in an underground parking garage.
 
 Every quote rests on guesses about your users, your data and the odd cases. A good brief replaces those guesses with things you've told them. It fits on a couple of pages, in your own words. The prices may still differ, but you can ask each developer about the same pieces of work.
 
 ## Start with the problem and who has it
 
-"Our dispatchers spend the first hour of every day copying jobs from email into a spreadsheet, and drivers call in to ask where they're going next" says far more than "we need a dispatch system." If you know what that costs in hours, mistakes or lost sales, say so; it helps them suggest how much to build first.
+"Our dispatcher spends the first hour of every day copying jobs from email into a spreadsheet, and crew leads call in to ask where they're going next" says far more than "we need a scheduling system." If you know what that costs in hours, missed jobs or lost contracts, say so; it tells a developer how much is worth building first.
 
-Then give each type of user a line. A dispatcher assigns each new job to a driver. A driver sees today's jobs on a phone, marks each one done and adds a photo. The owner sees which jobs are late. Each line is a piece of work someone can estimate.
+Then give each type of user a line. The dispatcher assigns each new job to a crew. A crew lead sees today's sites on a phone, marks each one done and adds a photo of the finished room. You see which jobs are running late. Each line is a piece of work someone can estimate.
 
 ## Send the messy real thing
 
-Attach the spreadsheet you actually use, the paper form, the report someone builds by hand every Monday. Remove anything sensitive but keep the columns and the mess.
+Attach the dispatcher's real spreadsheet and the paper checklist the crews fill in. Remove anything sensitive but keep the columns and the mess.
 
-Then list every system it has to talk to, like your accounting package, CRM or online store. Integrations are often where estimates go wrong, and "we don't know if it can connect to anything" is a fine thing to write down.
+Then list every system it has to talk to, like the accounting package you invoice from. Integrations are often where estimates go wrong, and "we don't know if it can connect to anything" is a fine thing to write down.
 
 ## Put the budget in writing
 
-Many people hold the budget back to see what comes in. We'd give a range; without one, a developer can't tell whether you want the smallest version that works or the complete one. Give the deadline and the reason for it too. "Live before our busy season starts in March" lets someone plan a smaller first release that makes the date.
+Many people hold the budget back to see what comes in. We'd give a range, because without one a developer can't tell whether you want the smallest version that works or the complete one. Give the deadline and the reason for it too. "Live before our biggest contract renews in March" lets someone plan a smaller first release that makes the date.
 
 Mark each feature as needed at launch or useful later. That list controls the price, and it's hard to write when every feature has a champion. We wrote about making those cuts in [what to build first in an MVP](/blog/mvp-what-to-build-first).
 
 ## What to leave out
 
-Skip the programming language unless you have a real reason, like an in-house team that already works in one. Skip polished mockups, which settle decisions before anyone has tested them. A fifty-page spec can still miss the one exception your staff handle by email every week, which is what a developer most needs to hear.
+Skip the programming language unless you have a real reason, like an in-house team that already works in one, and skip polished mockups. A fifty-page spec can still miss the client who only lets crews in after the alarm company calls, which is exactly the exception a developer needs to hear about.
 
 A short brief leaves questions open, and a good developer will ask about them. One who quotes a vague brief without asking anything has filled the gaps with assumptions you haven't seen.
 

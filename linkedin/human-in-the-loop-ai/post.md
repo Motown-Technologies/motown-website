@@ -2,17 +2,17 @@
 
 ## Post 1: native text
 
-Putting a person in front of an AI's work only helps if that person can keep up.
+An AI drafting your customer emails and a person approving them only works if that person can keep up.
 
-An AI drafts, a person approves. Sounds safe, until they've got a hundred near-identical items and a full day of other work. And AI sounds just as confident when it's wrong, so they can't judge a draft by its tone.
+Picture an online pet supply store after a holiday weekend. A hundred near-identical emails ask where the dog food went, and the person approving the AI's replies is also packing orders. The AI sounds just as sure when it's wrong, so they can't judge a draft by its tone.
 
-First decide where the person goes. Ask what happens if this output is wrong and nobody checks. "Someone rewrites a draft" is cheap. "A refund goes out" means a person sees it first. Deleting data or changing permissions stays outside the AI's reach entirely.
+Start by asking what happens if a draft is wrong and nobody checks. A split bag of kibble tagged as a delivery question means someone sorts it again. A reply promising a refund your policy doesn't allow means money goes out, so that one waits for a person. Deleting customer records stays outside the AI's reach entirely.
 
-Then make the review screen something a busy person can use. Put the photo, document or customer's message beside the draft. Make editing as easy as approving. A refund twice the usual size should look different from the rest.
+Then build the review screen for someone busy. The customer's email and order history sit beside the draft, and editing takes no more effort than approving. A refund twice the usual size should look different from the rest of the queue.
 
-At an auction house, we built a system where an AI reads item photos and drafts the catalog title, description and keywords. A cataloger reviews each one, asks for another try when it's off, and approves it into inventory. The AI never publishes on its own.
+We did this at an auction house, where an AI reads item photos and drafts the catalog copy. A cataloger reviews each draft and either sends it back with feedback or approves it into inventory. The AI never publishes on its own.
 
-Start with more review than you need. After a few weeks the approval records show what people almost never change, and that can move to spot checks.
+Begin with more review than you need. After a few weeks the approval records show which replies people almost never change, and those can move to spot checks.
 
 The write-up covers how we sort every action an AI can take.
 

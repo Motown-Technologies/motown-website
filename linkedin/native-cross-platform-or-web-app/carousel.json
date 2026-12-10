@@ -2,28 +2,28 @@
     "cover": "Five questions before you build a mobile app",
     "slides": [
         {
-            "title": "What does it need that a browser can't give?",
-            "body": "Daily camera or location use, working without a signal, notifications people rely on. If it's nothing, lean web."
+            "title": "What does it need from the phone?",
+            "body": "A browser can use the camera and location while the page is open. Background tracking or full camera control points to an installed app."
         },
         {
-            "title": "Do users need to work offline?",
-            "body": "Working in a warehouse or out in the field, with changes syncing later? That points to an installed app."
+            "title": "Are notifications central?",
+            "body": "On iPhone, a web app can only send them after someone adds it to the Home Screen and says yes. If the product runs on reminders, that's a lot to ask."
         },
         {
-            "title": "Would people add you to the home screen?",
-            "body": "On iPhone, web push works only after they do. Most don't, so notifications people must see favor an app."
+            "title": "Is performance the product?",
+            "body": "Heavy graphics, real-time audio or the newest phone features can justify two native apps. One demanding feature usually needs just one native piece."
         },
         {
             "title": "Who maintains it a year from now?",
-            "body": "A team that writes JavaScript or TypeScript fits React Native. Flutter uses Dart and draws its own interface."
+            "body": "Someone has to look after both platforms, ship releases and fix the problems that show up on one phone but not the other."
         },
         {
             "title": "Do customers expect you in an app store?",
-            "body": "Then build a real app. Apple's review guidelines say an app should do more than repackage a website."
+            "body": "Then build a real app. Apple can turn down an app that is only a website in a thin shell."
         },
         {
             "title": "Reading your answers",
-            "body": "Nothing needed from the phone and no store expected: build web. Otherwise build cross-platform, native only where needed."
+            "body": "A browser covers it and nobody needs a store listing: start with web. Performance is the product: look at native. Anything else: one shared app."
         }
     ]
 }

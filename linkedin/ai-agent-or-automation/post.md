@@ -2,15 +2,17 @@
 
 ## Post 1: native text
 
-A lot of the processes people want to "put AI on" need one AI step inside ordinary automation, and nothing more.
+Say you run a property management company and someone wants to use AI for maintenance requests. Most of that job needs plain automation with one AI step inside it.
 
-Look closely and the job is usually someone copying information, checking a few rules and chasing replies. If you can write the steps down and they come out the same each time, that's plain automation.
+Walk through what the coordinator does today. Logging the request and confirming it is automation. Picking a vendor by trade and building is a rule, and so is booking the visit and telling the tenant.
 
-Take maintenance requests at a property manager. Logging the request is automation. Picking a vendor by trade and building is a rule. Booking the visit and telling the tenant is automation. The step that needs a model is turning "the thing under the sink is dripping again" into "plumbing, low urgency, unit 4B." And a burst pipe at 2 a.m. still goes to a person.
+The step that needs a model is turning "the thing under the sink is dripping again and the cabinet smells" into "plumbing, low urgency, unit 4B." A burst pipe at 2 a.m. still goes to a person.
 
-Hand the whole thing to an agent and you add cost and unpredictability for the same result.
+Hand the whole process to an agent and you pay more for a result you can predict less.
 
-An agent starts to make sense when the job includes chasing: checking the vendor's reply, rebooking when they say no, asking the tenant for photos when the description's vague. Each case takes a different path, which can justify giving software more control within limits you've agreed.
+An agent starts to make sense when the coordinator also does the chasing: rebooking when a vendor says no, or asking the tenant for photos when the description's vague. Each of those cases takes a different path, and a fixed workflow struggles with that.
+
+Whichever you build, a person still approves the steps where a mistake costs money, like an emergency callout or a deposit refund.
 
 Try it on one of your own processes. Mark each step "rule" or "judgment," then circle the judgment steps where a mistake would be expensive. The write-up has the questions that decide the rest.
 

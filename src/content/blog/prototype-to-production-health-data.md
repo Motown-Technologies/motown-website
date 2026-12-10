@@ -15,7 +15,7 @@ It belonged to a multi-facility senior-care operator that ran its concierge team
 
 ## We kept the screens and rebuilt what holds the data
 
-A prototype your staff already use has answered the hardest product questions: which screens exist, what goes on them, and how a person actually works a case. Starting over "properly" would have thrown that away. So the rebuild was planned in two halves: reproduce the workflow faithfully, then add what the demo had skipped. Staff who knew the prototype needed no retraining.
+A prototype your staff already use has answered the hardest product questions: which screens exist, what goes on them, and how a person works a case. Starting over "properly" would have thrown that away, so the rebuild was planned in two halves: reproduce the workflow faithfully, then add what the demo had skipped. Staff who knew the prototype needed no retraining.
 
 ## Each facility's records are walled off in one place
 
@@ -31,14 +31,14 @@ Facility logins and Wi-Fi keys had sat in ordinary fields. Now they're encrypted
 
 HIPAA treats automatic logoff as "addressable": you assess whether it fits your system and document the decision, and the rule names no duration. The app uses an idle timeout, a hard cap on session length, and a warning about a minute before sign-out. When it signs someone out, it says why and offers a link back to where they were.
 
-The app runs in the operator's own cloud account, under its own compliance agreement. Plenty of low-code platforms are fine for a demo and wrong for health data, so it's worth settling where production will live early.
+The app runs in the operator's own cloud account, under its own compliance agreement. Plenty of low-code platforms are fine for a demo and wrong for health data, so we'd settle where production lives early.
 
 ## We audited it as if someone else had built it
 
-Before launch, we ran two reviews against realistic data, looking for the mistakes we'd look for in a stranger's code. The finding that mattered most was external facility accounts appearing in lists meant for internal staff. Left alone, that could eventually have sent a resident's name outside the organization.
+Before launch, we checked it against realistic data the way we'd check a stranger's code. One pass asked what was broken. The other asked what had been promised and never built. The finding that mattered most was external facility accounts appearing in pick lists meant for internal staff. Left alone, that could eventually have sent a resident's name outside the organization.
 
-## What we'd tell another team with a prototype like this
+## Keep the screens, check what's underneath
 
 Keep the workflow your staff helped shape, and review the data boundaries as a separate job. This week, ask someone to show you what an outside account can see, including one that's been set up wrong.
 
-The [senior care case study](/case-studies/senior-care-concierge) covers the full rebuild, and the [general prototype checklist](/blog/what-your-prototype-skipped) covers sign-in, data and deploys. If your prototype is about to hold real records, [tell us about it](/contact).
+The [senior care case study](/case-studies/senior-care-concierge) covers the full rebuild, and the [general prototype checklist](/blog/what-your-prototype-skipped) covers sign-in, data and deploys. If your prototype is about to hold real records, [tell us what it will hold](/contact).
