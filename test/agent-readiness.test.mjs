@@ -64,7 +64,7 @@ test("unknown path with markdown Accept gets a Markdown 404", () =>
 
 test("htmlToMarkdown keeps content, drops chrome and decoration", () => {
     const md = htmlToMarkdown(`<html><head><title>T</title></head><body>
-        <nav>menu</nav><h1>Hello</h1><span aria-hidden>→</span>
+        <a href="#main">Skip to content</a><nav>menu</nav><h1>Hello</h1><span aria-hidden>→</span>
         <a href="/x"><h3>Card</h3><p>Body</p></a><footer>foot</footer><script>x()</script></body></html>`);
     assert.equal(md, "# Hello\n\n### Card\n\nBody\n\n[Card](/x)\n");
 });

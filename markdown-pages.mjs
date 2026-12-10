@@ -9,6 +9,12 @@ export function htmlToMarkdown(html) {
     const td = new TurndownService({ headingStyle: "atx", bulletListMarker: "-" });
     td.remove(["script", "style", "svg", "noscript", "nav", "footer", "form"]);
     td.remove((node) => node.hasAttribute?.("aria-hidden"));
+    // The "Skip to content" link means nothing in Markdown. (A rule, not
+    // td.remove: turndown's own link rule outranks removals.)
+    td.addRule("skipLink", {
+        filter: (node) => node.nodeName === "A" && node.getAttribute("href") === "#main",
+        replacement: () => "",
+    });
     // Card-style links wrap whole blocks; emit the block, then a plain link.
     td.addRule("blockLink", {
         filter: (node) => node.nodeName === "A" && node.querySelector("h1,h2,h3,h4,h5,h6,p,div"),
