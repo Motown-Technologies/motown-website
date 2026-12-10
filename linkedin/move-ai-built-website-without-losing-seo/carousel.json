@@ -1,0 +1,29 @@
+{
+    "cover": "Check before you move an AI-built site",
+    "slides": [
+        {
+            "title": "List every page Google knows",
+            "body": "Pull the addresses from your sitemap and Search Console. That list is what you protect."
+        },
+        {
+            "title": "See what a search engine gets",
+            "body": "Run URL Inspection in Search Console and view the tested page. If the room text is missing, Google sees a shell."
+        },
+        {
+            "title": "Keep each address if you can",
+            "body": "Where one has to change, plan a permanent redirect to its closest match, set at the server."
+        },
+        {
+            "title": "Carry over titles and text",
+            "body": "Move page titles, headings and copy as they are. Rewrite later, once rankings settle."
+        },
+        {
+            "title": "Choose who edits, then the tool",
+            "body": "Let the people who update rates and photos try the editor first."
+        },
+        {
+            "title": "Watch Search Console after launch",
+            "body": "Submit the new sitemap and check crawl errors. Keep redirects for at least a year."
+        }
+    ]
+}

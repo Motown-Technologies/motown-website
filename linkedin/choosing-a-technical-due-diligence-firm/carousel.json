@@ -1,0 +1,29 @@
+{
+    "cover": "Questions to ask a due diligence firm",
+    "slides": [
+        {
+            "title": "Who is the client?",
+            "body": "Who sees the draft before you do, and does the firm have any other business with the seller?"
+        },
+        {
+            "title": "Can we see a sample finding?",
+            "body": "Look for evidence, an estimated cost to fix and a plain sentence you could repeat to an investment committee."
+        },
+        {
+            "title": "Which documents come back?",
+            "body": "A findings report, a risk register and a remediation plan help. So does a one-page summary for the rest of the deal team."
+        },
+        {
+            "title": "How does your scope fit this company?",
+            "body": "For a moving-software business, ask about peak-season costs and who owns the routing code."
+        },
+        {
+            "title": "What is the delivery date?",
+            "body": "Get a fixed scope, a date and a list of what the seller must provide, in writing."
+        },
+        {
+            "title": "Who will read the code?",
+            "body": "Ask for a name before you sign."
+        }
+    ]
+}

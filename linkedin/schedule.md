@@ -37,24 +37,26 @@ Before posting, recheck any prices, model names, product versions, plan names an
 | Wed 2027-01-27 | Software maintenance after launch: what to budget for | new | text | https://motowntech.com/go/software-maintenance-after-launch |
 | Wed 2027-02-03 | Core Web Vitals: why your site feels slow to customers | new | text | https://motowntech.com/go/core-web-vitals-explained |
 | Wed 2027-02-10 | Open source licenses: which ones to check before a sale | new | text | https://motowntech.com/go/open-source-licenses-explained |
+| Wed 2027-02-17 | Choosing a technical due diligence firm: what to ask | new | carousel | https://motowntech.com/go/choosing-a-technical-due-diligence-firm |
+| Wed 2027-02-24 | Moving an AI-built website without losing SEO | new | text | https://motowntech.com/go/move-ai-built-website-without-losing-seo |
 
 ## After the scheduled posts run out: weekly from the backlog
 
 | Date | Post | Type | Format | Link |
 |---|---|---|---|---|
-| Wed 2027-02-17 | Taking a health data prototype into production | backlog | text | https://motowntech.com/go/prototype-to-production-health-data |
-| Wed 2027-02-24 | How do you get AI to answer from your company documents? | backlog | carousel | https://motowntech.com/go/rag-or-fine-tuning |
-| Wed 2027-03-03 | Build vs buy software: count the cost of workarounds | backlog | carousel | https://motowntech.com/go/build-vs-buy-software |
-| Wed 2027-03-10 | Sanctions screening on a donation platform: what we decided | backlog | text | https://motowntech.com/go/donation-platform-screening |
-| Wed 2027-03-17 | AI agent or automation: how to tell which a process needs | backlog | carousel | https://motowntech.com/go/ai-agent-or-automation |
-| Wed 2027-03-24 | MVP scope: deciding what the first version leaves out | backlog | carousel | https://motowntech.com/go/mvp-what-to-build-first |
-| Wed 2027-03-31 | Vector embeddings: why company search misses the answer | backlog | carousel | https://motowntech.com/go/vector-embeddings-explained |
-| Wed 2027-04-07 | Headless WordPress: faster pages without a new editor | backlog | text | https://motowntech.com/go/headless-wordpress-clinic |
-| Wed 2027-04-14 | What to own when a contractor builds your software | backlog | carousel | https://motowntech.com/go/what-to-own-when-a-contractor-builds-your-software |
-| Wed 2027-04-21 | AI agent harness: what to check before it touches real work | backlog | carousel | https://motowntech.com/go/ai-agent-harness-explained |
-| Wed 2027-04-28 | APIs and webhooks explained: keeping your tools in sync | backlog | carousel | https://motowntech.com/go/webhooks-apis-integrations-explained |
-| Wed 2027-05-05 | When to leave WordPress, and when staying is fine | backlog | carousel | https://motowntech.com/go/when-to-leave-wordpress |
-| Wed 2027-05-12 | Fractional CTO or full-time hire: define the role first | backlog | carousel | https://motowntech.com/go/fractional-cto-for-startups |
-| Wed 2027-05-19 | Cloud migration: read the bill before you move anything | backlog | carousel | https://motowntech.com/go/cloud-migration-route-by-route |
-| Wed 2027-05-26 | Technical due diligence: what investors will ask to see | backlog | carousel | https://motowntech.com/go/technical-due-diligence-explained |
-| Wed 2027-06-02 | Shopify or headless: finding where your store loses sales | backlog | carousel | https://motowntech.com/go/shopify-custom-or-headless |
+| Wed 2027-03-03 | Taking a health data prototype into production | backlog | text | https://motowntech.com/go/prototype-to-production-health-data |
+| Wed 2027-03-10 | How do you get AI to answer from your company documents? | backlog | carousel | https://motowntech.com/go/rag-or-fine-tuning |
+| Wed 2027-03-17 | Build vs buy software: count the cost of workarounds | backlog | carousel | https://motowntech.com/go/build-vs-buy-software |
+| Wed 2027-03-24 | Sanctions screening on a donation platform: what we decided | backlog | text | https://motowntech.com/go/donation-platform-screening |
+| Wed 2027-03-31 | AI agent or automation: how to tell which a process needs | backlog | carousel | https://motowntech.com/go/ai-agent-or-automation |
+| Wed 2027-04-07 | MVP scope: deciding what the first version leaves out | backlog | carousel | https://motowntech.com/go/mvp-what-to-build-first |
+| Wed 2027-04-14 | Vector embeddings: why company search misses the answer | backlog | carousel | https://motowntech.com/go/vector-embeddings-explained |
+| Wed 2027-04-21 | Headless WordPress: faster pages without a new editor | backlog | text | https://motowntech.com/go/headless-wordpress-clinic |
+| Wed 2027-04-28 | What to own when a contractor builds your software | backlog | carousel | https://motowntech.com/go/what-to-own-when-a-contractor-builds-your-software |
+| Wed 2027-05-05 | AI agent harness: what to check before it touches real work | backlog | carousel | https://motowntech.com/go/ai-agent-harness-explained |
+| Wed 2027-05-12 | APIs and webhooks explained: keeping your tools in sync | backlog | carousel | https://motowntech.com/go/webhooks-apis-integrations-explained |
+| Wed 2027-05-19 | When to leave WordPress, and when staying is fine | backlog | carousel | https://motowntech.com/go/when-to-leave-wordpress |
+| Wed 2027-05-26 | Fractional CTO or full-time hire: define the role first | backlog | carousel | https://motowntech.com/go/fractional-cto-for-startups |
+| Wed 2027-06-02 | Cloud migration: read the bill before you move anything | backlog | carousel | https://motowntech.com/go/cloud-migration-route-by-route |
+| Wed 2027-06-09 | Technical due diligence: what investors will ask to see | backlog | carousel | https://motowntech.com/go/technical-due-diligence-explained |
+| Wed 2027-06-16 | Shopify or headless: finding where your store loses sales | backlog | carousel | https://motowntech.com/go/shopify-custom-or-headless |
