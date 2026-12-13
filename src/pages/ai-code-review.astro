@@ -1,0 +1,490 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Faq from "../components/Faq.astro";
+
+import ShieldIcon from "../components/icons/ShieldIcon.astro";
+import DatabaseIcon from "../components/icons/DatabaseIcon.astro";
+import EnterpriseIcon from "../components/icons/EnterpriseIcon.astro";
+import CloudIcon from "../components/icons/CloudIcon.astro";
+import SoftwareIcon from "../components/icons/SoftwareIcon.astro";
+import AutomationIcon from "../components/icons/AutomationIcon.astro";
+import AnalyticsIcon from "../components/icons/AnalyticsIcon.astro";
+import ConsultingIcon from "../components/icons/ConsultingIcon.astro";
+
+// The review scope in the hero.
+const scope = [
+    { title: "Who sees whose data", icon: ShieldIcon },
+    { title: "Secrets in the code", icon: SoftwareIcon },
+    { title: "Login and permissions", icon: ConsultingIcon },
+    { title: "Where data lives", icon: DatabaseIcon },
+    { title: "Two users at once", icon: AutomationIcon },
+    { title: "How hard changes will be", icon: EnterpriseIcon },
+];
+
+// What the review looks at, in plain words.
+const examined = [
+    {
+        title: "Data access",
+        icon: ShieldIcon,
+        desc: "Whether one customer can open another customer's records by changing a number in the address bar. AI tools often build the screen and forget the rule behind it.",
+    },
+    {
+        title: "Secrets in code",
+        icon: SoftwareIcon,
+        desc: "Passwords, payment keys and API tokens pasted straight into files, sometimes into a public repository. They are easy to find and worth rotating the day we find them.",
+    },
+    {
+        title: "Login and permission gaps",
+        icon: ConsultingIcon,
+        desc: "Sign-in that works for the demo, admin pages anyone can reach, and roles that exist on screen but not on the server.",
+    },
+    {
+        title: "Where data lives",
+        icon: DatabaseIcon,
+        desc: "Which database holds what, whether it is backed up, and what happens to records when the app is redeployed or the platform changes its terms.",
+    },
+    {
+        title: "What breaks under load",
+        icon: CloudIcon,
+        desc: "Two people editing the same record, a rush of sign-ups on launch day, a payment that fires twice. Demos rarely test any of it.",
+    },
+    {
+        title: "How hard changes will be",
+        icon: EnterpriseIcon,
+        desc: "Whether a new feature is an afternoon or a month, and whether a new developer could find their way around without the AI tool that wrote it.",
+    },
+];
+
+// What lands at the end.
+const deliverables = [
+    { title: "Written Report", icon: SoftwareIcon, desc: "Plain English, no jargon you have to look up." },
+    { title: "Ranked by Risk", icon: ShieldIcon, desc: "The things that can hurt you first, the nice-to-haves last." },
+    { title: "Keep, Fix or Rebuild", icon: AutomationIcon, desc: "A verdict on each part of the app." },
+    { title: "Rough Effort", icon: AnalyticsIcon, desc: "What each fix or rebuild is likely to take." },
+    { title: "Walkthrough Call", icon: ConsultingIcon, desc: "We go through it together and answer questions." },
+];
+
+// What the app decided on its own, versus what a senior engineer decides.
+const decisions = [
+    {
+        before: "The AI tool picked a database and a login method without asking",
+        after: "A senior engineer says which choices are fine and which will cost you later",
+    },
+    {
+        before: "Every customer's data sits in one place with one rule, or none",
+        after: "You know exactly who can see what, and what to change first",
+    },
+    {
+        before: "It works for you and your first few testers",
+        after: "You know what happens when two people use it at once",
+    },
+    {
+        before: "You can't tell whether the next feature is cheap or a rewrite",
+        after: "Each part of the app is marked keep, fix or rebuild",
+    },
+];
+
+const faqs = [
+    {
+        q: "What is an AI code review?",
+        a: "A senior engineer reads the app you built with AI tools and tells you, in plain English, what will hold up and what won't. We check security and data access, then architecture and how the app behaves as more people use it. You get a written report ranked by risk, and we walk through it on a call.",
+    },
+    {
+        q: "Do you review vibe-coded and no-code apps?",
+        a: "Yes. We review apps built with Bolt, Lovable, Replit, v0 and similar tools, apps assembled with an AI assistant in an editor, and no-code builds. If it runs and real people or real money are about to depend on it, we can review it.",
+    },
+    {
+        q: "What does the vibe code review cover?",
+        a: "Two areas. Security and data access covers who can see whose data, secrets left in the code, and gaps in login and permissions. Architecture and scale covers where the data lives, what breaks under real load or when two people act at once, and how hard future changes will be.",
+    },
+    {
+        q: "What do I get at the end?",
+        a: "A written report in plain English, ranked by risk and walked through with you on a call. Each part of the app gets a keep, fix or rebuild verdict, with rough effort so you can weigh the options. You decide what happens next.",
+    },
+    {
+        q: "How much does it cost?",
+        a: "A fixed fee, quoted after a short call where we look at what you built and what it needs to do. You know the price before we start.",
+    },
+    {
+        q: "Do I have to hire you to fix what you find?",
+        a: "No. The report is yours and you can hand it to anyone. If you want us to do the work, we can fix what is worth keeping or rebuild the rest through our prototype to production service. If you'd rather fix it yourself, the report tells you where to start.",
+    },
+    {
+        q: "Will you tell me my app is bad?",
+        a: "We tell you what we find. AI-built apps often get a lot right, because the tools are good at the visible parts. The risk sits in decisions the tool made without asking you, and our job is to find the ones that matter.",
+    },
+    {
+        q: "How do I review AI-generated code before launch?",
+        a: "Start by asking where your secrets and customer data live, and who can reach them. Then ask what happens when two people use the app at once. If you can't answer those, that is the time to book a review.",
+    },
+];
+---
+
+<BaseLayout
+    meta_title="AI-Built App Review and Vibe Code Audit | Motown Solutions"
+    meta_description="A senior engineer reviews your AI-built or vibe-coded app for security, data access and scale, then tells you what to keep, fix or rebuild. Fixed fee."
+>
+    <!-- Hero -->
+    <section class="relative overflow-hidden border-b-2 border-ink">
+        <!-- Contour-line decoration -->
+        <svg
+            aria-hidden
+            class="absolute inset-0 w-full h-full pointer-events-none opacity-[0.12] text-ink"
+            viewBox="0 0 1200 700"
+            preserveAspectRatio="xMidYMid slice"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1"
+        >
+            <!-- The contour lines drift slowly side to side. -->
+            <g class="hero-drift">
+                <path d="M-50 520 Q 200 440 430 490 T 880 470 T 1260 440" />
+                <path d="M-50 580 Q 200 500 430 550 T 880 530 T 1260 500" />
+                <path d="M-50 640 Q 200 560 430 610 T 880 590 T 1260 560" />
+                <path d="M-50 460 Q 200 380 430 430 T 880 410 T 1260 380" />
+                <path d="M-50 400 Q 200 320 430 370 T 880 350 T 1260 320" />
+            </g>
+        </svg>
+
+        <div class="relative max-w-7xl mx-auto px-6 pt-16 md:pt-24 pb-20 md:pb-28">
+            <div class="grid grid-cols-12 gap-6">
+                <div class="col-span-12 lg:col-span-7">
+
+                    <h1
+                        class="font-display font-bold text-hero text-ink text-balance"
+                    >
+                        An AI code review that tells you what will <span class="italic text-accent">hold up</span>.
+                    </h1>
+
+                    <p
+                        class="mt-10 text-lg md:text-xl text-ink-muted leading-relaxed text-pretty max-w-xl"
+                    >
+                        You built an app with AI, and it works. Before real
+                        customers, data or money depend on it, a senior engineer
+                        reviews the AI-generated code, finds the decisions the
+                        tool made without asking you, and tells you which ones
+                        matter.
+                    </p>
+
+                    <div class="mt-10 flex flex-wrap gap-3">
+                        <a
+                            href="/contact/"
+                            class="group inline-flex items-center gap-2 bg-accent text-paper font-mono text-xs uppercase tracking-[0.15em] px-6 py-4 border-2 border-accent hover:bg-paper hover:text-ink hover:border-ink transition-colors"
+                        >
+                            Book a review
+                            <span
+                                class="transition-transform group-hover:translate-x-0.5"
+                                aria-hidden>→</span
+                            >
+                        </a>
+                        <a
+                            href="#examined"
+                            class="inline-flex items-center gap-2 bg-transparent text-ink font-mono text-xs uppercase tracking-[0.15em] px-6 py-4 border-2 border-ink hover:bg-ink hover:text-paper transition-colors"
+                        >
+                            What we check
+                        </a>
+                    </div>
+                </div>
+
+                <!-- The review scope -->
+                <div class="col-span-12 lg:col-span-5 mt-12 lg:mt-0">
+                    <div
+                        class="border-2 border-ink bg-paper-2 lg:translate-y-2"
+                        data-reveal
+                    >
+                        <div
+                            class="flex items-center justify-between px-5 py-3 border-b-2 border-ink font-mono text-[11px] uppercase tracking-eyebrow text-ink-muted"
+                        >
+                            <span>Review / Scope</span>
+                            <span aria-hidden class="text-accent"><span class="status-dot">●</span> fixed fee</span>
+                        </div>
+                        {
+                            scope.map((item, i) => {
+                                const Icon = item.icon;
+                                return (
+                                    <div data-step
+                                        class:list={[
+                                            "flex items-center gap-4 px-5 py-4",
+                                            i !== scope.length - 1 &&
+                                                "border-b border-ink/30",
+                                        ]}
+                                    >
+                                        <span class="font-mono text-[11px] text-ink-muted w-6 shrink-0">
+                                            0{i + 1}
+                                        </span>
+                                        <span class="w-9 h-9 shrink-0 border-[1.5px] border-ink flex items-center justify-center bg-paper">
+                                            <Icon class="w-5 h-5" />
+                                        </span>
+                                        <span class="font-display font-bold text-lg leading-none">
+                                            {item.title}
+                                        </span>
+                                    </div>
+                                );
+                            })
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Metadata strip -->
+        <div class="relative border-t border-ink/40 bg-paper">
+            <div
+                class="max-w-7xl mx-auto px-6 py-5 flex flex-wrap items-center justify-between gap-x-8 gap-y-2 font-mono text-[11px] md:text-xs uppercase tracking-eyebrow text-ink-muted"
+            >
+                <span>Security</span>
+                <span class="hidden md:inline" aria-hidden>·</span>
+                <span>Data Access</span>
+                <span class="hidden md:inline" aria-hidden>·</span>
+                <span>Architecture</span>
+                <span class="hidden md:inline" aria-hidden>·</span>
+                <span>Scale</span>
+                <span class="hidden md:inline" aria-hidden>·</span>
+                <span>Verdict</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- What we check -->
+    <section id="examined" class="py-20 md:py-28" data-reveal>
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-10 md:mb-12">
+                <h2
+                        class="font-display font-bold text-h2 tracking-tight text-balance"
+                    >
+                        Where AI-built apps
+                        <br />
+                        hide their risk.
+                    </h2>
+                <p
+                        class="mt-5 max-w-2xl text-base md:text-lg text-ink-muted leading-relaxed text-pretty"
+                    >
+                        AI tools are good at the part you can see. They make plenty of quiet
+                    decisions underneath it, and nobody asks
+                        you about any of them. We read the code for the ones that
+                        will cost you later.
+                    </p>
+            </div>
+
+            <div data-stagger
+                class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border border-ink"
+            >
+                {
+                    examined.map((item) => {
+                        const Icon = item.icon;
+                        return (
+                            <div class="p-8 md:p-10 border-ink border-b border-r last:border-b-0 md:[&:nth-last-child(-n+2)]:border-b-0 lg:[&:nth-last-child(-n+3)]:border-b-0 md:[&:nth-child(even)]:border-r-0 lg:[&:nth-child(3n)]:border-r-0 lg:[&:nth-child(even)]:border-r">
+                                <div class="flex items-center gap-4 mb-6">
+                                    <span class="w-10 h-10 border-[1.5px] border-ink flex items-center justify-center">
+                                        <Icon />
+                                    </span>
+                                </div>
+                                <h3 class="font-display text-2xl md:text-3xl font-bold tracking-tight leading-tight mb-3">
+                                    {item.title}
+                                </h3>
+                                <p class="text-ink-muted leading-relaxed">
+                                    {item.desc}
+                                </p>
+                            </div>
+                        );
+                    })
+                }
+            </div>
+        </div>
+    </section>
+
+    <!-- Deliverables -->
+    <section class="border-t-2 border-ink bg-paper-2" data-reveal>
+        <div class="max-w-7xl mx-auto px-6 py-20 md:py-28">
+            <div class="mb-10 md:mb-12">
+                <h2
+                        class="font-display font-bold text-h2 tracking-tight text-balance"
+                    >
+                        A report you can
+                        <br />
+                        act on.
+                    </h2>
+                <p class="mt-5 max-w-2xl text-ink-muted text-lg leading-relaxed">
+                    Written in plain English for the owner. Every part
+                    of the app gets a verdict, so you can decide what to keep and
+                    what to spend money on.
+                </p>
+            </div>
+
+            <div data-stagger class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 border border-ink">
+                {
+                    deliverables.map((item) => {
+                        const Icon = item.icon;
+                        return (
+                            <div class="p-7 md:p-8 border-ink border-b sm:border-r last:border-b-0 sm:[&:nth-child(even)]:border-r-0 lg:[&:not(:last-child)]:border-r lg:[&:nth-child(even)]:border-r lg:[&:nth-last-child(-n+1)]:border-b-0 sm:[&:nth-last-child(-n+2)]:border-b-0">
+                                <span class="w-10 h-10 mb-5 border-[1.5px] border-ink flex items-center justify-center bg-paper">
+                                    <Icon />
+                                </span>
+                                <h3 class="font-display text-xl font-bold leading-tight mb-2">
+                                    {item.title}
+                                </h3>
+                                <p class="text-sm text-ink-muted leading-relaxed">
+                                    {item.desc}
+                                </p>
+                            </div>
+                        );
+                    })
+                }
+            </div>
+        </div>
+    </section>
+
+    <!-- Decisions -->
+    <section class="py-20 md:py-28" data-reveal>
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-10 md:mb-12">
+                <h2
+                        class="font-display font-bold text-h2 tracking-tight text-balance"
+                    >
+                        Speed is cheap now.
+                        <br />
+                        Judgment isn't.
+                    </h2>
+                <p
+                        class="mt-5 max-w-2xl text-base md:text-lg text-ink-muted leading-relaxed text-pretty"
+                    >
+                        Anyone can build an app with AI in a weekend, and that is
+                        a good thing. What it can't give you is the experience to
+                        know which of its choices will hold up. We use AI to
+                        build faster ourselves, and a senior engineer makes and
+                        reviews the decisions. The same goes for this review. Here is how we
+                        <a href="/how-we-work/" class="link-underline font-medium text-ink">work</a>.
+                    </p>
+            </div>
+
+            <div class="border-t border-ink">
+                <div
+                    class="hidden md:grid grid-cols-12 gap-8 py-4 border-b border-ink font-mono text-[11px] uppercase tracking-eyebrow text-ink-muted"
+                >
+                    <span class="col-span-6">Before the review</span>
+                    <span class="col-span-6">After the review</span>
+                </div>
+                {
+                    decisions.map((row) => (
+                        <div class="grid grid-cols-12 gap-4 md:gap-8 items-center py-7 border-b border-ink">
+                            <div class="col-span-12 md:col-span-6 flex items-start gap-3 text-ink-muted">
+                                <span
+                                    aria-hidden
+                                    class="font-mono text-lg leading-none mt-[2px]"
+                                >
+                                    ×
+                                </span>
+                                <span class="leading-relaxed line-through decoration-ink/30">
+                                    {row.before}
+                                </span>
+                            </div>
+                            <div class="col-span-12 md:col-span-6 flex items-start gap-3">
+                                <span
+                                    aria-hidden
+                                    class="font-mono text-lg leading-none mt-[2px] text-accent"
+                                >
+                                    →
+                                </span>
+                                <span class="font-medium leading-relaxed">
+                                    {row.after}
+                                </span>
+                            </div>
+                        </div>
+                    ))
+                }
+            </div>
+
+            <!-- Two next steps -->
+            <div class="mt-16 grid grid-cols-1 md:grid-cols-2 border-2 border-ink">
+                <div
+                    class="flex flex-col p-8 md:p-10 border-b md:border-b-0 md:border-r border-ink"
+                >
+                    <div
+                        class="font-mono text-[11px] uppercase tracking-eyebrow text-ink-muted mb-4"
+                    >
+                        If the verdict is fix or rebuild
+                    </div>
+                    <p class="text-lg leading-relaxed text-pretty mb-6">
+                        For the parts that need work, we can fix or rebuild them
+                    while
+                        leaving the screens your users already know. You own the code, accounts and data from day one.
+                    </p>
+                    <a
+                        href="/prototype-to-production/"
+                        class="link-underline mt-auto self-start font-mono text-xs uppercase tracking-[0.15em]"
+                        >Prototype to production →</a
+                    >
+                </div>
+                <div class="flex flex-col p-8 md:p-10 bg-paper-2">
+                    <div
+                        class="font-mono text-[11px] uppercase tracking-eyebrow text-ink-muted mb-4"
+                    >
+                        If an investor is buying the company
+                    </div>
+                    <p class="text-lg leading-relaxed text-pretty mb-6">
+                        A review of an app you built is one job. A buyer or
+                        investor reading a whole codebase before a deal is
+                        another, with extra questions about ownership, cost and
+                        who knows how it works.
+                    </p>
+                    <a
+                        href="/technical-due-diligence/"
+                        class="link-underline mt-auto self-start font-mono text-xs uppercase tracking-[0.15em]"
+                        >Technical due diligence →</a
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <Faq items={faqs} heading="Questions about reviewing an AI-built app." />
+
+    <!-- Final CTA -->
+    <section class="section-ink border-t-2 border-ink" data-reveal>
+        <div class="max-w-7xl mx-auto px-6 py-24 md:py-36 flex flex-col items-start">
+            <h2
+                class="font-display font-bold text-display text-paper text-balance mb-10 max-w-5xl leading-[0.95]"
+            >
+                Know what you
+                <span class="italic text-accent">built</span>.
+            </h2>
+            <p class="text-lg md:text-xl text-paper/70 max-w-xl mb-10">
+                Tell us which tool you used and what the app does. We'll set up
+                a short call, quote a fixed fee, and tell you what we'd look at first.
+            </p>
+            <div class="flex flex-wrap gap-3 mb-12">
+                <a
+                    href="/contact/"
+                    class="group inline-flex items-center gap-2 bg-accent text-paper font-mono text-xs uppercase tracking-[0.15em] px-6 py-4 border-2 border-accent hover:bg-paper hover:text-ink hover:border-paper transition-colors"
+                >
+                    Book a review
+                    <span
+                        class="transition-transform group-hover:translate-x-0.5"
+                        aria-hidden>→</span
+                    >
+                </a>
+                <a
+                    href="/services/"
+                    class="inline-flex items-center gap-2 bg-transparent text-paper font-mono text-xs uppercase tracking-[0.15em] px-6 py-4 border-2 border-paper hover:bg-paper hover:text-ink transition-colors"
+                >
+                    View All Services
+                </a>
+            </div>
+
+            <!-- Contact strip -->
+            <div
+                class="w-full border-t border-paper/20 pt-8 flex flex-wrap items-center gap-x-10 gap-y-3 font-mono text-xs uppercase tracking-eyebrow text-paper/60"
+            >
+                <a
+                    href="https://motowntech.com"
+                    class="link-underline text-paper"
+                    >motowntech.com</a
+                >
+                <a href="tel:+18459252661" class="link-underline text-paper"
+                    >845-925-2661</a
+                >
+            </div>
+        </div>
+    </section>
+</BaseLayout>
+

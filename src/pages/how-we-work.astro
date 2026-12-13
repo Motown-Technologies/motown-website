@@ -1,0 +1,164 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const principles = [
+    {
+        title: "AI for speed, people decide",
+        body: "We use AI to write and test code faster, and that speed goes into your project. A senior engineer makes the decisions and reviews what the AI produced, so a tool never has the final say on how your software is built.",
+    },
+    {
+        title: "Ask before building",
+        body: "We question the brief first. What can the first version leave out? Which choices are expensive to undo later? A short conversation up front costs less than rebuilding something that was made exactly as specified.",
+    },
+    {
+        title: "You own everything from day one",
+        body: "The code, the accounts, the data and the documentation are yours from the start, not handed over at the end. If you're not sure what that list should include, our post on what to own when a contractor builds your software covers it.",
+        link: {
+            href: "/blog/what-to-own-when-a-contractor-builds-your-software/",
+            label: "Read what to own",
+        },
+    },
+    {
+        title: "Plain-English updates",
+        body: "We explain progress and tradeoffs in words an owner can act on. When a choice is yours to make, you get the options and what each one costs you.",
+    },
+];
+---
+
+<BaseLayout
+    meta_title="How We Work: Experience Over Speed | Motown Solutions"
+    meta_description="AI made building software fast for everyone. Here is how Motown Solutions uses it, and why judgment from senior engineers is what you hire us for."
+>
+    <!-- Hero -->
+    <section class="relative border-b-2 border-ink overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 pt-16 md:pt-24 pb-20 md:pb-28">
+            <div class="grid grid-cols-12 gap-6">
+                <div class="col-span-12 lg:col-span-10">
+                    <h1
+                        class="font-display font-bold text-display text-ink text-balance"
+                    >
+                        <span class="italic text-accent">Experience</span>
+                        <br />
+                        over speed.
+                    </h1>
+                </div>
+                <div class="col-span-12 lg:col-span-7 lg:col-start-4 mt-10 md:mt-16">
+                    <p
+                        class="text-lg md:text-xl text-ink-muted leading-relaxed text-pretty max-w-xl"
+                    >
+                        AI made building software fast for everyone, including
+                        us. A working demo can come together in an afternoon. What you
+                        hire a team for is judgment: knowing what to build,
+                        what to leave out and what will be painful to change
+                        later.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Principles -->
+    <section class="py-20 md:py-28" data-reveal>
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-10 md:mb-12">
+                <h2
+                    class="font-display font-bold text-h2 tracking-tight text-balance"
+                >
+                    Four things we hold to.
+                </h2>
+                <p
+                    class="mt-5 max-w-2xl text-base md:text-lg text-ink-muted leading-relaxed text-pretty"
+                >
+                    Here is what each one means when you're working with us.
+                </p>
+            </div>
+
+            <div class="border border-ink">
+                {
+                    principles.map((p) => (
+                        <div class="grid grid-cols-12 gap-4 md:gap-8 items-start py-7 md:py-8 px-6 md:px-8 border-b border-ink last:border-b-0">
+                            <h3 class="col-span-12 md:col-span-5 font-display text-2xl md:text-3xl font-bold tracking-tight leading-tight">
+                                {p.title}
+                            </h3>
+                            <div class="col-span-12 md:col-span-7 md:pl-4 max-w-prose">
+                                <p class="text-ink-muted leading-relaxed">
+                                    {p.body}
+                                </p>
+                                {p.link && (
+                                    <a
+                                        href={p.link.href}
+                                        class="link-underline font-medium mt-4 inline-block"
+                                    >
+                                        {p.link.label}
+                                    </a>
+                                )}
+                            </div>
+                        </div>
+                    ))
+                }
+            </div>
+        </div>
+    </section>
+
+    <!-- Already built with AI -->
+    <section class="border-t-2 border-ink bg-paper-2" data-reveal>
+        <div class="max-w-7xl mx-auto px-6 py-20 md:py-28">
+            <div class="grid grid-cols-12 gap-6 md:gap-12">
+                <div class="col-span-12 lg:col-span-7">
+                    <h2 class="font-display font-bold text-h2 tracking-tight text-balance mb-8">
+                        Already built something with AI?
+                    </h2>
+                    <div class="space-y-5 text-ink-muted leading-relaxed text-lg max-w-2xl">
+                        <p>
+                            Good. You have something people can click on, and that's a real head start.
+                            A senior engineer can look at it and tell you which
+                            parts to keep, which to fix and which to rebuild
+                            before real customers and real data arrive.
+                        </p>
+                        <p>
+                            That's the <a href="/ai-code-review/" class="link-underline font-medium text-ink">AI-built app review</a>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA — inverted -->
+    <section class="section-ink border-t-2 border-ink" data-reveal>
+        <div
+            class="max-w-7xl mx-auto px-6 py-24 md:py-36 flex flex-col items-start"
+        >
+            <h2
+                class="font-display font-bold text-display text-paper text-balance mb-10 max-w-5xl leading-[0.95]"
+            >
+                Bring us the
+                <br />
+                <span class="italic text-accent">decision</span>.
+            </h2>
+            <p class="text-lg md:text-xl text-paper/70 max-w-xl mb-10">
+                Tell us what you're trying to build, or what you've already
+                built, and which part you're least sure about. We'll start
+                there.
+            </p>
+            <div class="flex flex-wrap gap-3">
+                <a
+                    href="/contact/"
+                    class="group inline-flex items-center gap-2 bg-paper text-ink font-mono text-xs uppercase tracking-[0.15em] px-6 py-4 border-2 border-paper hover:bg-ink hover:text-paper transition-colors"
+                >
+                    Contact Us
+                    <span
+                        class="transition-transform group-hover:translate-x-0.5"
+                        aria-hidden>→</span
+                    >
+                </a>
+                <a
+                    href="/ai-code-review/"
+                    class="inline-flex items-center gap-2 bg-transparent text-paper font-mono text-xs uppercase tracking-[0.15em] px-6 py-4 border-2 border-paper hover:bg-paper hover:text-ink transition-colors"
+                >
+                    Review My AI-Built App
+                </a>
+            </div>
+        </div>
+    </section>
+</BaseLayout>
