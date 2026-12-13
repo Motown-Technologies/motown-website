@@ -29,6 +29,7 @@ Before posting, recheck any prices, model names, product versions, plan names an
 | Wed 2026-12-02 | AI feature running costs: how to budget before launch | new | text | https://motowntech.com/go/ai-feature-running-costs |
 | Wed 2026-12-09 | What a staging environment is and when you need one | new | text | https://motowntech.com/go/staging-environment-explained |
 | Wed 2026-12-16 | Backups vs disaster recovery: what gets you working again | new | text | https://motowntech.com/go/backups-vs-disaster-recovery |
+| Fri 2026-12-18 | What you still pay a developer for when AI builds the app | new | text | https://motowntech.com/go/experience-over-speed-ai-built-apps |
 | Wed 2026-12-23 | Choosing a technical due diligence firm: what to ask | new | carousel | https://motowntech.com/go/choosing-a-technical-due-diligence-firm |
 | Wed 2026-12-30 | Moving an AI-built website without losing SEO | new | text | https://motowntech.com/go/move-ai-built-website-without-losing-seo |
 | Wed 2027-01-06 | Single sign-on: what it covers when someone leaves | new | text | https://motowntech.com/go/single-sign-on-explained |

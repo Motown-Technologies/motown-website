@@ -1,0 +1,29 @@
+{
+    "cover": "What did your AI-built app decide without you?",
+    "slides": [
+        {
+            "title": "Two people grab the last one",
+            "body": "Place two orders for the last item at the same moment. Does one fail cleanly, or do both go through?"
+        },
+        {
+            "title": "One customer opens another's page",
+            "body": "Sign in as two customers. Can either see the other's prices, discounts or orders?"
+        },
+        {
+            "title": "A price changes mid-order",
+            "body": "Change a price while an order is open. Which price does the customer pay, and which one is invoiced?"
+        },
+        {
+            "title": "An order is canceled after invoicing",
+            "body": "Cancel after the invoice went out. Do stock, totals and the customer's record all agree?"
+        },
+        {
+            "title": "A new feature touches an old one",
+            "body": "After adding something like delivery routes, look at invoices again. Features sharing one idea of an order bend each other."
+        },
+        {
+            "title": "Mark what you can't undo",
+            "body": "Screens are easy to change. How stock, prices and orders are stored is not. Bring experience in there first."
+        }
+    ]
+}
