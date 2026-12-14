@@ -1,0 +1,29 @@
+{
+    "cover": "Read one EDI load from tender to invoice",
+    "slides": [
+        {
+            "title": "Did the 204 change?",
+            "body": "A tender can come back as a change or a cancellation. Check that dispatch acted on the latest one."
+        },
+        {
+            "title": "When did the 990 go out?",
+            "body": "Compare it with the shipper's response window. A late answer hands the load to the next carrier."
+        },
+        {
+            "title": "Is every stop in the 214s?",
+            "body": "Look for arrived and departed at each stop, sent as it happened rather than keyed in later."
+        },
+        {
+            "title": "Does the 210 match the tender?",
+            "body": "Line haul at the tendered rate, plus only the extra charges the shipper approved."
+        },
+        {
+            "title": "Can the 214s prove detention?",
+            "body": "Arrival and departure times at the stop are the evidence the shipper will ask for."
+        },
+        {
+            "title": "Did a 997 come back each time?",
+            "body": "A missing receipt means a document never got read. That's the first place to look."
+        }
+    ]
+}

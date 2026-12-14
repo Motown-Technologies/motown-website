@@ -46,6 +46,7 @@ Before posting, recheck any prices, model names, product versions, plan names an
 | Date | Post | Type | Format | Link |
 |---|---|---|---|---|
 | Wed 2027-03-03 | EDI explained for small carriers | new | text | https://motowntech.com/go/edi-explained-for-small-carriers |
+| Fri 2027-03-05 | EDI 204, 990, 214 and 210: what each one does to a load | new | carousel | https://motowntech.com/go/edi-204-990-214-210-explained |
 | Wed 2027-03-10 | Turning paperwork into data | new | text | https://motowntech.com/go/turn-paperwork-into-data |
 | Wed 2027-03-17 | The cyber insurance questionnaire | new | text | https://motowntech.com/go/cyber-insurance-questionnaire |
 | Wed 2027-03-24 | Sanctions screening on a donation platform: what we decided | backlog | text | https://motowntech.com/go/donation-platform-screening |

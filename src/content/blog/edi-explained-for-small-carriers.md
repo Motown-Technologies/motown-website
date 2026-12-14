@@ -37,6 +37,6 @@ EDI is an older, stricter cousin of the [APIs and webhooks](/blog/webhooks-apis-
 
 ## Ask the shipper for its EDI spec first
 
-Before you buy anything, ask the shipper which documents it requires, how fast it expects a response, and whether it will run a test load with you.
+Before you buy anything, ask the shipper which documents it requires, how fast it expects a response, and whether it will run a test load with you. Once you're live, [what each EDI document does to a load](/blog/edi-204-990-214-210-explained/) shows where loads and money tend to slip.
 
 If you have a shipper's request in your inbox, [send us the spec and tell us what you dispatch from](/contact/).
