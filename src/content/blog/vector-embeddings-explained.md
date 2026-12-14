@@ -19,7 +19,7 @@ An embedding model reads a passage and returns a long list of numbers, often mor
 
 Picture a bookshop that shelves books by what they're about instead of by title. A book on sourdough sits next to one on bread machines and a long way from a biography of a general. Embeddings put every passage of your documents on a map like that, so "keeps shutting off" lands near "short cycling" even though the two share no words. The question becomes numbers too, and search returns the passages nearest to it.
 
-That's the search half of retrieval-augmented generation, usually shortened to RAG: the embeddings find the passages, and a language model writes an answer from them.
+That's the search half of [retrieval-augmented generation](/blog/rag-and-fine-tuning-explained/), usually shortened to RAG: the embeddings find the passages, and a language model writes an answer from them.
 
 The numbers need somewhere to live. Dedicated vector databases exist, but Postgres, which a lot of business software is built on, has an open-source extension called [pgvector](https://github.com/pgvector/pgvector) that adds vector search to it. We usually start with the database a client already has. A separate system means another bill, another set of credentials and another copy of the data to keep in sync, which pays off only once volume or speed calls for it.
 

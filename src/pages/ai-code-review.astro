@@ -102,10 +102,6 @@ const faqs = [
         a: "A written report in plain English, ranked by risk and walked through with you on a call. Each part of the app gets a keep, fix or rebuild verdict, with rough effort so you can weigh the options. You decide what happens next.",
     },
     {
-        q: "How much does it cost?",
-        a: "A fixed fee, quoted after a short call where we look at what you built and what it needs to do. You know the price before we start.",
-    },
-    {
         q: "Do I have to hire you to fix what you find?",
         a: "No. The report is yours and you can hand it to anyone. If you want us to do the work, we can fix what is worth keeping or rebuild the rest through our prototype to production service. If you'd rather fix it yourself, the report tells you where to start.",
     },
@@ -121,8 +117,9 @@ const faqs = [
 ---
 
 <BaseLayout
+    service="AI-built app review"
     meta_title="AI-Built App Review and Vibe Code Audit | Motown Solutions"
-    meta_description="A senior engineer reviews your AI-built or vibe-coded app for security, data access and scale, then tells you what to keep, fix or rebuild. Fixed fee."
+    meta_description="A senior engineer reviews your AI-built or vibe-coded app for security, data access and scale, then tells you what to keep, fix or rebuild."
 >
     <!-- Hero -->
     <section class="relative overflow-hidden border-b-2 border-ink">
@@ -169,6 +166,7 @@ const faqs = [
                     <div class="mt-10 flex flex-wrap gap-3">
                         <a
                             href="/contact/"
+                            data-cta="AI code review hero: Book a review"
                             class="group inline-flex items-center gap-2 bg-accent text-paper font-mono text-xs uppercase tracking-[0.15em] px-6 py-4 border-2 border-accent hover:bg-paper hover:text-ink hover:border-ink transition-colors"
                         >
                             Book a review
@@ -196,7 +194,7 @@ const faqs = [
                             class="flex items-center justify-between px-5 py-3 border-b-2 border-ink font-mono text-[11px] uppercase tracking-eyebrow text-ink-muted"
                         >
                             <span>Review / Scope</span>
-                            <span aria-hidden class="text-accent"><span class="status-dot">●</span> fixed fee</span>
+                            <span aria-hidden class="text-accent"><span class="status-dot">●</span> senior engineer</span>
                         </div>
                         {
                             scope.map((item, i) => {
@@ -450,11 +448,12 @@ const faqs = [
             </h2>
             <p class="text-lg md:text-xl text-paper/70 max-w-xl mb-10">
                 Tell us which tool you used and what the app does. We'll set up
-                a short call, quote a fixed fee, and tell you what we'd look at first.
+                a short call and tell you what we'd look at first.
             </p>
             <div class="flex flex-wrap gap-3 mb-12">
                 <a
                     href="/contact/"
+                    data-cta="AI code review footer: Book a review"
                     class="group inline-flex items-center gap-2 bg-accent text-paper font-mono text-xs uppercase tracking-[0.15em] px-6 py-4 border-2 border-accent hover:bg-paper hover:text-ink hover:border-paper transition-colors"
                 >
                     Book a review

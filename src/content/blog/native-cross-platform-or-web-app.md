@@ -5,7 +5,7 @@ imageAlt: "A teacup, a glass beaker and an enamel mug on a blue table, each fill
 cover: ../../assets/blog/native-cross-platform-or-web-app.png
 description: "Choosing between a web app, a cross-platform app and native code starts with what people need from the phone and who maintains it after launch."
 pubDate: 2026-11-11
-relatedPages: ["/services/mobile-development", "/cross-platform-app-development"]
+relatedPages: ["/services/mobile-development", "/cross-platform-app-development", "/app-maintenance-and-support", "/responsive-web-design"]
 category: software
 ---
 
@@ -15,7 +15,7 @@ So one business can need both, and who uses the thing and how often settles it. 
 
 ## The three options
 
-A web app runs in the phone's browser. People open a link, and every update reaches them the next time they load the page. A native app is written twice, once for iPhone and once for Android, so you're paying to maintain two apps. A cross-platform app shares most of its code across both platforms, using a framework such as [React Native](https://reactnative.dev/) or [Flutter](https://flutter.dev/), and goes to both app stores.
+A [web app](/responsive-web-design/) runs in the phone's browser. People open a link, and every update reaches them the next time they load the page. A native app is written twice, once for iPhone and once for Android, so you're paying to [maintain two apps](/app-maintenance-and-support/). A cross-platform app shares most of its code across both platforms, using a framework such as [React Native](https://reactnative.dev/) or [Flutter](https://flutter.dev/), and goes to both app stores.
 
 ## When a web app is enough
 

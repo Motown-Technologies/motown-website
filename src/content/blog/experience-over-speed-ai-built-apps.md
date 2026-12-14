@@ -5,7 +5,7 @@ imageAlt: "A paper model of a bridge span beside a single slim steel girder on a
 cover: ../../assets/blog/experience-over-speed-ai-built-apps.png
 description: "AI can build a working app in a weekend. What it can't do is tell you which decisions it made for you, and which ones cost the most to change later."
 pubDate: 2026-12-13
-relatedPages: ["/ai-code-review", "/prototype-to-production"]
+relatedPages: ["/ai-code-review", "/prototype-to-production", "/how-we-work"]
 category: software
 ---
 

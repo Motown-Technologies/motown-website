@@ -5,7 +5,7 @@ imageAlt: "A brass parking meter on a blue floor with a line of white sugar cube
 cover: ../../assets/blog/ai-feature-running-costs.png
 description: "How to budget for an AI feature from expected usage and the cost of each request, and the limits that catch surprises before the invoice."
 pubDate: 2026-12-02
-relatedPages: ["/ai-integration-services", "/services/ai-development"]
+relatedPages: ["/ai-integration-services", "/services/ai-development", "/custom-ai-model-development"]
 category: ai
 ---
 
@@ -29,7 +29,7 @@ Modest, either way. It grows if usage beats the forecast, if requests carry much
 
 ## Where the savings are
 
-Use the smallest model that does each job well. Sorting a message into "booking," "cancellation" or "price question" rarely needs the most capable model. A careful reply to a client whose color went wrong might. A cheaper model only saves money if its drafts are good enough, so compare them on the same real messages.
+Use the [smallest model](/custom-ai-model-development/) that does each job well. Sorting a message into "booking," "cancellation" or "price question" rarely needs the most capable model. A careful reply to a client whose color went wrong might. A cheaper model only saves money if its drafts are good enough, so compare them on the same real messages.
 
 After that, cut what you send. Instructions and salon details that open every request can be cached, and Anthropic's [prompt caching documentation](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) prices a cache read at a tenth of the normal input price on most models. Work that can wait, like tagging last year's messages, can go through batch processing at about half price with both Anthropic and OpenAI. And send only the services the message is about.
 

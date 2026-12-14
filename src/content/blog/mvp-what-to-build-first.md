@@ -5,7 +5,7 @@ imageAlt: "A small wooden stool alone on a blue floor, with a stack of blank car
 cover: ../../assets/blog/mvp-what-to-build-first.png
 description: "How to pick the one user journey your first version has to prove, and how to write down the features that wait so the launch date stops moving."
 pubDate: 2026-08-13
-relatedPages: ["/mvp-development"]
+relatedPages: ["/mvp-development", "/startup-consulting"]
 category: software
 ---
 
@@ -15,7 +15,7 @@ An MVP is the smallest thing that answers the question your business depends on.
 
 ## One journey decides the scope
 
-We'd start by writing out the journey from the user's problem to the point where they get value. Here it's a customer who needs a birthday cake by Saturday. They pick a design, type the message for the top, choose a pickup time and pay the deposit, and the order lands on the bakery's list. Then each feature gets one question: does that journey work without it? Inventory tracking and loyalty points both wait.
+We'd start by [writing out the journey](/blog/software-brief-developers-can-price/) from the user's problem to the point where they get value. Here it's a customer who needs a birthday cake by Saturday. They pick a design, type the message for the top, choose a pickup time and pay the deposit, and the order lands on the bakery's list. Then each feature gets one question: does that journey work without it? Inventory tracking and loyalty points both wait.
 
 A short list leaves room to make that one journey work properly. Customers need to understand the screens, order from whatever phone they have and recover when a card is declined. The journey also needs its foundations: sign-in and permissions that fit, storage you can trust, and a way to release and roll back changes. The deposit goes in the first version because payment is part of the question you're testing.
 

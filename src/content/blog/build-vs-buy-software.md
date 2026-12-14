@@ -5,7 +5,7 @@ imageAlt: "A row of identical blue chairs with one hand-carved pale wooden chair
 cover: ../../assets/blog/build-vs-buy-software.png
 description: "Most businesses should buy most of their software. How to tell when the workarounds cost more than the invoice, and when a small addition beats replacing."
 pubDate: 2026-08-21
-relatedPages: ["/software-selection-consulting", "/services/software-development"]
+relatedPages: ["/software-selection-consulting", "/services/software-development", "/enterprise-software-development", "/salesforce-to-custom-crm"]
 category: software
 ---
 
@@ -33,7 +33,7 @@ The choice is rarely all or nothing. You can keep the bought tools for the stand
 
 For the agency, that could mean keeping the scheduling app and building a small system for certifications and visit notes that reads from it and writes back to it. The morning export goes away, and the parts of the app that work stay put. It's the same move as [turning a spreadsheet into an app](/spreadsheet-to-app/), connected to a tool you already pay for. Scope that addition the way you'd [scope an MVP](/blog/mvp-what-to-build-first/): the smallest thing that removes the workaround.
 
-It only works if the tools you buy have a decent API and let you get your data out. Check both before you sign, even if you have no plans to build anything yet.
+It only works if the tools you buy have a decent [API](/blog/webhooks-apis-integrations-explained/) and let you get your data out. Check both before you sign, even if you have no plans to build anything yet.
 
 ## Price the workarounds first
 

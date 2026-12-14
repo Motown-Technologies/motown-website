@@ -9,13 +9,13 @@ relatedPages: ["/technical-due-diligence"]
 category: software
 ---
 
-Say you've built a booking platform for dog groomers, and you're raising your first round. The investor's reviewer asks who owns the code. A contractor built the first version, and you know they were paid, but you aren't sure where the signed assignment is. The next question is what the platform will cost to run at ten times the load, and nobody has modeled it.
+Say you've built a booking platform for dog groomers, and you're raising your first round. The [investor's reviewer](/blog/choosing-a-technical-due-diligence-firm/) asks who owns the code. A contractor built the first version, and you know they were paid, but you aren't sure where the signed assignment is. The next question is what the platform will cost to run at ten times the load, and nobody has modeled it.
 
 That's technical due diligence, the part of an investment or acquisition where someone checks the software. The best preparation is to find your evidence and your gaps before the reviewer does, then decide which gaps to fix and which to disclose.
 
 ## What the reviewer will ask about
 
-Ownership comes first, and paying an invoice doesn't settle every question. The reviewer wants signed agreements assigning contractor-built code to the company, and a list of licenses for the outside code you use, something they can check.
+Ownership comes first, and paying an invoice doesn't settle every question. The reviewer wants signed agreements assigning [contractor-built code](/blog/what-to-own-when-a-contractor-builds-your-software/) to the company, and a list of licenses for the outside code you use, something they can check.
 
 Then come the questions about the future. Can the system carry the next 18 months of your roadmap, say adding payments and a groomer app, or does the plan depend on a rewrite nobody has budgeted? How much of the code could a new engineer safely change in their first month?
 

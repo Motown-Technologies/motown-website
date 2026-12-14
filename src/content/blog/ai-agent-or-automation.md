@@ -5,7 +5,7 @@ imageAlt: "A straight line of falling white dominoes on a blue floor, splitting 
 cover: ../../assets/blog/ai-agent-or-automation.png
 description: "Many processes people want to put AI on need ordinary automation with one AI step. How to tell the rule steps from the judgment calls."
 pubDate: 2026-10-12
-relatedPages: ["/ai-agent-development", "/workflow-automation", "/business-process-automation"]
+relatedPages: ["/ai-agent-development", "/workflow-automation", "/business-process-automation", "/process-optimization-consulting", "/rpa-development"]
 category: ai
 ---
 
@@ -37,7 +37,7 @@ An agent starts to make sense if the coordinator also does the chasing: checking
 
 ## What you give up is predictability
 
-A rule that misfires does the same wrong thing every time, so you notice and fix it. A model can sort requests correctly for weeks and then file a gas smell as "low urgency" in a way nobody predicted. So the steps where a mistake costs money or puts someone at risk, like approving an emergency callout or refunding a deposit, need a person to approve them, whether a rule or a model proposed them.
+A rule that misfires does the same wrong thing every time, so you notice and fix it. A model can sort requests correctly for weeks and then file a gas smell as "low urgency" in a way nobody predicted. So the steps where a mistake costs money or puts someone at risk, like approving an emergency callout or refunding a deposit, need [a person to approve them](/blog/human-in-the-loop-ai/), whether a rule or a model proposed them.
 
 If you do go the agent route, set its limits before you give it tools: what it may do alone, what needs approval and what it must never attempt. Give it only the access the task requires, a step budget so it stops when it's stuck, and a record of its actions a person can read.
 

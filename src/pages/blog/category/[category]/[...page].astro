@@ -16,6 +16,12 @@ export const getStaticPaths = (async ({ paginate }) => {
 
 const { page, category } = Astro.props;
 const label = CATEGORIES[category as Category];
+// Search titles say who the category is for; the H1 stays the short label.
+const titles: Record<Category, string> = {
+    "case-stories": "Case Stories from Client Projects",
+    ai: "AI Explained for Business Owners",
+    software: "Software Guides for Business Owners",
+};
 const descriptions: Record<Category, string> = {
     "case-stories": "What we built for clients and why it held: case stories from healthcare, nonprofits, auctions and more, by Motown Solutions.",
     ai: "Plain explanations of AI agents, embeddings, RAG, evals and the rest, from a team that builds AI features for clients.",
@@ -24,13 +30,19 @@ const descriptions: Record<Category, string> = {
 ---
 
 <BaseLayout
-    meta_title={`${label}${page.currentPage > 1 ? `, page ${page.currentPage}` : ""} | Motown Solutions Blog`}
-    meta_description={descriptions[category as Category]}
+    meta_title={`${titles[category as Category]}${page.currentPage > 1 ? `, page ${page.currentPage}` : ""} | Motown Solutions Blog`}
+    meta_description={`${descriptions[category as Category]}${page.currentPage > 1 ? ` Page ${page.currentPage} of ${page.lastPage}.` : ""}`}
 >
     <section class="relative border-b-2 border-ink overflow-hidden">
         <div class="max-w-7xl mx-auto px-6 pt-16 md:pt-24 pb-20 md:pb-28">
             <h1 class="font-display font-bold text-display text-ink text-balance">{label}</h1>
             <p class="mt-8 text-lg md:text-xl text-ink-muted leading-relaxed text-pretty max-w-2xl">{descriptions[category as Category]}</p>
+            {category === "case-stories" && (
+                <p class="mt-4 text-ink-muted leading-relaxed max-w-2xl">
+                    Each story is one decision from a project. The full write-ups are on the
+                    <a href="/case-studies/" class="link-underline font-medium text-ink">case studies</a> page.
+                </p>
+            )}
         </div>
     </section>
     <PostList page={page} category={category as Category} />

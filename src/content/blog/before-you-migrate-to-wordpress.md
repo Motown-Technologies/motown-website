@@ -3,7 +3,7 @@ title: "Before you migrate to WordPress: pages or a working site?"
 image: ../../assets/blog/before-you-migrate-to-wordpress-image.jpg
 imageAlt: "A tall stack of paper pages next to a small clockwork mechanism of gears on a blue floor"
 cover: ../../assets/blog/before-you-migrate-to-wordpress.png
-description: "WordPress suits a site that's mostly pages. If customers log in, book or pay on your PHP or Django site, moving to WordPress means rebuilding that as plugins."
+description: "WordPress suits a site that's mostly pages. If customers log in, book or pay on your PHP or Django site, moving means rebuilding that as plugins."
 pubDate: 2026-12-10
 relatedPages: ["/migrate-from-wordpress", "/web-application-development"]
 category: software

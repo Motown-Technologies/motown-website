@@ -15,7 +15,7 @@ The model can't answer any of those. They're settled by the software built aroun
 
 ## What the harness does
 
-On its own, a language model takes text in and gives text back. It can't open your inbox or look up a client file. The harness gives it tools, each with its own permissions, and runs the loop: the model picks a step, the harness carries it out and reports back, and that repeats until the job is done or a limit is hit. The harness also chooses what the model sees at each step and decides when a person has to approve something first.
+On its own, a language model takes text in and gives text back. It can't open your inbox or look up a client file. The harness gives it tools, each with its own permissions, and runs the loop: the model picks a step, the harness carries it out and reports back, and that repeats until the job is done or a limit is hit. The harness also chooses what the model sees at each step and decides when [a person has to approve something](/blog/human-in-the-loop-ai/) first.
 
 For the firm, that might mean the agent can read the inbox and look up client files but never change the books. It summarizes each email and tags it with the client it belongs to. If a client asks the firm to pay a bill, anything above a set value waits for a person.
 

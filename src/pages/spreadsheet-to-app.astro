@@ -1,4 +1,5 @@
 ---
+import ProjectSummary from "../components/ProjectSummary.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import NumberedRow from "../components/NumberedRow.astro";
 import Faq from "../components/Faq.astro";
@@ -132,6 +133,7 @@ const faqs = [
 ---
 
 <BaseLayout
+    service="Spreadsheet to app"
     meta_title="Turn an Excel Spreadsheet Into an App | Motown Solutions"
     meta_description="Outgrown Excel or Google Sheets? We turn spreadsheet workflows into secure web apps with a real database, user permissions, automation, and reporting."
 >
@@ -179,6 +181,7 @@ const faqs = [
                     <div class="mt-10 flex flex-wrap gap-3">
                         <a
                             href="/contact/"
+                            data-cta="Spreadsheet hero: Replace my spreadsheet"
                             class="group inline-flex items-center gap-2 bg-accent text-paper font-mono text-xs uppercase tracking-[0.15em] px-6 py-4 border-2 border-accent hover:bg-paper hover:text-ink hover:border-ink transition-colors"
                         >
                             Replace my spreadsheet
@@ -407,6 +410,8 @@ const faqs = [
         </div>
     </section>
 
+    <ProjectSummary href="/case-studies/auction-operations/" />
+
     <Faq items={faqs} heading="Questions about replacing a spreadsheet." />
 
     <!-- Final CTA -->
@@ -426,6 +431,7 @@ const faqs = [
             <div class="flex flex-wrap gap-3 mb-12">
                 <a
                     href="/contact/"
+                    data-cta="Spreadsheet footer: Replace my spreadsheet"
                     class="group inline-flex items-center gap-2 bg-accent text-paper font-mono text-xs uppercase tracking-[0.15em] px-6 py-4 border-2 border-accent hover:bg-paper hover:text-ink hover:border-paper transition-colors"
                 >
                     Replace my spreadsheet

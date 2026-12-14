@@ -11,16 +11,20 @@ const SECTIONS: Record<string, string> = {
 interface Props {
     pathname: string;
     title: string;
+    // Top-level service landing pages (/mvp-development/) sit under
+    // Services in the trail even though their URL doesn't.
+    service?: string;
 }
 
-const { pathname, title } = Astro.props;
-const [section, ...rest] = pathname.split("/").filter(Boolean);
+const { pathname, title, service } = Astro.props;
+const parts = pathname.split("/").filter(Boolean);
+const [section, ...rest] = service && parts.length === 1 ? ["services", ...parts] : parts;
 const show = section in SECTIONS && rest.length > 0;
 
 const trail = [
     { name: "Home", href: "/" },
     { name: SECTIONS[section], href: `/${section}/` },
-    { name: title.replace(/\s*\|\s*Motown Solutions$/, ""), href: pathname },
+    { name: title.replace(/\s*\|\s*Motown Solutions( Blog)?$/, ""), href: pathname },
 ];
 const jsonLd = {
     "@context": "https://schema.org",

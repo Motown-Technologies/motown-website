@@ -5,7 +5,7 @@ imageAlt: "A ring of old mismatched keys on a blue surface, one of them new and 
 cover: ../../assets/blog/inherited-codebase.png
 description: "A healthcare practice handed us a website someone else built. What we fixed first, and how every step after kept a way back."
 pubDate: 2026-09-24
-relatedPages: ["/case-studies/healthcare-practice"]
+relatedPages: ["/case-studies/healthcare-practice", "/legacy-system-modernization"]
 category: case-stories
 ---
 
@@ -33,7 +33,7 @@ In June 2026 the editors moved to Wagtail, a content management system built on 
 
 ## Every step kept a way back
 
-The old back end stayed running, frozen, and switching the site back to it meant changing one setting. The content move copied records and never deleted any, and the old data stayed in place for a month after the switch.
+The old back end [stayed running](/legacy-system-modernization/), frozen, and switching the site back to it meant changing one setting. The content move copied records and never deleted any, and the old data stayed in place for a month after the switch.
 
 ## Where the practice is now
 

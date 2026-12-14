@@ -70,8 +70,9 @@ the humanizer skill. Clients stay anonymous.
 - Blog posts show no dates and carry no datePublished (owner decision).
 - Service and landing pages: the H1 is the large headline and names the
   service ("AI agents that know when to stop."). No eyebrow labels anywhere.
-- Site notes: Astro static site, deployed to GitHub Pages by
-  .github/workflows/deploy.yaml on push to main (a Vercel project exists but
-  is not production); sitemap, canonical, Open Graph and
+- Site notes: Astro static site on Vercel (production), which deploys every
+  push to main; .github/workflows/daily-rebuild.yaml triggers a daily build so
+  scheduled posts go live. Vercel Web Analytics is on; CTA links carry
+  data-cta and send a "CTA click" event (events need a Pro plan); sitemap, canonical, Open Graph and
   JSON-LD in BaseLayout; llms.txt and Markdown versions of every page for
   agents; blog at /blog with related-post links on source pages.

@@ -5,7 +5,7 @@ imageAlt: "A small olive sapling in a pot on a blue windowsill in sunlight"
 cover: ../../assets/blog/building-for-people-in-grief.png
 description: "A nonprofit supporting women after the loss of a parent ran on conversations and memory. What we built so members stay connected and staff can keep up."
 pubDate: 2026-10-07
-relatedPages: ["/case-studies/nonprofit-community"]
+relatedPages: ["/case-studies/nonprofit-community", "/ui-ux-design-services"]
 category: case-stories
 ---
 
@@ -15,7 +15,7 @@ The app belongs to a nonprofit that supports women through the loss of a parent,
 
 ## We built the front door and the back office together
 
-We built the public site and the members' app at the same time. A site that brings in applications isn't worth much if nobody has a good place to review them. Applications now arrive in one place, staff review them, and new members join as a group. The form asks one small set of questions at a time, since many women apply from a phone during a hard stretch.
+We built the public site and the [members' app](/web-application-development/) at the same time. A site that brings in applications isn't worth much if nobody has a good place to review them. Applications now arrive in one place, staff review them, and new members join as a group. The form asks one small set of questions at a time, since many women apply from a phone during a hard stretch.
 
 ## Members got somewhere to be between events
 

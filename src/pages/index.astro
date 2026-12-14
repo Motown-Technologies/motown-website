@@ -16,26 +16,28 @@ const homePosts = [...featured, ...posts.filter((p) => !featured.includes(p))].s
 const SELECTED_WORK = ["/case-studies/auction-operations/", "/case-studies/senior-care-concierge/", "/case-studies/donation-platform/"];
 const selectedWork = SELECTED_WORK.map((href) => studies.find((s) => s.href === href)!);
 
+const website = { "@context": "https://schema.org", "@type": "WebSite", name: "Motown Solutions", url: "https://motowntech.com/" };
+
 const whyChoose = [
     {
-        title: "Expert Team",
+        title: "We've built this before",
         description:
             "Engineers and designers who have built web apps, mobile apps, AI systems and automation for healthcare, nonprofit and operations teams.",
     },
     {
-        title: "Proven Track Record",
+        title: "Work you can read about",
         description:
             "Case studies ranging from an auction house's operations system to a donation platform for nonprofits.",
     },
     {
-        title: "Agile Approach",
+        title: "Short rounds, regular check-ins",
         description:
-            "We work in short iterations with regular check-ins, so you see progress and can change priorities as you go.",
+            "You see progress early and can change priorities along the way.",
     },
     {
-        title: "Ongoing Support",
+        title: "We stay after launch",
         description:
-            "Bug fixes, updates, security patches and new features after launch.",
+            "Bug fixes, updates, security patches and new features once it's live.",
     },
 ];
 ---
@@ -44,6 +46,8 @@ const whyChoose = [
     meta_title="Custom Software, AI & Web Development | Motown Solutions"
     meta_description="Motown Solutions builds custom software, AI systems, websites, mobile apps, and automation tools, and advises on the technology strategy behind them."
 >
+    <!-- WebSite markup lets Google show "Motown Solutions" as the site name in results. -->
+    <script slot="head" is:inline type="application/ld+json" set:html={JSON.stringify(website)} />
     <!-- Hero -->
     <section class="relative overflow-hidden border-b-2 border-ink">
         <!-- Contour-line decoration -->
@@ -90,6 +94,7 @@ const whyChoose = [
                     <div class="mt-10 flex flex-wrap gap-3">
                         <a
                             href="/contact/"
+                            data-cta="Home hero: Start your project"
                             class="group inline-flex items-center gap-2 bg-ink text-paper font-mono text-xs uppercase tracking-[0.15em] px-6 py-4 border-2 border-ink hover:bg-paper hover:text-ink transition-colors"
                         >
                             Start Your Project
@@ -100,6 +105,7 @@ const whyChoose = [
                         </a>
                         <a
                             href="/case-studies/"
+                            data-cta="Home hero: See our work"
                             class="inline-flex items-center gap-2 bg-transparent text-ink font-mono text-xs uppercase tracking-[0.15em] px-6 py-4 border-2 border-ink hover:bg-ink hover:text-paper transition-colors"
                         >
                             See Our Work
@@ -225,12 +231,10 @@ const whyChoose = [
                 <h2
                         class="font-display font-bold text-h2 tracking-tight text-balance"
                     >
-                        Technical expertise,
-                        <br />
-                        creative conviction.
+                        Why teams hire us.
                     </h2>
                 <p class="mt-5 max-w-2xl text-ink-muted text-lg leading-relaxed">
-                    We care about how the work looks and how it holds up in production.
+                    We care about how the work looks and how it holds up once your team uses it every day.
                 </p>
             </div>
 
@@ -308,6 +312,7 @@ const whyChoose = [
             </p>
             <a
                 href="/contact/"
+                data-cta="Home footer: Contact us"
                 class="group inline-flex items-center gap-3 bg-ink text-paper font-mono text-xs md:text-sm uppercase tracking-[0.15em] px-8 py-5 border-2 border-ink hover:bg-paper hover:text-ink transition-colors"
             >
                 Contact Us

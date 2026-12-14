@@ -5,7 +5,7 @@ imageAlt: "A sealed display case holding a brochure next to an open ring binder 
 cover: ../../assets/blog/move-ai-built-website-without-losing-seo.png
 description: "How to give your team an editor for a site built with Bolt, v0, Lovable, Replit or Base44, and move it without losing your Google rankings."
 pubDate: 2026-12-10
-relatedPages: ["/prototype-to-production", "/migrate-from-wordpress"]
+relatedPages: ["/prototype-to-production", "/migrate-from-wordpress", "/website-redesign"]
 category: software
 ---
 
@@ -31,7 +31,7 @@ For this hotel, we'd rebuild. An editing layer leaves the prompt-built code in c
 
 ## What protects your rankings in a move
 
-Rankings follow addresses. Before anything moves, the hotel lists every page Google knows about, from the sitemap and Search Console, and keeps each address where it can. If the winter packages page moves, a permanent (301) redirect on the server sends Google there. Google's [site move guide](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) says to keep those redirects for at least a year.
+[Rankings follow addresses](/website-redesign/). Before anything moves, the hotel lists every page Google knows about, from the sitemap and Search Console, and keeps each address where it can. If the winter packages page moves, a permanent (301) redirect on the server sends Google there. Google's [site move guide](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) says to keep those redirects for at least a year.
 
 The titles, headings and text should come across unchanged. A rewrite can wait until the move has settled, so you know what changed the rankings. After launch, submit the new sitemap and watch Search Console for crawl errors. Our [WordPress migration](/migrate-from-wordpress/) page walks through the same redirect work, and [prototype to production](/prototype-to-production/) covers sites that need more than an editor.
 

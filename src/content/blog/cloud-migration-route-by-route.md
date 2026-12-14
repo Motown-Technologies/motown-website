@@ -5,7 +5,7 @@ imageAlt: "Taped cardboard moving boxes floating above a blue floor, one box res
 cover: ../../assets/blog/cloud-migration-route-by-route.png
 description: "Before a cloud migration, find out which charges grew. How to sort workloads into move, bridge or stay, and then move one route at a time."
 pubDate: 2026-09-03
-relatedPages: ["/cloud-migration-services"]
+relatedPages: ["/cloud-migration-services", "/cloud-application-development"]
 category: software
 ---
 
@@ -30,7 +30,7 @@ For the studio, the database of bookings and galleries probably stays at first. 
 Here's a starting map. Each workload's fit and limits still need checking before it becomes a plan.
 
 - Files in Amazon S3 move to R2, which uses the same S3 API and charges no egress fees. For the studio, that line alone may be the whole business case.
-- API routes and the glue between services become Workers, billed per request, so there are no servers to size for June.
+- API routes and the glue between services become [Workers](/case-studies/donation-platform/), billed per request, so there are no servers to size for June.
 - Small databases can move to D1. A Postgres or MySQL database that stays put gets Hyperdrive in front of it, so the new code can still reach it quickly.
 - Scheduled jobs, like a nightly email telling couples a gallery is about to expire, become Cron Triggers, and the server whose only job was running them can be shut down.
 

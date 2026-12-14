@@ -3,61 +3,61 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 const process = [
     {
-        title: "Discovery & Immersion",
+        title: "Discovery",
         body: "We interview stakeholders and audit what exists, then run short workshops to agree on goals and constraints.",
     },
     {
-        title: "Co-Design & Prototyping",
+        title: "Design and prototypes",
         body: "We map user flows, sketch the architecture, and build clickable prototypes so stakeholders can try the experience and refine it early.",
     },
     {
-        title: "Build & Launch",
-        body: "Cross-functional teams ship in short sprints, with automated tests and QA behind every release.",
+        title: "Build and launch",
+        body: "We build in short rounds, with automated tests and QA behind every release.",
     },
     {
-        title: "Growth & Optimization",
+        title: "After launch",
         body: "After launch, analytics and experiments keep the product improving, and we train your team to run it.",
     },
 ];
 
 const values = [
     {
-        title: "Innovation",
-        body: "We adopt new technologies early and put the useful ones to work in client projects.",
+        title: "The simplest thing that fits",
+        body: "We learn how your team works first, then build the least we can that solves the problem. Sometimes that isn't AI.",
     },
     {
-        title: "Excellence",
+        title: "Tested before it ships",
         body: "Every release goes through automated tests and QA, and we fix the small details as well as the big ones.",
     },
     {
-        title: "Collaboration",
-        body: "We work with your team throughout, with regular check-ins, so you stay involved.",
+        title: "You stay in the loop",
+        body: "We work with your team throughout, with regular check-ins, so priorities can change as you learn.",
     },
     {
-        title: "Results-Driven",
-        body: "We measure what the product changes after launch, with analytics and experiments.",
+        title: "Measured after launch",
+        body: "We check what the product changed for the people using it, with analytics and experiments.",
     },
 ];
 
 const reasons = [
     {
-        title: "Expert Team",
+        title: "We've built this before",
         body: "Engineers and designers who have built web apps, mobile apps, AI systems and automation for healthcare, nonprofit and operations teams.",
     },
     {
-        title: "Proven Track Record",
+        title: "Work you can read about",
         body: "Case studies across healthcare, senior care, nonprofits and auction operations.",
     },
     {
-        title: "Agile Approach",
-        body: "We work in short iterations with regular check-ins, so you can change priorities as you go.",
+        title: "Short rounds, regular check-ins",
+        body: "You see progress early and can change priorities along the way.",
     },
     {
-        title: "Ongoing Support",
-        body: "Bug fixes, updates, security patches and new features after launch.",
+        title: "We stay after launch",
+        body: "Bug fixes, updates, security patches and new features once it's live.",
     },
     {
-        title: "Client-Focused",
+        title: "Your problem first",
         body: "We start by understanding what you're trying to solve, then build to that.",
     },
 ];
@@ -71,7 +71,7 @@ const glance = [
 ---
 
 <BaseLayout
-    meta_title="About Motown Solutions | Software in New York and Florida"
+    meta_title="About Motown Solutions | Custom Software, Web and AI"
     meta_description="Motown Solutions is a software company in New York and Florida. We build custom software, websites, mobile apps and automation tools for clients across the US."
 >
     <!-- Hero -->
@@ -82,16 +82,15 @@ const glance = [
                     <h1
                         class="font-display font-bold text-display text-ink text-balance"
                     >
-                        An agency for
-                        <br />
-                        modern <span class="italic text-accent">ideas</span>.
+                        Software built by the people who
+                        <span class="italic text-accent">maintain it</span>.
                     </h1>
                 </div>
                 <div class="col-span-12 lg:col-span-7 lg:col-start-4 mt-10 md:mt-16">
                     <p
                         class="text-lg md:text-xl text-ink-muted leading-relaxed text-pretty max-w-xl"
                     >
-                        Motown Solutions builds websites, custom software, and automation tools for businesses. We pair technical expertise with a designer's eye. We're based in New York and Florida and work with clients across the US.
+                        Motown Solutions builds websites, custom software, mobile apps and automation tools for businesses, and stays on to look after them once they're live. We're based in New York and Florida and work with clients across the US.
                     </p>
                 </div>
             </div>
@@ -159,8 +158,7 @@ const glance = [
                             one.
                         </p>
                         <p>
-                            We use AI to build faster, and a senior engineer
-                            makes the decisions. <a href="/how-we-work/" class="link-underline font-medium text-ink">Here is how we work</a>.
+                            Read about <a href="/how-we-work/" class="link-underline font-medium text-ink">how we work</a>.
                         </p>
                     </div>
                 </div>
@@ -192,9 +190,9 @@ const glance = [
                     <h2
                         class="font-display font-bold text-h2 tracking-tight text-balance"
                     >
-                        The principles
+                        How we make
                         <br />
-                        that guide us.
+                        decisions.
                     </h2>
                 </div>
             </div>
@@ -224,9 +222,7 @@ const glance = [
                     <h2
                         class="font-display font-bold text-h2 tracking-tight text-balance"
                     >
-                        Technical expertise,
-                        <br />
-                        creative conviction.
+                        Why teams hire us.
                     </h2>
                 </div>
             </div>
@@ -256,16 +252,17 @@ const glance = [
             <h2
                 class="font-display font-bold text-display text-paper text-balance mb-10 max-w-5xl leading-[0.95]"
             >
-                Ready to work
+                Tell us what you're
                 <br />
-                <span class="italic text-accent">together</span>?
+                <span class="italic text-accent">working on</span>.
             </h2>
             <p class="text-lg md:text-xl text-paper/70 max-w-xl mb-10">
-                Get in touch and tell us what you're working on.
+                A few lines is plenty. We usually reply within 24 hours.
             </p>
             <div class="flex flex-wrap gap-3">
                 <a
                     href="/contact/"
+                    data-cta="About footer: Contact us"
                     class="group inline-flex items-center gap-2 bg-paper text-ink font-mono text-xs uppercase tracking-[0.15em] px-6 py-4 border-2 border-paper hover:bg-ink hover:text-paper transition-colors"
                 >
                     Contact Us

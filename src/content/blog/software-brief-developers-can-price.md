@@ -23,7 +23,7 @@ Then give each type of user a line. The dispatcher assigns each new job to a cre
 
 Attach the dispatcher's real spreadsheet and the paper checklist the crews fill in. Remove anything sensitive but keep the columns and the mess.
 
-Then list every system it has to talk to, like the accounting package you invoice from. Integrations are often where estimates go wrong, and "we don't know if it can connect to anything" is a fine thing to write down.
+Then list [every system it has to talk to](/blog/webhooks-apis-integrations-explained/), like the accounting package you invoice from. Integrations are often where estimates go wrong, and "we don't know if it can connect to anything" is a fine thing to write down.
 
 ## Put the budget in writing
 

@@ -5,7 +5,7 @@ imageAlt: "A blue library card cabinet with one drawer pulled out, next to a pot
 cover: ../../assets/blog/rag-or-fine-tuning.png
 description: "When to use document retrieval, when fine-tuning helps and what to settle about sources and access before connecting company data."
 pubDate: 2026-10-02
-relatedPages: ["/rag-development", "/llm-fine-tuning"]
+relatedPages: ["/rag-development", "/llm-fine-tuning", "/custom-ai-chatbot"]
 category: ai
 ---
 

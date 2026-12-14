@@ -11,7 +11,7 @@ import "@fontsource-variable/space-grotesk";
 import "@fontsource-variable/inter";
 import "@fontsource-variable/jetbrains-mono";
 
-const { meta_title, meta_description, noindex, og_type = "website", og_image } = Astro.props;
+const { meta_title, meta_description, noindex, og_type = "website", og_image, service } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const ogImage = new URL(og_image ?? "/images/modern-technology-workspace-with-multiple-monitors.jpg", Astro.site);
@@ -64,6 +64,18 @@ const organization = {
 <meta name="twitter:card" content="summary_large_image" />
 <script is:inline type="application/ld+json" set:html={JSON.stringify(organization)} />
 {noindex && <meta name="robots" content="noindex" />}
+{service && (
+    <script is:inline type="application/ld+json" set:html={JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "Service",
+        serviceType: service,
+        name: service,
+        description: meta_description,
+        url: canonical.href,
+        provider: { "@type": "Organization", name: organization.name, url: organization.url },
+        areaServed: organization.areaServed,
+    })} />
+)}
 <script is:inline>
     // Vercel Web Analytics custom events: va() queues until the script loads.
     // Events need a Pro plan; on Hobby they're accepted and dropped.
@@ -71,8 +83,10 @@ const organization = {
     if (!window.__motownContactClicks) {
         window.__motownContactClicks = true;
         document.addEventListener("click", (e) => {
-            const a = e.target.closest?.('a[href^="mailto:"], a[href^="tel:"]');
-            if (a) va("event", { name: a.protocol === "tel:" ? "Phone click" : "Email click", data: { page: location.pathname } });
+            const a = e.target.closest?.('a[href^="mailto:"], a[href^="tel:"], [data-cta]');
+            if (!a) return;
+            if (a.dataset.cta) va("event", { name: "CTA click", data: { cta: a.dataset.cta, page: location.pathname } });
+            else va("event", { name: a.protocol === "tel:" ? "Phone click" : "Email click", data: { page: location.pathname } });
         });
     }
 </script>
@@ -358,7 +372,7 @@ const organization = {
         >
         <Navigation client:load pathname={Astro.url.pathname} />
         <main id="main" tabindex="-1" class="outline-none">
-            <Breadcrumbs pathname={Astro.url.pathname} title={meta_title} />
+            <Breadcrumbs pathname={Astro.url.pathname} title={meta_title} service={service} />
             <slot />
             <RelatedPosts />
         </main>
@@ -691,7 +705,7 @@ const organization = {
                     }
                     if (j.pages.at(-1) !== location.pathname) j.pages.push(location.pathname);
                     j.pages = j.pages.slice(-15);
-                    j.titles[location.pathname] = document.title.replace(/ \| Motown Solutions$/, "");
+                    j.titles[location.pathname] = document.title.replace(/ \| Motown Solutions( Blog)?$/, "");
                     try {
                         sessionStorage.setItem(KEY, JSON.stringify(j));
                     } catch {}

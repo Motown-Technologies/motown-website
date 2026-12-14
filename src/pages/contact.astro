@@ -9,7 +9,7 @@ const turnstileSiteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? "1x0000000
 const faqs = [
     {
         q: "How long does a typical project take?",
-        a: "Project timelines vary based on scope and complexity. A simple website might take 2 to 4 weeks, while a complex web application could take 3 to 6 months. We'll provide a detailed timeline during our initial consultation.",
+        a: "A simple website usually takes 2 to 4 weeks. A complex web application can take 3 to 6 months. We'll give you a timeline for your project in the first consultation.",
     },
     {
         q: "What is your development process?",
@@ -17,11 +17,11 @@ const faqs = [
     },
     {
         q: "Do you provide ongoing support?",
-        a: "Yes. We offer maintenance and support packages to keep your application running smoothly: bug fixes, updates, security patches, and new features as needed.",
+        a: "Yes. Our maintenance and support packages cover bug fixes, updates, security patches and new features as you need them.",
     },
     {
         q: "What technologies do you work with?",
-        a: "We specialize in modern web technologies including React, Next.js, Node.js, Python, and cloud platforms like AWS and Azure. We pick the stack that fits the project.",
+        a: "Mostly React, Next.js, Node.js and Python, hosted on cloud platforms like AWS and Azure. We pick the stack that fits the project.",
     },
 ];
 ---
@@ -50,7 +50,7 @@ const faqs = [
                     <p
                         class="text-lg md:text-xl text-ink-muted leading-relaxed text-pretty max-w-xl"
                     >
-                        Have a project in mind? Tell us about it, and we'll talk through how we can help.
+                        Tell us how the work gets done today and what you'd like to change. We'll read it and reply with questions or a next step.
                     </p>
                 </div>
             </div>
@@ -91,6 +91,7 @@ const faqs = [
                                     type="text"
                                     id="firstName"
                                     name="firstName"
+                                    autocomplete="given-name"
                                     class="w-full bg-transparent border-0 border-b border-ink/30 py-3 text-ink placeholder:text-ink-muted/50 focus:outline-hidden focus:border-ink focus:shadow-[0_1px_0_0_var(--color-ink)] transition-colors"
                                     placeholder="John"
                                     required
@@ -106,6 +107,7 @@ const faqs = [
                                     type="text"
                                     id="lastName"
                                     name="lastName"
+                                    autocomplete="family-name"
                                     class="w-full bg-transparent border-0 border-b border-ink/30 py-3 text-ink placeholder:text-ink-muted/50 focus:outline-hidden focus:border-ink focus:shadow-[0_1px_0_0_var(--color-ink)] transition-colors"
                                     placeholder="Doe"
                                     required
@@ -123,6 +125,7 @@ const faqs = [
                                 type="email"
                                 id="email"
                                 name="email"
+                                autocomplete="email"
                                 class="w-full bg-transparent border-0 border-b border-ink/30 py-3 text-ink placeholder:text-ink-muted/50 focus:outline-hidden focus:border-ink focus:shadow-[0_1px_0_0_var(--color-ink)] transition-colors"
                                 placeholder="john@example.com"
                                 required
@@ -472,9 +475,11 @@ const faqs = [
                 form.reset();
                 showMessage("success", successText);
             } else {
+                window.va?.("event", { name: "Inquiry failed", data: { status: response.status } });
                 showMessage("error", result.message ?? errorText);
             }
         } catch (error) {
+            window.va?.("event", { name: "Inquiry failed", data: { status: "network" } });
             showMessage("error", errorText);
         } finally {
             setSubmittingState(false);

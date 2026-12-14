@@ -5,7 +5,7 @@ imageAlt: "Two tin-can telephones joined by a taut string with a small brass bel
 cover: ../../assets/blog/webhooks-apis-integrations-explained.png
 description: "What APIs and webhooks do, in plain terms, and the decisions about ownership and failure that keep two business tools in agreement."
 pubDate: 2026-08-25
-relatedPages: ["/data-integration-services", "/api-development"]
+relatedPages: ["/data-integration-services", "/api-development", "/mobile-backend-development"]
 category: software
 ---
 

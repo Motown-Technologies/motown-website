@@ -1,13 +1,25 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { studies } from "../../data/caseStudies";
+
+const itemList = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    itemListElement: studies.map((s, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: s.title,
+        url: new URL(s.href, Astro.site).href,
+    })),
+};
 ---
 
 <BaseLayout
     og_image="/og/case-studies.png"
-    meta_title="Case Studies | Motown Solutions"
-    meta_description="Our work, told plainly: what we inherited, what we built, and what changed for the people using it. Healthcare, nonprofit, senior care and auction operations."
+    meta_title="Case Studies: Custom Software & AI Projects | Motown Solutions"
+    meta_description="What we inherited, what we built and what changed for the people using it. Projects in healthcare, nonprofits, senior care and auction operations."
 >
+    <script slot="head" is:inline type="application/ld+json" set:html={JSON.stringify(itemList)} />
     <section class="relative border-b-2 border-ink overflow-hidden">
         <div class="max-w-7xl mx-auto px-6 pt-16 md:pt-24 pb-20 md:pb-28">
             <div class="grid grid-cols-12 gap-6">
@@ -100,6 +112,7 @@ import { studies } from "../../data/caseStudies";
             <div class="flex flex-wrap gap-3">
                 <a
                     href="/contact/"
+                    data-cta="Case studies: Start a conversation"
                     class="group inline-flex items-center gap-2 bg-accent text-paper font-mono text-xs uppercase tracking-[0.15em] px-6 py-4 border-2 border-accent hover:bg-paper hover:text-ink hover:border-paper transition-colors"
                 >
                     Start a conversation

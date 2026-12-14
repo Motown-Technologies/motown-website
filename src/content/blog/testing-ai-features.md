@@ -5,7 +5,7 @@ imageAlt: "A row of blue glass bottles lined up at a stone ring, one of them sli
 cover: ../../assets/blog/testing-ai-features.png
 description: "Your AI assistant aced the demo. What does it say to a customer who types like a real person? How to test an AI feature on real questions before launch."
 pubDate: 2026-11-04
-relatedPages: ["/mlops-services", "/llm-fine-tuning", "/case-studies/auction-operations"]
+relatedPages: ["/mlops-services", "/llm-fine-tuning", "/case-studies/auction-operations", "/custom-ai-model-development"]
 category: ai
 ---
 
@@ -23,7 +23,7 @@ An AI feature also fails without any noise. A wrong answer sounds as sure as a r
 
 ## Your inbox is a better test than the demo
 
-Before launch we'd build a test set. For the furniture store, that's fifty or so messages from the last few months of the inbox, wobbly table included. Add a few it should hand to a person, like a sofa that arrived with a torn cushion, and one telling it to ignore its rules (our post on [prompt injection](/blog/prompt-injection-explained/) explains why). Next to each message, write down what a good answer says.
+Before launch we'd build a [test set](/mlops-services/). For the furniture store, that's fifty or so messages from the last few months of the inbox, wobbly table included. Add a few it should hand to a person, like a sofa that arrived with a torn cushion, and one telling it to ignore its rules (our post on [prompt injection](/blog/prompt-injection-explained/) explains why). Next to each message, write down what a good answer says.
 
 Every change then runs the whole list before it goes live. Some misses are worse than others. Telling a covered customer they aren't covered should block a change on its own, however well everything else scored. Every real mistake after launch goes on the list too, so it can't come back unnoticed.
 

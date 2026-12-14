@@ -5,7 +5,7 @@ imageAlt: "A heavy old filing cabinet next to a single slim blue binder on a blu
 cover: ../../assets/blog/when-to-leave-wordpress.png
 description: "The signs that WordPress upkeep has become a job of its own, when staying put is fine, and what moving off it involves."
 pubDate: 2026-10-09
-relatedPages: ["/migrate-from-wordpress"]
+relatedPages: ["/migrate-from-wordpress", "/website-maintenance"]
 category: software
 ---
 
@@ -37,4 +37,4 @@ Then the old addresses. Past couples and wedding blogs link to old gallery pages
 
 ## Start with a list this week
 
-Write down the maintenance and publishing problems you actually want to solve, and the work your editors would have to learn if you moved. If the list is short, fix the site you have. If it's long, our [WordPress migration](/migrate-from-wordpress/) page covers what moving involves, and we're happy to [go through the list with you](/contact/).
+Write down the maintenance and publishing problems you actually want to solve, and the work your editors would have to learn if you moved. If the list is short, [fix the site you have](/website-maintenance/). If it's long, our [WordPress migration](/migrate-from-wordpress/) page covers what moving involves, and we're happy to [go through the list with you](/contact/).

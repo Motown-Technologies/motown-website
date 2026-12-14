@@ -35,7 +35,7 @@ If you go further and build an agent that acts on its own, the same questions ap
 
 ## If you sell software
 
-Your customers will increasingly expect to use your product from inside their AI assistant, and an MCP server is how you offer that. It usually sits on an API you already have, so it's only as good as that API. On top of a good one, it can be a modest project. If yours is thin or inconsistent, fix that first.
+Your customers will increasingly expect to use your product from inside their AI assistant, and an MCP server is how you offer that. It usually sits on an [API](/api-development/) you already have, so it's only as good as that API. On top of a good one, it can be a modest project. If yours is thin or inconsistent, fix that first.
 
 ## Count the requests first
 

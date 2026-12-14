@@ -5,7 +5,7 @@ imageAlt: "A small folded white letter on a stone block, closed with a blue wax 
 cover: ../../assets/blog/soc-2-explained-for-startups.png
 description: "What a SOC 2 request means for a startup, how Type 1 and Type 2 differ, and why the buyer's deadline may not match the audit timeline."
 pubDate: 2026-11-25
-relatedPages: ["/soc-2-readiness"]
+relatedPages: ["/soc-2-readiness", "/startup-consulting"]
 category: software
 ---
 

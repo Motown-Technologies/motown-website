@@ -5,17 +5,17 @@ imageAlt: "A paper model house next to the same house cast in concrete"
 cover: ../../assets/blog/prototype-to-production-health-data.png
 description: "A senior-care prototype had the right workflow and names typed into the app. What we kept, and what changed before it held resident records."
 pubDate: 2026-08-19
-relatedPages: ["/case-studies/senior-care-concierge", "/prototype-to-production"]
+relatedPages: ["/case-studies/senior-care-concierge", "/prototype-to-production", "/healthcare-software-development"]
 category: case-stories
 ---
 
 The prototype's "submitted by" field was a dropdown of names typed straight into the app. There were no user accounts, so nobody signed in, and every facility could see every other facility's records.
 
-It belonged to a multi-facility senior-care operator that ran its concierge team on a low-code prototype: resident and family concerns, admissions, discharges, daily tasks. The workflow suited the team. It just couldn't hold a real resident's record, and with health data a mistake is a disclosure.
+It belonged to a multi-facility senior-care operator that ran its concierge team on a low-code prototype: resident and family concerns, admissions, discharges, daily tasks. The workflow suited the team. It just couldn't hold a real resident's record, and with [health data](/healthcare-software-development/) a mistake is a disclosure.
 
 ## We kept the screens and rebuilt what holds the data
 
-A prototype your staff already use has answered the hardest product questions: which screens exist, what goes on them, and how a person works a case. Starting over "properly" would have thrown that away, so the rebuild was planned in two halves: reproduce the workflow faithfully, then add what the demo had skipped. Staff who knew the prototype needed no retraining.
+A prototype your staff already use has answered the hardest product questions: which screens exist, what goes on them, and how a person works a case. Starting over "properly" would have thrown that away, so the [rebuild](/prototype-to-production/) was planned in two halves: reproduce the workflow faithfully, then add what the demo had skipped. Staff who knew the prototype needed no retraining.
 
 ## Each facility's records are walled off in one place
 

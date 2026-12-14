@@ -1,5 +1,5 @@
 ---
-title: "Human review for AI: where to put the checkpoint"
+title: "Human-in-the-loop AI: where to put the checkpoint"
 image: ../../assets/blog/human-in-the-loop-ai-image.jpg
 imageAlt: "A train of off-white toy carriages stopped on a curving track in front of a raised black signal arm on a blue floor"
 cover: ../../assets/blog/human-in-the-loop-ai.png

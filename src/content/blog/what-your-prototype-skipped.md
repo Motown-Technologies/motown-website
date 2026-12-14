@@ -5,7 +5,7 @@ imageAlt: "A half-built stone arch supported by wooden scaffolding on a blue flo
 cover: ../../assets/blog/what-your-prototype-skipped.png
 description: "What a vibe-coded or AI-built prototype usually skips before it holds real customer data, and the tests that show whether yours did."
 pubDate: 2026-09-11
-relatedPages: ["/prototype-to-production"]
+relatedPages: ["/prototype-to-production", "/ai-code-review"]
 category: software
 ---
 
@@ -37,4 +37,4 @@ In one rebuild we took on, for [a senior-care operator's low-code prototype](/bl
 
 In a test copy of the app with dummy data, sign in as two different parents and try to open each other's bookings, including by calling the app directly. Then restart it and check the bookings are still there. If real records turn out to be exposed in the live app, restrict access right away, and replace any secret key that has leaked.
 
-Our [prototype to production](/prototype-to-production/) page covers the rest of the way. If you have an app that's about to meet real customers, [tell us what it does](/contact/).
+If you'd rather someone else ran these checks, that's our [AI-built app review](/ai-code-review/). Our [prototype to production](/prototype-to-production/) page covers the rest of the way. If you have an app that's about to meet real customers, [tell us what it does](/contact/).

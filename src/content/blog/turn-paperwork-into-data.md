@@ -5,7 +5,7 @@ imageAlt: "A stack of paper forms next to a row of index cards sorted into a woo
 cover: ../../assets/blog/turn-paperwork-into-data.png
 description: "How document data extraction reads one kind of paperwork and fills your system, and where a person should still check the result."
 pubDate: 2026-12-10
-relatedPages: ["/business-process-automation", "/ai-integration-services"]
+relatedPages: ["/business-process-automation", "/ai-integration-services", "/data-integration-services"]
 category: software
 ---
 

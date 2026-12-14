@@ -5,7 +5,7 @@ imageAlt: "Loose paper slips and blank photos scattered across a blue surface, t
 cover: ../../assets/blog/auction-house-spreadsheets.png
 description: "An auction house had three versions of every item's status. What moving to one record changed, and what still needed a person."
 pubDate: 2026-10-21
-relatedPages: ["/case-studies/auction-operations", "/spreadsheet-to-app"]
+relatedPages: ["/case-studies/auction-operations", "/spreadsheet-to-app", "/database-design", "/web-application-development"]
 category: case-stories
 ---
 
@@ -25,7 +25,7 @@ The new system also records who changed an item, and deleted records come back f
 
 ## The typing went to software, and the decisions stayed with people
 
-While we were in there, we looked at the repetitive work around the spreadsheet. Catalogers used to write every title and description by hand. Now an AI model drafts them from the photos, and a cataloger reads, corrects and approves every draft before it goes into the inventory.
+While we were in there, we looked at the repetitive work around the spreadsheet. Catalogers used to write every title and description by hand. Now an AI model drafts them from the photos, and a cataloger [reads, corrects and approves every draft](/blog/human-in-the-loop-ai/) before it goes into the inventory.
 
 ## What we'd look for again
 
