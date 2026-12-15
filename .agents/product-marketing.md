@@ -24,6 +24,11 @@ TODO need the owner's input.
   integration, freight EDI
 - Consulting: fractional CTO, technical due diligence, IT strategy, SOC 2
   readiness, software selection, startup consulting
+- AI audit (/ai-audit/): a fixed-fee review of how a business runs, done
+  before a build. The fee is agreed before work starts and is not published.
+  No credit toward a build. We don't resell tools, and no client data goes
+  into an AI tool without the client's sign-off (owner-confirmed). Duration,
+  number of wins and a 90-day plan are not confirmed: don't state them.
 - Problem-led landing pages: MVP development, prototype to production,
   spreadsheet to app, migrate from WordPress, legacy system modernization,
   cloud migration
