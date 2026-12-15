@@ -26,6 +26,26 @@ export default defineConfig({
   // unpublishedLinks runs first so the markdown copies get the cleaned HTML.
   integrations: [mdx(), react(), sitemap(), unpublishedLinks(), markdownPages()],
   vite: {
-    plugins: [tailwindcss()]
+    plugins: [
+      tailwindcss(),
+      {
+        // Dev only: Vercel adds the trailing slash in production
+        // (vercel.json), the Astro dev server shows a 404 page instead.
+        name: 'dev-trailing-slash',
+        // Astro puts its own slash check at the front of the stack after
+        // the server is configured, so this runs last and goes in front of it.
+        enforce: 'post',
+        configureServer(server) {
+          const handle = (req, res, next) => {
+            const [path, query] = (req.url ?? '').split('?');
+            const isPage = !path.endsWith('/') && !/\.|^\/(@|_|src\/|node_modules\/)/.test(path);
+            if (req.method !== 'GET' || !isPage) return next();
+            res.writeHead(308, { Location: `${path}/${query ? `?${query}` : ''}` });
+            res.end();
+          };
+          return () => server.middlewares.stack.unshift({ route: '', handle });
+        }
+      }
+    ]
   }
 });
