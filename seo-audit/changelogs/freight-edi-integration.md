@@ -24,3 +24,8 @@ Files: src/pages/freight-edi-integration.astro
 ## Verified
 
 - npm run build passes with 0 errors; the built page has Service and BreadcrumbList markup and both data-cta links.
+
+## Update 2026-12-15
+
+- New section "A VAN or an API." explains the two routes into a carrier's software. It names no vendor (owner decision).
+- New section "Partner onboarding, one partner at a time." with three steps: map, test, go live (owner-confirmed scope). No fee is stated.

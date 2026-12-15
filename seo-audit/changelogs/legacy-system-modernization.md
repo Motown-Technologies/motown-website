@@ -24,3 +24,7 @@ Files: src/pages/legacy-system-modernization.astro, src/content/blog/inherited-c
 ## Verified
 
 - npm run build passes with 0 errors; the built page has Service and BreadcrumbList markup, both data-cta links and both related posts.
+
+## Update 2026-12-15
+
+- Added a link to the new /software-rescue-audit/ page for systems someone else built.

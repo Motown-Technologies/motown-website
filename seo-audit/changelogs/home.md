@@ -32,3 +32,7 @@ Files: src/pages/index.astro, src/layouts/BaseLayout.astro, .agents/product-mark
 ## Verified
 
 - npm run build passes; dist/index.html contains the WebSite JSON-LD, three data-cta links and the new headings; dist/index.md carries the new H2.
+
+## Update 2026-12-15
+
+- "Why teams hire us" card now names logistics next to healthcare, nonprofit and operations teams (owner-approved).

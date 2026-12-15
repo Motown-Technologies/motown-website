@@ -29,6 +29,15 @@ TODO need the owner's input.
   No credit toward a build. We don't resell tools, and no client data goes
   into an AI tool without the client's sign-off (owner-confirmed). Duration,
   number of wins and a 90-day plan are not confirmed: don't state them.
+- Software rescue audit (/software-rescue-audit/): a fixed-fee audit of
+  custom software someone else built. Output (owner-confirmed): a written
+  report ranked by risk, a keep, fix or replace verdict on each part, an
+  ownership and access check, and a walkthrough call. No published fee or
+  duration.
+- EDI partner onboarding package (on /freight-edi-integration/): per trading
+  partner, we map their documents, test with them, then watch go-live and
+  reconcile the 997s (owner-confirmed). No fee is stated. The page explains
+  API-based EDI but names no vendor.
 - Problem-led landing pages: MVP development, prototype to production,
   spreadsheet to app, migrate from WordPress, legacy system modernization,
   cloud migration

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import WorkflowSteps from "../components/WorkflowSteps.astro";
 
 import SendIcon from "../components/icons/SendIcon.astro";
 import ConsultingIcon from "../components/icons/ConsultingIcon.astro";
@@ -48,6 +49,13 @@ const work = [
         icon: DatabaseIcon,
         desc: "Rated tender against 210 against settlement, so disputes surface as a report rather than as a payment that came up short two months later.",
     },
+];
+
+// The partner onboarding package, one trading partner at a time.
+const onboarding = [
+    { t: "Map their documents", d: "We map the partner's 204, 990, 214 and 210 to their published spec." },
+    { t: "Test with them", d: "We run the partner's test cycle until they approve the connection." },
+    { t: "Go live and watch", d: "We watch the first live documents and reconcile the 997 acknowledgments." },
 ];
 
 const rows = [
@@ -232,6 +240,47 @@ const rows = [
         </div>
     </section>
 
+    <!-- VAN or API -->
+    <section class="border-t-2 border-ink py-20 md:py-28" data-reveal>
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-10 md:mb-12">
+                <h2 class="font-display font-bold text-h2 tracking-tight text-balance">
+                    A VAN or an API.
+                </h2>
+                <p class="mt-5 max-w-2xl text-base md:text-lg text-ink-muted leading-relaxed text-pretty">
+                    Your trading partner sends the same documents either way.
+                    The route into your software differs, and we map and test
+                    each partner the same way on both.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 border-2 border-ink">
+                <div class="p-8 md:p-10 border-b md:border-b-0 md:border-r border-ink">
+                    <div class="font-mono text-[11px] uppercase tracking-eyebrow text-ink-muted mb-4">
+                        Through a VAN
+                    </div>
+                    <p class="text-lg leading-relaxed text-pretty">
+                        A value-added network is a mailbox service between you
+                        and your trading partners. EDI files arrive in the
+                        mailbox, and your software or a web portal collects
+                        them. Most charge a monthly fee or by the document.
+                    </p>
+                </div>
+                <div class="p-8 md:p-10 bg-paper-2">
+                    <div class="font-mono text-[11px] uppercase tracking-eyebrow text-ink-muted mb-4">
+                        Through an API
+                    </div>
+                    <p class="text-lg leading-relaxed text-pretty">
+                        A newer kind of EDI provider does the translation for
+                        you. Your software sends and receives plain structured
+                        data over an API, and the provider turns it into the
+                        EDI documents your partner expects.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section class="border-t-2 border-ink bg-paper-2 py-20 md:py-28" data-reveal>
         <div class="max-w-7xl mx-auto px-6">
             <div class="mb-10 md:mb-12">
@@ -296,6 +345,26 @@ const rows = [
                 >.
             </p>
 
+        </div>
+    </section>
+
+    <!-- Partner onboarding -->
+    <section class="border-t-2 border-ink py-20 md:py-28" data-reveal>
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-10 md:mb-12">
+                <h2 class="font-display font-bold text-h2 tracking-tight text-balance">
+                    Partner onboarding,
+                    <br />
+                    one partner at a time.
+                </h2>
+                <p class="mt-5 max-w-2xl text-base md:text-lg text-ink-muted leading-relaxed text-pretty">
+                    A new trading partner is its own piece of work, with a
+                    start and an end. The onboarding package covers one
+                    partner from their spec to live documents.
+                </p>
+            </div>
+
+            <WorkflowSteps steps={onboarding} />
         </div>
     </section>
 

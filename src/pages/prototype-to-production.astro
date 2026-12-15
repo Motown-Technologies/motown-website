@@ -101,6 +101,10 @@ const faqs = [
         a: "In many prototypes the data lives in memory or in a store nobody designed, so a restart resets it or leaves records that disagree. A production app needs a real schema, migrations so its structure can change without losing anything, and backups. We set those up so the data is still there after every deploy.",
     },
     {
+        q: "Do you rescue vibe-coded apps that have stopped working?",
+        a: "Yes. Send us the app as it is. We find what broke, keep the screens your users know, and rebuild the parts underneath that can't carry real use. If you want a verdict before any work starts, begin with the AI-built app review.",
+    },
+    {
         q: "What do I need to send you to get started?",
         a: "Send us the prototype as it is, whether it was vibe-coded, generated with AI, built on a no-code platform or stuck at 80%. We'll tell you what stands between it and an app you can ship. Start from the contact page or email contact@motowntech.com.",
     },
@@ -109,8 +113,8 @@ const faqs = [
 
 <BaseLayout
     service="Prototype to production"
-    meta_title="Prototype to Production for AI-Built Apps | Motown Solutions"
-    meta_description="We turn AI-built and no-code prototypes into secure, production-ready apps with real architecture, integrations, data, security, and infrastructure."
+    meta_title="Prototype to Production for Vibe-Coded Apps | Motown Solutions"
+    meta_description="We turn vibe-coded, AI-built and no-code prototypes into secure, production-ready apps with real architecture, integrations, data, security, and infrastructure."
 >
     <!-- Hero -->
     <section class="relative overflow-hidden border-b-2 border-ink">
@@ -308,7 +312,7 @@ const faqs = [
                     services.map((svc) => {
                         const Icon = svc.icon;
                         return (
-                            <div class="p-7 md:p-8 border-ink border-b sm:border-r last:border-b-0 sm:[&:nth-child(even)]:border-r-0 lg:[&:not(:last-child)]:border-r lg:[&:nth-child(even)]:border-r lg:[&:nth-last-child(-n+1)]:border-b-0 sm:[&:nth-last-child(-n+2)]:border-b-0">
+                            <div class="p-7 md:p-8 border-ink border-b lg:border-b-0 sm:border-r last:border-b-0 sm:[&:nth-child(even)]:border-r-0 lg:[&:not(:last-child)]:border-r lg:[&:nth-child(even)]:border-r lg:[&:nth-last-child(-n+1)]:border-b-0 sm:[&:nth-last-child(-n+2)]:border-b-0">
                                 <span class="w-10 h-10 mb-5 border-[1.5px] border-ink flex items-center justify-center bg-paper">
                                     <Icon />
                                 </span>

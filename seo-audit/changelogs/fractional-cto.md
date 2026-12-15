@@ -28,3 +28,9 @@ Files: src/pages/fractional-cto.astro
 ## Verified
 
 - npm run build passes with 0 errors; the built page has Service, BreadcrumbList and FAQPage markup and both data-cta links.
+
+## Update 2026-12-15
+
+- Title changed to "Fractional CTO Services | Motown Solutions" (42 characters); meta description (144 characters) now names startups and owner-run businesses (owner decision).
+- Hero paragraph and the first FAQ no longer speak only to startups. New FAQ: "Do you work with businesses that aren't startups?"
+- Engagements section links to /ai-audit/ for established businesses.

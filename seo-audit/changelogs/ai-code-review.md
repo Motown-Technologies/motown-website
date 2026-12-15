@@ -26,3 +26,8 @@ Files: src/pages/ai-code-review.astro, src/pages/services/index.astro
 ## Verified
 
 - npm run build passes with 0 errors; the built page has Service and BreadcrumbList markup and both data-cta links; /services/ now links to /ai-code-review/.
+
+## Update 2026-12-15
+
+- New FAQ: "Can you rescue a vibe-coded app that is already breaking?"
+- Added a link to /ai-audit/ below the two next-step boxes.

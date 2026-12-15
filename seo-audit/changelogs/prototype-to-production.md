@@ -24,3 +24,8 @@ Files: src/pages/prototype-to-production.astro
 ## Verified
 
 - npm run build passes with 0 errors; the built page has Service and BreadcrumbList markup, both data-cta links and the link to /ai-code-review/ in the body.
+
+## Update 2026-12-15
+
+- Title changed to "Prototype to Production for Vibe-Coded Apps | Motown Solutions" (62 characters); meta description (160 characters) now opens with "vibe-coded".
+- New FAQ: "Do you rescue vibe-coded apps that have stopped working?"

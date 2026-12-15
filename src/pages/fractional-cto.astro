@@ -108,7 +108,7 @@ const gap = [
 const faqs = [
     {
         q: "What does a fractional CTO do?",
-        a: "A fractional CTO makes the senior technical calls a startup has nobody to make: architecture, build or buy, hiring, security and compliance, vendor and cloud spend, and the technical section of the board update. We write each decision down with its reasoning, review what the team is building, and support your engineers with one-to-ones and code review standards.",
+        a: "A fractional CTO makes the senior technical calls a company has nobody to make: architecture, build or buy, hiring, security and compliance, vendor and cloud spend, and the technical section of the board update. We write each decision down with its reasoning, review what the team is building, and support your engineers with one-to-ones and code review standards.",
     },
     {
         q: "How much time does a fractional CTO spend with us?",
@@ -117,6 +117,10 @@ const faqs = [
     {
         q: "When should a startup hire a full-time CTO instead?",
         a: "When the gap stops being occasional. Most seed-stage companies need someone senior for the four or five calls a month that are expensive to get wrong, and a fractional CTO covers that. A retainer is meant to hold the role until you hire a full-time CTO, and we can help you scope that hire and run its technical interviews.",
+    },
+    {
+        q: "Do you work with businesses that aren't startups?",
+        a: "Yes. An owner-run business that depends on its software needs the same senior calls: which vendor to trust, what to build or buy, and where the spend goes. The board reporting drops away and the rest stays. If your first question is where AI would pay, start with our AI audit.",
     },
     {
         q: "Can a fractional CTO help us hire engineers?",
@@ -131,8 +135,8 @@ const faqs = [
 
 <BaseLayout
     service="Fractional CTO"
-    meta_title="Fractional CTO for Startups | Motown Solutions"
-    meta_description="A fractional CTO for startups without senior technical leadership: architecture decisions, engineering hiring, security, spend, and board reporting."
+    meta_title="Fractional CTO Services | Motown Solutions"
+    meta_description="A fractional CTO for startups and owner-run businesses without senior technical leadership: architecture, hiring, security, spend and reporting."
 >
     <!-- Hero -->
     <section class="relative overflow-hidden border-b-2 border-ink">
@@ -168,7 +172,8 @@ const faqs = [
                     <p
                         class="mt-10 text-lg md:text-xl text-ink-muted leading-relaxed text-pretty max-w-xl"
                     >
-                        Most seed-stage companies don't need a full-time CTO.
+                        Most seed-stage startups and owner-run businesses don't need a
+                        full-time CTO.
                         They need someone senior making the four or five calls a
                         month that are expensive to get wrong, and standing behind them afterwards.
                     </p>
@@ -312,7 +317,8 @@ const faqs = [
                     </h2>
                 <p class="mt-5 max-w-2xl text-ink-muted text-lg leading-relaxed">
                     Every engagement starts with the audit. What follows depends on what it finds, and there's no obligation for it to lead
-                    anywhere.
+                    anywhere. If you run an established business and want to know where AI would pay, start with the
+                    <a href="/ai-audit/" class="link-underline font-medium text-ink">AI audit</a>.
                 </p>
             </div>
 
@@ -367,7 +373,7 @@ const faqs = [
                     monthly.map((item) => {
                         const Icon = item.icon;
                         return (
-                            <div class="p-7 md:p-8 border-ink border-b sm:border-r last:border-b-0 sm:[&:nth-child(even)]:border-r-0 lg:[&:not(:last-child)]:border-r lg:[&:nth-child(even)]:border-r lg:[&:nth-last-child(-n+1)]:border-b-0 sm:[&:nth-last-child(-n+2)]:border-b-0">
+                            <div class="p-7 md:p-8 border-ink border-b lg:border-b-0 sm:border-r last:border-b-0 sm:[&:nth-child(even)]:border-r-0 lg:[&:not(:last-child)]:border-r lg:[&:nth-child(even)]:border-r lg:[&:nth-last-child(-n+1)]:border-b-0 sm:[&:nth-last-child(-n+2)]:border-b-0">
                                 <span class="w-10 h-10 mb-5 border-[1.5px] border-ink flex items-center justify-center bg-paper">
                                     <Icon />
                                 </span>
