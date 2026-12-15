@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Faq from "../components/Faq.astro";
+import { ContactIntake } from "../components/ContactIntake";
 
 // Public Turnstile site key. Falls back to Cloudflare's always-pass test key
 // so the widget renders in dev; the server rejects test tokens in production.
@@ -71,152 +72,7 @@ const faqs = [
                         your project.
                     </h2>
 
-                    <form
-                        class="space-y-8"
-                        action="/api/contact"
-                        method="POST"
-                        data-contact-form
-                        data-success-message="Thanks! We'll get back to you shortly."
-                        data-error-message="Something went wrong. Please try again."
-                        novalidate
-                    >
-                        <div class="grid md:grid-cols-2 gap-8">
-                            <div class="relative">
-                                <label
-                                    for="firstName"
-                                    class="block font-mono text-[11px] uppercase tracking-eyebrow text-ink-muted mb-2"
-                                    >First Name</label
-                                >
-                                <input
-                                    type="text"
-                                    id="firstName"
-                                    name="firstName"
-                                    autocomplete="given-name"
-                                    class="w-full bg-transparent border-0 border-b border-ink/30 py-3 text-ink placeholder:text-ink-muted/50 focus:outline-hidden focus:border-ink focus:shadow-[0_1px_0_0_var(--color-ink)] transition-colors"
-                                    placeholder="John"
-                                    required
-                                />
-                            </div>
-                            <div class="relative">
-                                <label
-                                    for="lastName"
-                                    class="block font-mono text-[11px] uppercase tracking-eyebrow text-ink-muted mb-2"
-                                    >Last Name</label
-                                >
-                                <input
-                                    type="text"
-                                    id="lastName"
-                                    name="lastName"
-                                    autocomplete="family-name"
-                                    class="w-full bg-transparent border-0 border-b border-ink/30 py-3 text-ink placeholder:text-ink-muted/50 focus:outline-hidden focus:border-ink focus:shadow-[0_1px_0_0_var(--color-ink)] transition-colors"
-                                    placeholder="Doe"
-                                    required
-                                />
-                            </div>
-                        </div>
-
-                        <div>
-                            <label
-                                for="email"
-                                class="block font-mono text-[11px] uppercase tracking-eyebrow text-ink-muted mb-2"
-                                >Email Address</label
-                            >
-                            <input
-                                type="email"
-                                id="email"
-                                name="email"
-                                autocomplete="email"
-                                class="w-full bg-transparent border-0 border-b border-ink/30 py-3 text-ink placeholder:text-ink-muted/50 focus:outline-hidden focus:border-ink focus:shadow-[0_1px_0_0_var(--color-ink)] transition-colors"
-                                placeholder="john@example.com"
-                                required
-                            />
-                        </div>
-
-                        <div>
-                            <label
-                                for="phone"
-                                class="block font-mono text-[11px] uppercase tracking-eyebrow text-ink-muted mb-2"
-                                >Phone Number</label
-                            >
-                            <input
-                                type="tel"
-                                id="phone"
-                                name="phone"
-                                inputmode="tel"
-                                autocomplete="tel-national"
-                                maxlength="14"
-                                pattern="\(\d{3}\) \d{3}-\d{4}"
-                                title="10-digit US phone number"
-                                class="w-full bg-transparent border-0 border-b border-ink/30 py-3 text-ink placeholder:text-ink-muted/50 focus:outline-hidden focus:border-ink focus:shadow-[0_1px_0_0_var(--color-ink)] transition-colors"
-                                placeholder="(555) 123-4567"
-                            />
-                        </div>
-
-                        <div>
-                            <label
-                                for="message"
-                                class="block font-mono text-[11px] uppercase tracking-eyebrow text-ink-muted mb-2"
-                                >Project Details</label
-                            >
-                            <p id="message-hint" class="text-sm text-ink-muted mb-1">
-                                A few lines is plenty: how it works today, what you
-                                want it to do instead, and when you need it.
-                            </p>
-                            <textarea
-                                id="message"
-                                name="message"
-                                rows="5"
-                                aria-describedby="message-hint"
-                                class="w-full bg-transparent border-0 border-b border-ink/30 py-3 text-ink placeholder:text-ink-muted/50 focus:outline-hidden focus:border-ink focus:shadow-[0_1px_0_0_var(--color-ink)] transition-colors resize-none"
-                                placeholder="Today: orders come in by email and get retyped into a spreadsheet.&#10;Instead: one place to track them, with alerts when stock runs low.&#10;When: before the spring rush."
-                                required></textarea>
-                        </div>
-
-                        <!-- honeypot: bots fill this, /api/contact drops the submission -->
-                        <input
-                            type="checkbox"
-                            name="botcheck"
-                            class="hidden"
-                            style="display: none;"
-                            tabindex="-1"
-                            autocomplete="off"
-                            aria-hidden="true"
-                        />
-
-                        <!-- Cloudflare Turnstile: only shows a challenge when it
-                             can't confirm the visitor silently. -->
-                        <div data-turnstile data-sitekey={turnstileSiteKey}></div>
-
-                        <p
-                            class="hidden border border-ink bg-paper-2 px-4 py-3 text-sm font-mono text-ink"
-                            data-form-success
-                            role="status"
-                        >
-                        </p>
-                        <p
-                            class="hidden border border-ink bg-ink text-paper px-4 py-3 text-sm font-mono"
-                            data-form-error
-                            role="alert"
-                        >
-                        </p>
-
-                        <button
-                            type="submit"
-                            class="group w-full inline-flex items-center justify-center gap-3 bg-ink text-paper font-mono text-xs md:text-sm uppercase tracking-[0.15em] px-6 py-5 border-2 border-ink hover:bg-paper hover:text-ink transition-[color,background-color,border-color,opacity] duration-200 ease-out disabled:opacity-60 disabled:cursor-not-allowed"
-                            data-submit-button
-                        >
-                            <span
-                                class="hidden h-4 w-4 border-2 border-current/30 border-t-current rounded-full animate-spin [animation-duration:0.6s]"
-                                aria-hidden="true"
-                                data-submit-loader></span>
-                            <span data-submit-label>Send Message</span>
-                            <span
-                                aria-hidden
-                                class="transition-transform group-hover:translate-x-0.5"
-                                data-submit-icon>→</span
-                            >
-                        </button>
-                    </form>
+                    <ContactIntake client:load turnstileSiteKey={turnstileSiteKey} />
                 </div>
 
                 <!-- Contact info -->
@@ -290,202 +146,50 @@ const faqs = [
     <Faq items={faqs} />
 </BaseLayout>
 
-<style>
-    /* Result banner. Was appearing the instant `hidden` came off, shoving the
-       submit button down with no bridge. display + allow-discrete lets the
-       entrance animate out of display:none without JS. Never scale(0). */
-    [data-form-success],
-    [data-form-error] {
-        opacity: 1;
-        scale: 1;
-        transition:
-            opacity 200ms var(--ease-out),
-            scale 200ms var(--ease-out),
-            display 200ms allow-discrete;
+<style is:global>
+    /* Without JavaScript the plain form shows and the chat stays hidden. With
+       it, the chat's opening state shows from the first paint, so the plain
+       form never flashes before the island loads. */
+    @media (scripting: none) {
+        .intake-chat {
+            display: none;
+        }
     }
-
-    @starting-style {
-        [data-form-success],
-        [data-form-error] {
-            opacity: 0;
-            scale: 0.98;
+    @media (scripting: enabled) {
+        .intake-plain {
+            display: none;
         }
     }
 
-    /* Submit morph. Label text, spinner and arrow all changed in the same
-       frame, mid-button, at the moment the user is watching hardest. The blur
-       bridges them so the eye reads one morph instead of three teleports.
-       2px — heavy blur is expensive in Safari. */
-    [data-submit-button] > * {
-        transition:
-            opacity 160ms var(--ease-out),
-            filter 160ms var(--ease-out);
+    /* New messages rise in. Entrances only; nothing animates out. */
+    @keyframes intake-in {
+        from {
+            opacity: 0;
+            translate: 0 6px;
+        }
+    }
+    .intake-in {
+        animation: intake-in 240ms var(--ease-out) both;
     }
 
-    [data-submit-button][data-swapping] > * {
-        opacity: 0.6;
-        filter: blur(2px);
+    /* Typing dots. */
+    @keyframes intake-dot {
+        0%, 60%, 100% { opacity: 0.25; }
+        30% { opacity: 1; }
     }
+    .intake-dots > span {
+        width: 6px;
+        height: 6px;
+        background: var(--color-ink);
+        animation: intake-dot 1s ease-in-out infinite;
+    }
+    .intake-dots > span:nth-child(2) { animation-delay: 150ms; }
+    .intake-dots > span:nth-child(3) { animation-delay: 300ms; }
 
     @media (prefers-reduced-motion: reduce) {
-        [data-submit-button][data-swapping] > * {
-            filter: none;
+        .intake-in,
+        .intake-dots > span {
+            animation: none;
         }
     }
 </style>
-
-<script type="module">
-    const form = document.querySelector("[data-contact-form]");
-    const submitButton = form?.querySelector("[data-submit-button]");
-    const loader = form?.querySelector("[data-submit-loader]");
-    const submitIcon = form?.querySelector("[data-submit-icon]");
-    const submitLabel = form?.querySelector("[data-submit-label]");
-    const successMessage = form?.querySelector("[data-form-success]");
-    const errorMessage = form?.querySelector("[data-form-error]");
-    const successText = form?.dataset.successMessage ?? "Message sent!";
-    const errorText = form?.dataset.errorMessage ?? "Please try again.";
-
-    const setSubmittingState = (isSubmitting) => {
-        if (!submitButton) return;
-        // Disable immediately — double-submit protection can't wait on a beat.
-        if (isSubmitting) submitButton.setAttribute("disabled", "true");
-
-        // Everything else changes at the blur's peak, so the three swaps read
-        // as one morph. 120ms into a 160ms blur.
-        submitButton.dataset.swapping = "";
-        window.setTimeout(() => {
-            if (isSubmitting) {
-                loader?.classList.remove("hidden");
-                submitIcon?.classList.add("hidden");
-                if (submitLabel) submitLabel.textContent = "Sending...";
-            } else {
-                submitButton.removeAttribute("disabled");
-                loader?.classList.add("hidden");
-                submitIcon?.classList.remove("hidden");
-                if (submitLabel) submitLabel.textContent = "Send Message";
-            }
-            delete submitButton.dataset.swapping;
-        }, 120);
-    };
-
-    const clearMessages = () => {
-        successMessage?.classList.add("hidden");
-        errorMessage?.classList.add("hidden");
-    };
-
-    const showMessage = (type, text) => {
-        if (!text) return;
-        if (type === "success") {
-            if (successMessage) {
-                successMessage.textContent = text;
-                successMessage.classList.remove("hidden");
-            }
-            errorMessage?.classList.add("hidden");
-        } else {
-            if (errorMessage) {
-                errorMessage.textContent = text;
-                errorMessage.classList.remove("hidden");
-            }
-            successMessage?.classList.add("hidden");
-        }
-    };
-
-    // US format as you type: digits only, (555) 123-4567. Keeps the caret
-    // after the same digit so edits mid-number don't jump to the end.
-    const formatPhone = (digits) => {
-        if (digits.length < 4) return digits.length ? `(${digits}` : "";
-        if (digits.length < 7) return `(${digits.slice(0, 3)}) ${digits.slice(3)}`;
-        return `(${digits.slice(0, 3)}) ${digits.slice(3, 6)}-${digits.slice(6)}`;
-    };
-    const phone = form?.querySelector("#phone");
-    phone?.addEventListener("input", () => {
-        const caretDigits = phone.value.slice(0, phone.selectionStart ?? 0).replace(/\D/g, "").length;
-        let digits = phone.value.replace(/\D/g, "");
-        // Pasted "+1 555..." or "1-555...": drop the country code.
-        if (digits.length > 10 && digits[0] === "1") digits = digits.slice(1);
-        digits = digits.slice(0, 10);
-        phone.value = formatPhone(digits);
-        let pos = 0;
-        for (let seen = 0; pos < phone.value.length && seen < caretDigits; pos++) {
-            if (/\d/.test(phone.value[pos])) seen++;
-        }
-        phone.setSelectionRange(pos, pos);
-    });
-
-    // Turnstile, rendered explicitly: this script re-runs on every visit to
-    // /contact (ClientRouter), but Cloudflare's script loads only once.
-    const turnstileMount = form?.querySelector("[data-turnstile]");
-    let turnstileId;
-    const renderTurnstile = () => {
-        if (!turnstileMount?.isConnected) return;
-        turnstileId = window.turnstile.render(turnstileMount, {
-            sitekey: turnstileMount.dataset.sitekey,
-            appearance: "interaction-only",
-            theme: "light",
-            size: "flexible",
-        });
-    };
-    if (window.turnstile) {
-        renderTurnstile();
-    } else if (turnstileMount) {
-        window.motownTurnstileReady = renderTurnstile;
-        if (!document.querySelector("script[data-turnstile-api]")) {
-            const s = document.createElement("script");
-            s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=motownTurnstileReady";
-            s.async = true;
-            s.dataset.turnstileApi = "";
-            document.head.append(s);
-        }
-    }
-
-    form?.addEventListener("submit", async (event) => {
-        if (!form.checkValidity()) {
-            event.preventDefault();
-            form.reportValidity();
-            return;
-        }
-
-        event.preventDefault();
-        clearMessages();
-        setSubmittingState(true);
-
-        try {
-            const formData = new FormData(form);
-            // How the visitor got here (recorded by BaseLayout); shows up as
-            // extra fields in the inquiry email.
-            const journey = window.motownJourneyFields?.() ?? {};
-            for (const [k, v] of Object.entries(journey)) {
-                formData.append(k, v);
-            }
-            // The same ID goes in the email and the analytics event, so a lead
-            // judged qualified can be traced back to where it came from.
-            const lead = crypto.randomUUID().slice(0, 8);
-            formData.append("Lead ID", lead);
-            const response = await fetch("/api/contact", {
-                method: "POST",
-                body: formData,
-            });
-
-            const result = await response.json();
-
-            if (response.ok && result.success) {
-                const ref = journey["Referrer"]?.startsWith("http") ? new URL(journey["Referrer"]).hostname : "direct";
-                const source = journey["Campaign"] && journey["Campaign"] !== "(none)" ? journey["Campaign"] : ref;
-                window.va?.("event", { name: "Inquiry", data: { lead, source: source.slice(0, 255) } });
-                form.reset();
-                showMessage("success", successText);
-            } else {
-                window.va?.("event", { name: "Inquiry failed", data: { status: response.status } });
-                showMessage("error", result.message ?? errorText);
-            }
-        } catch (error) {
-            window.va?.("event", { name: "Inquiry failed", data: { status: "network" } });
-            showMessage("error", errorText);
-        } finally {
-            setSubmittingState(false);
-            // Tokens are single-use: get a fresh one for the next attempt.
-            if (turnstileId !== undefined) window.turnstile?.reset(turnstileId);
-        }
-    });
-</script>
-
